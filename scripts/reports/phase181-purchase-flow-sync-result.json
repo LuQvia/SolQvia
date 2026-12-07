@@ -1,0 +1,17 @@
+{
+  "source_commit": "c040b026140c7d4f382a5726f36e8dbed8ace57a",
+  "sync": {
+    "target_records": 5,
+    "total_records": 515,
+    "high_priority": 331,
+    "change_needed": true,
+    "written": true
+  },
+  "verification": {
+    "target_records": 5,
+    "total_records": 515,
+    "high_priority": 331,
+    "change_needed": false,
+    "written": false
+  }
+}
