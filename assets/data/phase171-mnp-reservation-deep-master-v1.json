@@ -2542,7 +2542,12 @@
         "status": "carried_forward",
         "source_checked_at": "2026-08-08",
         "phase171_rechecked": false,
-        "note": "Phase171 did not silently promote this provider to a 2026-09-23 exact re-verification."
+        "note": "Phase171 did not silently promote this provider to a 2026-09-23 exact re-verification.",
+        "phase181_review": {
+          "checked_at": "2026-12-07",
+          "status": "public_source_partial_review",
+          "scope": "公開情報で確認した発行案内・窓口・ワンストップ。契約画面や発行実地試験は未実施。旧Phase171の分類は維持。"
+        }
       },
       "eligibility": {
         "mnp_reservation": "per_legacy_record",
@@ -2551,11 +2556,11 @@
         "sms_only": null
       },
       "one_stop": {
-        "status": "MNPワンストップ対象事業者として案内されているため、転出先が対応していれば予約番号なしで進められる場合があります。"
+        "status": "対応（転入先対象一覧・申込条件による）"
       },
       "reservation_number": {
         "validity_days": null,
-        "issue_timing": "公開公式ページでは転出予約番号の一律発行日数を確認できません。申請時に表示される予定日を優先します。",
+        "issue_timing": "発行日数は公開公式情報で未確認。問い合わせ回答目安3営業日以内。",
         "delivery": null,
         "reissue": null,
         "cancellation": null
@@ -2586,18 +2591,26 @@
         "公開ページ上のMNP説明は転入向け情報も含むため、転出時は契約者画面の案内を優先する",
         "ワンストップ非対応の転出先では予約番号方式が必要"
       ],
-      "special_rules": [],
+      "special_rules": [
+        "フォームで会員IDまたは契約電話番号（仮ID）が必要。",
+        "問い合わせ回答日数と発行日数を区別。",
+        "FC・OEMは実際の契約先を確認。"
+      ],
       "article_url": "/ja/technology/smartphone/center-mobile-mnp-reservation-number-guide/",
       "troubleshooting_urls": [
         "/ja/technology/smartphone/center-mobile-mnp-onestop-name-match-data-sim/"
       ],
       "official_sources": [
-        "https://sim.centermobile.co.jp/",
-        "https://centermobile.co.jp/guide/mnp/",
-        "https://www.jcom.co.jp/service/mobile/usage/mnp.html"
+        "https://centermobile.co.jp/contact-contractor/",
+        "https://mineo.jp/r/mypage/mnp-onestop.html",
+        "https://www.nihontsushin.com/support/support_mnp_onestop.html"
       ],
       "evidence_class": "official_source_legacy",
-      "current_exact": false
+      "current_exact": false,
+      "phase181_contact": {
+        "web": "https://centermobile.co.jp/contact-contractor/",
+        "scope": "問い合わせ窓口。直接発行可否は未確認。"
+      }
     },
     {
       "id": "legacy-24-lp",
@@ -2673,7 +2686,12 @@
         "status": "carried_forward",
         "source_checked_at": "2026-08-08",
         "phase171_rechecked": false,
-        "note": "Phase171 did not silently promote this provider to a 2026-09-23 exact re-verification."
+        "note": "Phase171 did not silently promote this provider to a 2026-09-23 exact re-verification.",
+        "phase181_review": {
+          "checked_at": "2026-12-07",
+          "status": "public_source_partial_review",
+          "scope": "公開情報で確認した発行案内・窓口・ワンストップ。契約画面や発行実地試験は未実施。旧Phase171の分類は維持。"
+        }
       },
       "eligibility": {
         "mnp_reservation": "per_legacy_record",
@@ -2682,13 +2700,13 @@
         "sms_only": null
       },
       "one_stop": {
-        "status": "ワンストップの利用可否は転出先の対応一覧と申込画面で確認します。"
+        "status": "対応（転入先対象一覧・申込条件による）"
       },
       "reservation_number": {
-        "validity_days": null,
-        "issue_timing": "公開公式ページではRayLからの転出予約番号の一律発行日数を確認できないため、申請画面またはサポート案内を優先します。",
-        "delivery": null,
-        "reissue": null,
+        "validity_days": 15,
+        "issue_timing": "電話手続き後、約4日前後。",
+        "delivery": "発行完了後、登録メールアドレスに予約番号と有効期限を送信",
+        "reissue": "失効後の再発行手順はサポートへ確認",
         "cancellation": null
       },
       "channels": {
@@ -2703,9 +2721,13 @@
           "steps": []
         },
         "phone": {
-          "available": null,
-          "hours": null,
-          "number": null
+          "available": true,
+          "hours": "平日11:00～19:00、土10:00～18:00（日・祝・年末年始除く）",
+          "number": "0120-002-480",
+          "steps": [
+            "RayLサポートセンターに電話しMNP転出用の予約番号を申請",
+            "発行後の登録メールで番号と期限を確認"
+          ]
         },
         "store": {
           "available": null,
@@ -2713,20 +2735,32 @@
         }
       },
       "blockers": [
-        "契約名義と本人確認書類・支払名義の不一致はMNP手続きで問題になる",
-        "キャンセル・再申込時はSIM発行日から15日経過後の再手続きが必要になる場合がある",
-        "予約番号の期限切れ時はサポート確認が必要"
+        "予約番号の期限切れ・通知先メールの不備はサポートへ確認",
+        "転入条件の再申込制限を転出条件として扱わない"
       ],
-      "special_rules": [],
+      "special_rules": [
+        "有効期間は発行日を含め15日間。登録メール通知。発行事務手数料無料。",
+        "転入先で手続きが完了するまでRayL契約は継続。",
+        "RayLへの転入時の残13日・再申込15日条件を転出制限として流用しない。"
+      ],
       "article_url": "/ja/technology/smartphone/rayl-mobile-mnp-reservation-number-guide/",
       "troubleshooting_urls": [
         "/ja/technology/smartphone/rayl-mobile-mnp-13-days-data-sim-not-eligible/"
       ],
       "official_sources": [
-        "https://rayl.jp/support/mobile/mnp/"
+        "https://rayl.jp/support/mobile/faq/?tfa_2203=06492718&tfa_3446=Yes",
+        "https://rayl.jp/rules/about.html",
+        "https://rayl.jp/support/mobile/mnp/",
+        "https://mineo.jp/r/mypage/mnp-onestop.html",
+        "https://www.nihontsushin.com/support/support_mnp_onestop.html"
       ],
       "evidence_class": "official_source_legacy",
-      "current_exact": false
+      "current_exact": false,
+      "phase181_contact": {
+        "phone": "0120-002-480",
+        "hours": "平日11:00～19:00、土10:00～18:00（日・祝・年末年始除く）",
+        "scope": "予約番号発行の電話申請窓口"
+      }
     },
     {
       "id": "legacy-26-flash-mobile",
@@ -2801,7 +2835,12 @@
         "status": "carried_forward",
         "source_checked_at": "2026-08-08",
         "phase171_rechecked": false,
-        "note": "Phase171 did not silently promote this provider to a 2026-09-23 exact re-verification."
+        "note": "Phase171 did not silently promote this provider to a 2026-09-23 exact re-verification.",
+        "phase181_review": {
+          "checked_at": "2026-12-07",
+          "status": "public_source_partial_review",
+          "scope": "公開情報で確認した発行案内・窓口・ワンストップ。契約画面や発行実地試験は未実施。旧Phase171の分類は維持。"
+        }
       },
       "eligibility": {
         "mnp_reservation": "per_legacy_record",
@@ -2810,11 +2849,11 @@
         "sms_only": null
       },
       "one_stop": {
-        "status": "対応事業者一覧に掲載。転出先側もワンストップ対応の場合に利用できます。"
+        "status": "対応（転入先対象一覧・申込条件による）"
       },
       "reservation_number": {
         "validity_days": null,
-        "issue_timing": "公開公式ページでは転出予約番号の一律発行日数を確認できません。ワンストップなら予約番号の発行待ちは不要です。",
+        "issue_timing": "発行日数は公開公式情報で未確認。",
         "delivery": null,
         "reissue": null,
         "cancellation": null
@@ -2845,15 +2884,24 @@
         "契約・料金・通信状況はジャパネット ワイモバイル サポート窓口が案内",
         "予約番号方式の公開手順が見つからない場合はサポートで確認してから転出する"
       ],
-      "special_rules": [],
+      "special_rules": [
+        "通常のY!mobile契約と窓口を混同しない。",
+        "2026-07-01以降の対象契約は回線提供開始月から12か月以内の解約申込みで契約解除料の可能性。個別契約を確認。"
+      ],
       "article_url": "/ja/technology/smartphone/japanet-mobile-service-mnp-reservation-number-guide/",
       "troubleshooting_urls": [],
       "official_sources": [
         "https://www.japanet.co.jp/shopping/smartphone/mobileservice.html",
-        "https://www.jcom.co.jp/service/mobile/usage/mnp.html"
+        "https://mineo.jp/r/mypage/mnp-onestop.html",
+        "https://www.nihontsushin.com/support/support_mnp_onestop.html"
       ],
       "evidence_class": "official_source_legacy",
-      "current_exact": false
+      "current_exact": false,
+      "phase181_contact": {
+        "phone": "044-380-8690",
+        "hours": "10:00～19:00（年中無休）",
+        "scope": "契約内容等の問い合わせ窓口。電話発行可否は未確認。"
+      }
     },
     {
       "id": "legacy-28-dti-sim",

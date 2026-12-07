@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "release": "phase181-6-core-data-sync",
+  "checked_at": "2026-12-07",
+  "source_commit": "119a86084f08f2d5432c757225821ba01211c14c",
+  "scope": "Targeted exact-record synchronization, not a complete site audit",
+  "sitemap_url_count": 802,
+  "unchanged_record_counts": true,
+  "real_device_observations_unchanged": true,
+  "legacy_mnp_current_exact_count": 23,
+  "legacy_mnp_carried_count": 49,
+  "partial_mnp_review_count": 3,
+  "changed_row_occurrences": 51,
+  "changed_files": [
+    {
+      "path": "assets/data/domestic-device-model-master-v1.json",
+      "affected_rows": 2,
+      "blob_sha": "7879c472975a39d9b176ed4d2c4b9a52db285acc"
+    },
+    {
+      "path": "assets/data/domestic-carrier-device-inventory-v1.json",
+      "affected_rows": 5,
+      "blob_sha": "be5eed00f18c20adcef16ecb81fdf572d33ebe33"
+    },
+    {
+      "path": "assets/data/phase73-2025-android-compatibility-v1.json",
+      "affected_rows": 1,
+      "blob_sha": "61c583b3e8f369fa2289cfaf0d721f34e8ed6387"
+    },
+    {
+      "path": "assets/data/phase76-2026-iphone17e-compatibility-v1.json",
+      "affected_rows": 4,
+      "blob_sha": "2f2e01e30be4370c6ab0a30ab6f5c9a8ac2445fb"
+    },
+    {
+      "path": "assets/data/phase91-sim-esim-compatibility-diagnosis-v1.json",
+      "affected_rows": 5,
+      "blob_sha": "3653820aa2833bbcdf6b910444bc93b32b99582c"
+    },
+    {
+      "path": "assets/data/phase110-device-passport-v1.json",
+      "affected_rows": 5,
+      "blob_sha": "5fcf8b348e142bf6ad1f648e582ab436140d9759"
+    },
+    {
+      "path": "assets/data/phase100-device-verification-ledger-v1.json",
+      "affected_rows": 5,
+      "blob_sha": "0e3de8bb904c42ca296502a5ccca99e71cc11356"
+    },
+    {
+      "path": "assets/data/phase103-dual-sim-combination-v1.json",
+      "affected_rows": 5,
+      "blob_sha": "385d9de78d5f957a323fa80f9d37440cfad162d4"
+    },
+    {
+      "path": "assets/data/phase104-used-device-condition-diagnosis-v1.json",
+      "affected_rows": 5,
+      "blob_sha": "b03effb396725cb9b9894fcf6994db5e313f4ff6"
+    },
+    {
+      "path": "assets/data/phase94-device-model-region-variant-v1.json",
+      "affected_rows": 8,
+      "blob_sha": "25914e105a39a42465bcbde65b6c818d9fe61512"
+    },
+    {
+      "path": "assets/data/mvno-mnp-directory-v1.json",
+      "affected_rows": 3,
+      "blob_sha": "4d24ae3011356ec2bf9e3e2dc593366ce7670444"
+    },
+    {
+      "path": "assets/data/phase171-mnp-reservation-deep-master-v1.json",
+      "affected_rows": 3,
+      "blob_sha": "8789531561bcaf5eb359b325d96dbd1ce167508f"
+    }
+  ],
+  "renderer": {
+    "path": "assets/phase171-mnp-deep.js",
+    "blob_sha": "9ad353f24d26f485af6213b0f01ca1ba8581ba3c",
+    "changes": [
+      "partial recheck display",
+      "partial review cards",
+      "separate inquiry from issuance",
+      "fix not_supported substring misclassification"
+    ],
+    "syntax_check": "pass"
+  },
+  "known_remaining": [
+    "Full 802-page live content scan not run",
+    "Additional derived datasets, English device articles and browser rendering need follow-up",
+    "MNP engine phase174 remains limited to historically current_exact 23 providers",
+    "No new real-device or contract-account tests",
+    "SoftBank PDF text checked; page screenshot unavailable in this run"
+  ]
+}

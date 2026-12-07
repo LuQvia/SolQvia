@@ -109,9 +109,21 @@
       "official_sources": [
         "https://www.apple.com/jp/iphone-17e/specs/",
         "https://support.apple.com/ja-jp/108044",
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html",
+        "https://www.apple.com/jp/iphone/cellular/"
       ],
-      "real_device_tested": false
+      "real_device_tested": false,
+      "carrier_model_number": "A3575",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "inventory_id": "a135ae6593c3",
@@ -209,9 +221,21 @@
       "official_sources": [
         "https://www.apple.com/jp/iphone-17e/specs/",
         "https://support.apple.com/ja-jp/108044",
-        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/"
+        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/",
+        "https://www.apple.com/jp/iphone/cellular/"
       ],
-      "real_device_tested": false
+      "real_device_tested": false,
+      "carrier_model_number": "A3575",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "inventory_id": "f4af5911098c",
@@ -309,9 +333,21 @@
       "official_sources": [
         "https://www.apple.com/jp/iphone-17e/specs/",
         "https://support.apple.com/ja-jp/108044",
-        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html"
+        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html",
+        "https://www.apple.com/jp/iphone/cellular/"
       ],
-      "real_device_tested": false
+      "real_device_tested": false,
+      "carrier_model_number": "A3575",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "inventory_id": "e5209dbbacb3",
@@ -409,9 +445,21 @@
       "official_sources": [
         "https://www.apple.com/jp/iphone-17e/specs/",
         "https://support.apple.com/ja-jp/108044",
-        "https://network.mobile.rakuten.co.jp/info/iphone-260304/"
+        "https://network.mobile.rakuten.co.jp/info/iphone-260304/",
+        "https://www.apple.com/jp/iphone/cellular/"
       ],
-      "real_device_tested": false
+      "real_device_tested": false,
+      "carrier_model_number": "A3575",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     }
   ]
 }

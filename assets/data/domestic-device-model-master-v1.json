@@ -481,22 +481,22 @@
       "carrier_sales": [
         {
           "carrier": "NTTドコモ",
-          "carrier_model_number": null,
+          "carrier_model_number": "A3575",
           "release_date": "2026-03-11"
         },
         {
           "carrier": "SoftBank",
-          "carrier_model_number": null,
+          "carrier_model_number": "A3575",
           "release_date": "2026-03-11"
         },
         {
           "carrier": "au",
-          "carrier_model_number": null,
+          "carrier_model_number": "A3575",
           "release_date": "2026-03-11"
         },
         {
           "carrier": "楽天モバイル",
-          "carrier_model_number": null,
+          "carrier_model_number": "A3575",
           "release_date": "2026-03-11"
         }
       ],
@@ -504,7 +504,17 @@
       "detail_status": "phase76_2026_iphone17e_region_band_verified",
       "japan_model_number": "A3575",
       "compatibility_article": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
-      "compatibility_hub": "/ja/technology/smartphone/device-compatibility/"
+      "compatibility_hub": "/ja/technology/smartphone/device-compatibility/",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "de0eba6515dd",
@@ -585,7 +595,7 @@
       "carrier_sales": [
         {
           "carrier": "SoftBank",
-          "carrier_model_number": null,
+          "carrier_model_number": "A402KC",
           "release_date": "2025-12-18"
         }
       ],
@@ -594,7 +604,18 @@
       "compatibility_articles": [
         "/ja/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/"
       ],
-      "compatibility_hub": "/ja/technology/smartphone/2025-domestic-carrier-android-band-compatibility/"
+      "compatibility_hub": "/ja/technology/smartphone/2025-domestic-carrier-android-band-compatibility/",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A402KC: domestic bands, model number, SIM/eSIM, VoLTE, FeliCa; prior release record retained",
+        "official_sources": [
+          "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+          "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "406725af577e",

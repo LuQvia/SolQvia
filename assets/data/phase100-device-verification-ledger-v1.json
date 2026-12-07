@@ -3094,16 +3094,16 @@
       "device_class_en": "Smartphone",
       "brand": "KYOCERA",
       "model_name": "DIGNO BX3 カメラレス",
-      "model_number": "",
+      "model_number": "A402KC",
       "original_carrier": "SoftBank",
       "release_date": "2025-12-18",
-      "sim_esim": "周波数表では確認不可。個別機種の公式仕様ページで最終確認",
-      "supports_esim": false,
-      "supports_physical_sim": false,
+      "sim_esim": "nanoSIM / eSIM（物理SIMとeSIMの同時利用は公式取説に記載）",
+      "supports_esim": true,
+      "supports_physical_sim": true,
       "article_url": "/ja/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/",
       "article_url_en": "/en/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/",
       "article_slug": "digno-bx3-softbank-2025-carrier-compatibility",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "evidence_original": "公式仕様・SolQvia仕様評価",
       "evidence_code": "official_spec_assessment",
       "evidence_label_ja": "公式仕様＋SolQvia技術評価",
@@ -3114,12 +3114,27 @@
         "technical_assessment": true
       },
       "source_urls": [
-        "https://www.softbank.jp/mobile/support/smartphone/list/"
+        "https://www.softbank.jp/mobile/support/smartphone/list/",
+        "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+        "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+        "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+        "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
       ],
-      "source_count": 1,
-      "special_note": "",
+      "source_count": 5,
+      "special_note": "A402KCの国内向け仕様を再確認。LTE B21/B26非対応、B39/B41対応。nanoSIM/eSIM対応。カメラ非搭載のeSIMは手動設定。SolQvia実機未検証。個人向け発売日は2025-12-18を維持。",
       "has_real_device_observation": false,
-      "real_device_observation_ids": []
+      "real_device_observation_ids": [],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A402KC: domestic bands, model number, SIM/eSIM, VoLTE, FeliCa; prior release record retained",
+        "official_sources": [
+          "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+          "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-4cf056237121",
@@ -16558,7 +16573,7 @@
       "device_class_en": "Smartphone",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "original_carrier": "NTTドコモ",
       "release_date": "2026-03-11",
       "sim_esim": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
@@ -16567,7 +16582,7 @@
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_url_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_slug": "iphone-17e-2026-japan-region-esim-band-carrier-compatibility",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "evidence_original": "公式仕様・SolQvia仕様評価",
       "evidence_code": "official_spec_assessment",
       "evidence_label_ja": "公式仕様＋SolQvia技術評価",
@@ -16578,12 +16593,25 @@
         "technical_assessment": true
       },
       "source_urls": [
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
-      "source_count": 1,
-      "special_note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
+      "source_count": 4,
+      "special_note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
       "has_real_device_observation": false,
-      "real_device_observation_ids": []
+      "real_device_observation_ids": [],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-a135ae6593c3",
@@ -16591,7 +16619,7 @@
       "device_class_en": "Smartphone",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "original_carrier": "SoftBank",
       "release_date": "2026-03-11",
       "sim_esim": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
@@ -16600,7 +16628,7 @@
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_url_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_slug": "iphone-17e-2026-japan-region-esim-band-carrier-compatibility",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "evidence_original": "公式仕様・SolQvia仕様評価",
       "evidence_code": "official_spec_assessment",
       "evidence_label_ja": "公式仕様＋SolQvia技術評価",
@@ -16611,12 +16639,25 @@
         "technical_assessment": true
       },
       "source_urls": [
-        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/"
+        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
-      "source_count": 1,
-      "special_note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
+      "source_count": 4,
+      "special_note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
       "has_real_device_observation": false,
-      "real_device_observation_ids": []
+      "real_device_observation_ids": [],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-f4af5911098c",
@@ -16624,7 +16665,7 @@
       "device_class_en": "Smartphone",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "original_carrier": "au",
       "release_date": "2026-03-11",
       "sim_esim": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
@@ -16633,7 +16674,7 @@
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_url_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_slug": "iphone-17e-2026-japan-region-esim-band-carrier-compatibility",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "evidence_original": "公式仕様・SolQvia仕様評価",
       "evidence_code": "official_spec_assessment",
       "evidence_label_ja": "公式仕様＋SolQvia技術評価",
@@ -16644,12 +16685,25 @@
         "technical_assessment": true
       },
       "source_urls": [
-        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html"
+        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
-      "source_count": 1,
-      "special_note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
+      "source_count": 4,
+      "special_note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
       "has_real_device_observation": false,
-      "real_device_observation_ids": []
+      "real_device_observation_ids": [],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-e5209dbbacb3",
@@ -16657,7 +16711,7 @@
       "device_class_en": "Smartphone",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "original_carrier": "楽天モバイル",
       "release_date": "2026-03-11",
       "sim_esim": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
@@ -16666,7 +16720,7 @@
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_url_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "article_slug": "iphone-17e-2026-japan-region-esim-band-carrier-compatibility",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "evidence_original": "公式仕様・SolQvia仕様評価",
       "evidence_code": "official_spec_assessment",
       "evidence_label_ja": "公式仕様＋SolQvia技術評価",
@@ -16677,12 +16731,25 @@
         "technical_assessment": true
       },
       "source_urls": [
-        "https://network.mobile.rakuten.co.jp/info/iphone-260304/"
+        "https://network.mobile.rakuten.co.jp/info/iphone-260304/",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
-      "source_count": 1,
-      "special_note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
+      "source_count": 4,
+      "special_note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
       "has_real_device_observation": false,
-      "real_device_observation_ids": []
+      "real_device_observation_ids": [],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-9af9c3bf7ac9",

@@ -2935,15 +2935,15 @@
     {
       "id": "smartphone-c59365d5ba38",
       "model_name": "DIGNO BX3 カメラレス",
-      "model_number": "",
+      "model_number": "A402KC",
       "brand": "KYOCERA",
       "device_class": "スマートフォン",
       "device_class_en": "Smartphone",
       "original_carrier": "SoftBank",
       "release_date": "2025-12-18",
-      "sim_esim": "周波数表では確認不可。個別機種の公式仕様ページで最終確認",
-      "supports_esim": false,
-      "supports_physical_sim": false,
+      "sim_esim": "nanoSIM / eSIM（物理SIMとeSIMの同時利用は公式取説に記載）",
+      "supports_esim": true,
+      "supports_physical_sim": true,
       "article_slug": "digno-bx3-softbank-2025-carrier-compatibility",
       "article_url": "/ja/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/",
       "article_url_en": "/en/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/",
@@ -2958,10 +2958,25 @@
         "battery": "manufacturer_specific"
       },
       "network_restriction_profile": "softbank",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "source_urls": [
-        "https://www.softbank.jp/mobile/support/smartphone/list/"
-      ]
+        "https://www.softbank.jp/mobile/support/smartphone/list/",
+        "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+        "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+        "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+        "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
+      ],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A402KC: domestic bands, model number, SIM/eSIM, VoLTE, FeliCa; prior release record retained",
+        "official_sources": [
+          "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+          "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-4cf056237121",
@@ -15583,7 +15598,7 @@
     {
       "id": "smartphone-703a3a66b983",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "device_class": "スマートフォン",
       "device_class_en": "Smartphone",
@@ -15606,15 +15621,28 @@
         "battery": "apple_iphone15_plus_cycle_health"
       },
       "network_restriction_profile": "docomo",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "source_urls": [
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
-      ]
+        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
+      ],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-a135ae6593c3",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "device_class": "スマートフォン",
       "device_class_en": "Smartphone",
@@ -15637,15 +15665,28 @@
         "battery": "apple_iphone15_plus_cycle_health"
       },
       "network_restriction_profile": "softbank",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "source_urls": [
-        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/"
-      ]
+        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
+      ],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-f4af5911098c",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "device_class": "スマートフォン",
       "device_class_en": "Smartphone",
@@ -15668,15 +15709,28 @@
         "battery": "apple_iphone15_plus_cycle_health"
       },
       "network_restriction_profile": "au",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "source_urls": [
-        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html"
-      ]
+        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
+      ],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-e5209dbbacb3",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "device_class": "スマートフォン",
       "device_class_en": "Smartphone",
@@ -15699,10 +15753,23 @@
         "battery": "apple_iphone15_plus_cycle_health"
       },
       "network_restriction_profile": "rakuten",
-      "official_checked_at": "2026-08-08",
+      "official_checked_at": "2026-12-07",
       "source_urls": [
-        "https://network.mobile.rakuten.co.jp/info/iphone-260304/"
-      ]
+        "https://network.mobile.rakuten.co.jp/info/iphone-260304/",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
+      ],
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575: model number, domestic LTE/NR and SIM configuration",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "smartphone-9af9c3bf7ac9",

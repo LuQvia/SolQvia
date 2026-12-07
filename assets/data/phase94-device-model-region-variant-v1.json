@@ -1170,104 +1170,160 @@
       "variant_type": "carrier_japan",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "region": "Japan",
       "channel": "NTTドコモ",
       "release_date": "2026-03-11",
-      "sim_config": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
+      "sim_config": "eSIM専用／デュアルeSIM（物理SIM非対応）",
       "esim_status": "対応",
       "physical_sim_status": "非対応",
       "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
       "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "販売元/個別仕様で確認",
+      "felica": "日本仕様にFeliCa掲載",
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "source_urls": [
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
       "evidence_level": "公式仕様・SolQvia仕様評価",
-      "note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
-      "sim_config_en": "eSIM: supported; physical SIM: not supported",
-      "felica_en": "Check the exact Japanese carrier model specification",
+      "note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
+      "sim_config_en": "Dual eSIM; no physical SIM tray",
+      "felica_en": "FeliCa listed in Japan specification",
       "evidence_level_en": "Japan carrier sales record + existing primary-source validation",
-      "region_en": "Japan"
+      "region_en": "Japan",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "carrier-b15d36fa7ad3-SoftBank",
       "variant_type": "carrier_japan",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "region": "Japan",
       "channel": "SoftBank",
       "release_date": "2026-03-11",
-      "sim_config": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
+      "sim_config": "eSIM専用／デュアルeSIM（物理SIM非対応）",
       "esim_status": "対応",
       "physical_sim_status": "非対応",
       "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
       "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "販売元/個別仕様で確認",
+      "felica": "日本仕様にFeliCa掲載",
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "source_urls": [
-        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/"
+        "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
       "evidence_level": "公式仕様・SolQvia仕様評価",
-      "note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
-      "sim_config_en": "eSIM: supported; physical SIM: not supported",
-      "felica_en": "Check the exact Japanese carrier model specification",
+      "note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
+      "sim_config_en": "Dual eSIM; no physical SIM tray",
+      "felica_en": "FeliCa listed in Japan specification",
       "evidence_level_en": "Japan carrier sales record + existing primary-source validation",
-      "region_en": "Japan"
+      "region_en": "Japan",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "carrier-b15d36fa7ad3-au",
       "variant_type": "carrier_japan",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "region": "Japan",
       "channel": "au",
       "release_date": "2026-03-11",
-      "sim_config": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
+      "sim_config": "eSIM専用／デュアルeSIM（物理SIM非対応）",
       "esim_status": "対応",
       "physical_sim_status": "非対応",
       "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
       "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "販売元/個別仕様で確認",
+      "felica": "日本仕様にFeliCa掲載",
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "source_urls": [
-        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html"
+        "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
       "evidence_level": "公式仕様・SolQvia仕様評価",
-      "note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
-      "sim_config_en": "eSIM: supported; physical SIM: not supported",
-      "felica_en": "Check the exact Japanese carrier model specification",
+      "note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
+      "sim_config_en": "Dual eSIM; no physical SIM tray",
+      "felica_en": "FeliCa listed in Japan specification",
       "evidence_level_en": "Japan carrier sales record + existing primary-source validation",
-      "region_en": "Japan"
+      "region_en": "Japan",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "carrier-b15d36fa7ad3-楽天モバイル",
       "variant_type": "carrier_japan",
       "brand": "Apple",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "region": "Japan",
       "channel": "楽天モバイル",
       "release_date": "2026-03-11",
-      "sim_config": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
+      "sim_config": "eSIM専用／デュアルeSIM（物理SIM非対応）",
       "esim_status": "対応",
       "physical_sim_status": "非対応",
       "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
       "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "販売元/個別仕様で確認",
+      "felica": "日本仕様にFeliCa掲載",
       "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
       "source_urls": [
-        "https://network.mobile.rakuten.co.jp/info/iphone-260304/"
+        "https://network.mobile.rakuten.co.jp/info/iphone-260304/",
+        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
       "evidence_level": "公式仕様・SolQvia仕様評価",
-      "note": "2026-03-11販売開始をキャリア公式発表で確認。A3575の地域型番・eSIM・Band・4キャリア相性をApple公式仕様で深掘り。",
-      "sim_config_en": "eSIM: supported; physical SIM: not supported",
-      "felica_en": "Check the exact Japanese carrier model specification",
+      "note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
+      "sim_config_en": "Dual eSIM; no physical SIM tray",
+      "felica_en": "FeliCa listed in Japan specification",
       "evidence_level_en": "Japan carrier sales record + existing primary-source validation",
-      "region_en": "Japan"
+      "region_en": "Japan",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://network.mobile.rakuten.co.jp/info/iphone-260304/",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "carrier-de0eba6515dd-au",
@@ -1378,26 +1434,41 @@
       "variant_type": "carrier_japan",
       "brand": "KYOCERA",
       "model_name": "DIGNO BX3 カメラレス",
-      "model_number": "",
+      "model_number": "A402KC",
       "region": "Japan",
       "channel": "SoftBank",
       "release_date": "2025-12-18",
-      "sim_config": "周波数表では確認不可。個別機種の公式仕様ページで最終確認",
-      "esim_status": "要公式確認",
-      "physical_sim_status": "要公式確認",
-      "lte_bands": "B28 / B18 / B26 / B19 / B8 / B3 / B1 / B42",
+      "sim_config": "nanoSIM / eSIM（物理SIMとeSIMの同時利用は公式取説に記載）",
+      "esim_status": "対応",
+      "physical_sim_status": "対応",
+      "lte_bands": "B1 / B3 / B8 / B18 / B19 / B28 / B39 / B41 / B42",
       "nr_bands": "n1 / n3 / n28 / n77 / n78 / n79",
-      "felica": "販売元/個別仕様で確認",
+      "felica": "非対応",
       "article_url": "/ja/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/",
       "source_urls": [
-        "https://www.softbank.jp/mobile/support/smartphone/list/"
+        "https://www.softbank.jp/mobile/support/smartphone/list/",
+        "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+        "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+        "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+        "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
       ],
       "evidence_level": "公式仕様・SolQvia仕様評価",
-      "note": "",
-      "sim_config_en": "eSIM: check official model specification; physical SIM: check official model specification",
-      "felica_en": "Check the exact Japanese carrier model specification",
+      "note": "A402KCの国内向け仕様を再確認。LTE B21/B26非対応、B39/B41対応。nanoSIM/eSIM対応。カメラ非搭載のeSIMは手動設定。SolQvia実機未検証。個人向け発売日は2025-12-18を維持。",
+      "sim_config_en": "nano-SIM + eSIM; simultaneous use documented; no SolQvia runtime test",
+      "felica_en": "Not supported",
       "evidence_level_en": "Japan carrier sales record + existing primary-source validation",
-      "region_en": "Japan"
+      "region_en": "Japan",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A402KC: domestic bands, model number, SIM/eSIM, VoLTE, FeliCa; prior release record retained",
+        "official_sources": [
+          "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+          "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "carrier-406725af577e-au",
@@ -16381,24 +16452,34 @@
       "region": "日本・米国等",
       "channel": "Apple regional model",
       "release_date": "2026-03-11",
-      "sim_config": "日本向けA3575：eSIM専用（デュアルeSIM、物理SIM非対応）",
+      "sim_config": "eSIM専用／デュアルeSIM（物理SIM非対応）",
       "esim_status": "対応",
       "physical_sim_status": "非対応",
       "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
       "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "対応",
-      "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
+      "felica": "日本仕様にFeliCa掲載",
+      "article_url": "/ja/technology/smartphone/iphone-17e-japan-global-sim-c1x-band-differences/",
       "source_urls": [
         "https://www.apple.com/jp/iphone-17e/specs/",
-        "https://support.apple.com/ja-jp/108044",
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
       "evidence_level": "Apple地域型番一次情報＋既存検証",
-      "note": "地域型番の存在を示す行。SIM構成・技適・日本キャリア実用可否は型番ごとに別判定。",
-      "sim_config_en": "Check the Apple specification for this regional hardware model; do not infer SIM layout from the Japan variant.",
-      "felica_en": "Check the regional Apple specification",
+      "note": "国内販売モデルA3575。eSIM専用、デュアルeSIM。海外A3634/A3635のSIM構成・Bandを日本版から推定しない。SolQvia実機未検証。",
+      "sim_config_en": "Dual eSIM; no physical SIM tray",
+      "felica_en": "FeliCa listed in Japan specification",
       "evidence_level_en": "Apple regional model-number primary source + existing validation",
-      "region_en": "Japan / United States and selected markets"
+      "region_en": "Japan / United States and selected markets",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3575 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "iphone-region-iPhone-17e-A3635",
@@ -16409,24 +16490,36 @@
       "region": "中国本土",
       "channel": "Apple regional model",
       "release_date": "2026-03-11",
-      "sim_config": "地域別SIM構成は当該地域のApple公式仕様で確認",
-      "esim_status": "要地域確認",
-      "physical_sim_status": "要地域確認",
-      "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
-      "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "地域版仕様で確認",
-      "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
+      "sim_config": "nanoSIM＋eSIMまたはデュアルeSIM（中国本土購入機は最大2つのeSIM保存・地域制約）",
+      "esim_status": "対応",
+      "physical_sim_status": "対応",
+      "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B66",
+      "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n25 / n26 / n28 / n30 / n38 / n40 / n41 / n48 / n66 / n70 / n75 / n77 / n78 / n79",
+      "felica": "地域別交通系ICカード条件を確認（実機未検証）",
+      "article_url": "/ja/technology/smartphone/iphone-17e-japan-global-sim-c1x-band-differences/",
       "source_urls": [
-        "https://www.apple.com/jp/iphone-17e/specs/",
+        "https://www.apple.com.cn/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
         "https://support.apple.com/ja-jp/108044",
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+        "https://support.apple.com/ja-jp/123879"
       ],
       "evidence_level": "Apple地域型番一次情報＋既存検証",
-      "note": "地域型番の存在を示す行。SIM構成・技適・日本キャリア実用可否は型番ごとに別判定。",
-      "sim_config_en": "Check the Apple specification for this regional hardware model; do not infer SIM layout from the Japan variant.",
-      "felica_en": "Check the regional Apple specification",
+      "note": "中国本土のeSIMは対応機種・店頭本人確認が必要。中国本土滞在中は国外eSIM追加不可。国外では位置情報サービスを有効にして追加。国内キャリア実動作は未検証。",
+      "sim_config_en": "nano-SIM + eSIM or dual eSIM; China-mainland activation restrictions and maximum two stored eSIMs",
+      "felica_en": "Check transit-card conditions; no SolQvia field test",
       "evidence_level_en": "Apple regional model-number primary source + existing validation",
-      "region_en": "China mainland"
+      "region_en": "China mainland",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3635 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://www.apple.com.cn/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044",
+          "https://support.apple.com/ja-jp/123879"
+        ],
+        "solqvia_real_device_tested": false
+      }
     },
     {
       "id": "iphone-region-iPhone-17e-A3634",
@@ -16437,59 +16530,69 @@
       "region": "その他",
       "channel": "Apple regional model",
       "release_date": "2026-03-11",
-      "sim_config": "地域別SIM構成は当該地域のApple公式仕様で確認",
-      "esim_status": "要地域確認",
-      "physical_sim_status": "要地域確認",
-      "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B14 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B29 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66 / B71",
-      "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n28 / n29 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n71 / n75 / n77 / n78 / n79",
-      "felica": "地域版仕様で確認",
-      "article_url": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
+      "sim_config": "nanoSIM＋eSIMまたはデュアルeSIM",
+      "esim_status": "対応",
+      "physical_sim_status": "対応",
+      "lte_bands": "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B17 / B18 / B19 / B20 / B25 / B26 / B28 / B30 / B32 / B34 / B38 / B39 / B40 / B41 / B42 / B48 / B53 / B66",
+      "nr_bands": "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n25 / n26 / n28 / n30 / n38 / n40 / n41 / n48 / n53 / n66 / n70 / n75 / n77 / n78 / n79",
+      "felica": "地域別交通系ICカード条件を確認（実機未検証）",
+      "article_url": "/ja/technology/smartphone/iphone-17e-japan-global-sim-c1x-band-differences/",
       "source_urls": [
-        "https://www.apple.com/jp/iphone-17e/specs/",
-        "https://support.apple.com/ja-jp/108044",
-        "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+        "https://www.apple.com/uk/iphone-17e/specs/",
+        "https://www.apple.com/jp/iphone/cellular/",
+        "https://support.apple.com/ja-jp/108044"
       ],
       "evidence_level": "Apple地域型番一次情報＋既存検証",
-      "note": "地域型番の存在を示す行。SIM構成・技適・日本キャリア実用可否は型番ごとに別判定。",
-      "sim_config_en": "Check the Apple specification for this regional hardware model; do not infer SIM layout from the Japan variant.",
-      "felica_en": "Check the regional Apple specification",
+      "note": "英国等の地域モデル。日本の主要Bandに対応するが国内キャリア実動作は未検証。",
+      "sim_config_en": "nano-SIM + eSIM or dual eSIM",
+      "felica_en": "Check transit-card conditions; no SolQvia field test",
       "evidence_level_en": "Apple regional model-number primary source + existing validation",
-      "region_en": "Other regions"
+      "region_en": "Other regions",
+      "phase181_review": {
+        "checked_at": "2026-12-07",
+        "scope": "A3634 regional SIM and LTE/NR specification",
+        "official_sources": [
+          "https://www.apple.com/uk/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ],
+        "solqvia_real_device_tested": false
+      }
     }
   ],
   "spotlights": [
     {
       "family": "iPhone 17e",
       "brand": "Apple",
-      "checked_at": "2026-08-08",
+      "checked_at": "2026-12-07",
       "variants": [
         {
           "region": "Japan / US-group",
           "model_number": "A3575",
           "sim": "eSIM only; no physical SIM tray in Japan and the other A3575 trayless markets",
           "felica": "Japan spec: FeliCa supported",
-          "key_bands": "Japan A3575 includes LTE B19 and 5G n79",
+          "key_bands": "LTE B19/B42 and 5G n79 listed; see exact regional band table",
           "source": "https://support.apple.com/en-us/108044"
         },
         {
           "region": "UK / India / other regions",
           "model_number": "A3634",
-          "sim": "nano-SIM + eSIM",
+          "sim": "nano-SIM + eSIM or dual eSIM",
           "felica": "Check regional Apple Pay/transit support separately",
-          "key_bands": "Regional radio specification differs from A3575; verify the exact destination carrier bands",
+          "key_bands": "LTE B19/B42 and 5G n79 listed; see exact regional band table",
           "source": "https://www.apple.com/uk/iphone-17e/specs/"
         },
         {
           "region": "China mainland",
           "model_number": "A3635",
-          "sim": "nano-SIM + eSIM; Apple documents eSIM support for iPhone 17e in China mainland",
+          "sim": "nano-SIM + eSIM or dual eSIM; max 2 stored eSIMs and mainland activation restrictions",
           "felica": "Japan transit/payment support is a separate check",
-          "key_bands": "Use the A3635 regional radio specification",
-          "source": "https://support.apple.com/zh-cn/126470"
+          "key_bands": "LTE B19/B42 and 5G n79 listed; see exact regional band table",
+          "source": "https://support.apple.com/ja-jp/123879"
         }
       ],
-      "takeaway_ja": "同じiPhone 17eでも、日本版A3575は物理SIM非対応。一方A3634/A3635系にはSIMトレイがあるため、型番確認を省略できません。",
-      "takeaway_en": "The same iPhone 17e name can hide a different SIM layout: A3575 is trayless in Japan, while A3634/A3635 regional versions have a physical SIM path."
+      "takeaway_ja": "3モデルともn79を公式掲載。A3575はeSIM専用、A3634/A3635はnanoSIM＋eSIM／デュアルeSIM。中国本土購入機のeSIMには保存数・設定場所の制約があります。",
+      "takeaway_en": "All three models list n79. A3575 is eSIM-only; A3634 and A3635 support nano-SIM/eSIM, with mainland-China activation and storage restrictions for A3635."
     },
     {
       "family": "Google Pixel 10",
