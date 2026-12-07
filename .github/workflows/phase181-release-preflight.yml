@@ -1,0 +1,81 @@
+name: Phase181 branch-only release preflight
+on:
+  push:
+    branches:
+      - phase181-pixel-recovery-20261207
+    paths:
+      - .github/workflows/phase181-release-preflight.yml
+permissions:
+  contents: read
+concurrency:
+  group: phase181-release-preflight
+  cancel-in-progress: false
+jobs:
+  sync-and-audit:
+    if: github.ref == 'refs/heads/phase181-pixel-recovery-20261207'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout exact recovery commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Sync and validate purchase-flow DB
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = phase181-pixel-recovery-20261207
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          mkdir -p scripts/reports
+          node scripts/phase181-purchase-flow-sync.mjs --write > "$RUNNER_TEMP/purchase-sync-write.json"
+          node scripts/phase181-purchase-flow-sync.mjs > "$RUNNER_TEMP/purchase-sync-verify.json"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const before=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/purchase-sync-write.json','utf8'));
+          const after=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/purchase-sync-verify.json','utf8'));
+          if(before.target_records!==5||after.target_records!==5||after.total_records!==515||after.high_priority!==331||after.change_needed!==false)throw Error('Purchase-flow invariant failed');
+          fs.writeFileSync('scripts/reports/phase181-purchase-flow-sync-result.json',JSON.stringify({source_commit:process.env.GITHUB_SHA,sync:before,verification:after},null,2)+'\n');
+          NODE
+          cat scripts/reports/phase181-purchase-flow-sync-result.json
+      - name: Full static cross-page audit
+        id: audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check scripts/phase181-cross-page-audit.mjs
+          status=0
+          node scripts/phase181-cross-page-audit.mjs scripts/reports/phase181-full-site-audit-v1.json || status=$?
+          test "$status" -le 1
+          test -s scripts/reports/phase181-full-site-audit-v1.json
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const a=JSON.parse(fs.readFileSync('scripts/reports/phase181-full-site-audit-v1.json','utf8'));
+          if(a.source_commit!==process.env.GITHUB_SHA||a.summary.sitemap_urls!==802||a.summary.listed_html_checked!==802)throw Error('Audit scope incomplete');
+          console.log(JSON.stringify(a.summary,null,2));
+          NODE
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+      - name: Record results on recovery branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = phase181-pixel-recovery-20261207
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          git add -- assets/data/phase119-used-smartphone-purchase-flow-v1.json scripts/reports/phase181-purchase-flow-sync-result.json scripts/reports/phase181-full-site-audit-v1.json
+          if git diff --cached --name-only | grep -Ev '^(assets/data/phase119-used-smartphone-purchase-flow-v1\.json|scripts/reports/phase181-purchase-flow-sync-result\.json|scripts/reports/phase181-full-site-audit-v1\.json)$'; then
+            echo 'Unexpected staged path'; exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Phase181-8: sync purchase flow and record full static audit'
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - name: Enforce static release gate
+        env:
+          AUDIT_STATUS: ${{ steps.audit.outputs.status }}
+        run: test "$AUDIT_STATUS" = 0
