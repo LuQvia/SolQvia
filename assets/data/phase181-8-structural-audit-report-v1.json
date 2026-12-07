@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "release": "phase181-8-structural-audit",
+  "checked_at": "2026-12-08",
+  "baseline_commit": "0042defb19fd7dd3fb4c6107a9bc2ee73c5e868e",
+  "hreflang_repair_commit": "a88045c3779eac8102d5241be39b2a6381a84195",
+  "verified": {
+    "sitemap_urls": 802,
+    "unique_urls": 802,
+    "missing_html": 0,
+    "empty_html": 0,
+    "ja": 596,
+    "en": 205,
+    "root": 1,
+    "repo_html": 1720,
+    "other_html": 918,
+    "non_https_urls": 0,
+    "robots_allows_crawl": true,
+    "en_same_slug_ja_unlisted": 21,
+    "ja_counterparts_existing_noindex": 21,
+    "edited_html": 42,
+    "hreflang_links_removed": 84,
+    "canonical_and_robots_preserved": true,
+    "aquos_japanese_article_and_breadcrumb_identity_fixed": true,
+    "aquos_en_source_link_fixed": true
+  },
+  "purchase_flow": {
+    "source": "phase116-used-smartphone-model-check-v1.json",
+    "records": 515,
+    "changed_target_records": 5,
+    "unchanged_other_records": 510,
+    "old_high_priority": 332,
+    "expected_new_high_priority": 331,
+    "other_counts_unchanged": true,
+    "full_blob_write_pending": true
+  },
+  "full_content_scan": {
+    "executed": false,
+    "reason": "Git clone and full archive unavailable in current environment; connector per-call limits prevent scanning all HTML here.",
+    "audit_script": "scripts/phase181-cross-page-audit.mjs",
+    "fixture_test": "pass"
+  },
+  "policy": "Preserve intentionally noindexed Japanese pages. Do not reindex without content review. Restore reciprocal hreflang only for indexable, canonical equivalents. Language-navigation links preserved.",
+  "not_verified": [
+    "All 802 HTML bodies and live HTTP status",
+    "All 918 non-sitemap HTML classifications",
+    "Browser/runtime",
+    "External primary source validity",
+    "Google index coverage",
+    "Semantic bilingual parity"
+  ]
+}
