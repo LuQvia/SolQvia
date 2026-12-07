@@ -107,8 +107,8 @@
     "smartphone_records": 515,
     "official_source_records": 515,
     "real_device_records": 0,
-    "sim_verified_records": 183,
-    "esim_confirmed_records": 133
+    "sim_verified_records": 184,
+    "esim_confirmed_records": 134
   },
   "luqevora": {
     "ja_url": "https://luqevora.com/ja/mobile-connectivity/used-smartphone-buying-guide/",
@@ -6116,7 +6116,7 @@
     {
       "id": "smartphone-c59365d5ba38",
       "model_name": "DIGNO BX3 カメラレス",
-      "model_number": "",
+      "model_number": "A402KC",
       "brand": "KYOCERA",
       "original_carrier": "SoftBank",
       "release_date": "2025-12-18",
@@ -6129,39 +6129,43 @@
         "ja": "公式仕様＋SolQvia技術評価",
         "en": "Official specifications + SolQvia technical assessment",
         "has_real_device": false,
-        "source_count": 1,
+        "source_count": 5,
         "source_urls": [
-          "https://www.softbank.jp/mobile/support/smartphone/list/"
+          "https://www.softbank.jp/mobile/support/smartphone/list/",
+          "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+          "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
         ]
       },
       "network": {
-        "sim_esim": "周波数表では確認不可。個別機種の公式仕様ページで最終確認",
-        "sim_status": "unverified",
-        "supports_esim": false,
-        "supports_physical_sim": false,
-        "lte_bands": "B28 / B18 / B26 / B19 / B8 / B3 / B1 / B42",
+        "sim_esim": "nanoSIM / eSIM（物理SIMとeSIMの同時利用は公式取説に記載）",
+        "sim_status": "dual",
+        "supports_esim": true,
+        "supports_physical_sim": true,
+        "lte_bands": "B1 / B3 / B8 / B18 / B19 / B28 / B39 / B41 / B42",
         "nr_bands": "n1 / n3 / n28 / n77 / n78 / n79",
-        "volte_ims": "販売元キャリアでの音声対応を基準。持ち込み先のVoLTE/IMSはBand一致とは別確認",
+        "volte_ims": "VoLTE・VoLTE（HD+）は販売元公式仕様で対応。他社回線での実動作は未検証。",
         "fit": {
           "NTTドコモ": {
             "rating": "○",
-            "basis": "主要LTE Band適合による技術評価",
-            "note": "B19/B21あり。n79=あり。VoLTE/IMS・動作保証は別確認"
+            "basis": "主要LTE Band一致による技術評価",
+            "note": "B1/B3/B19/B28・n78/n79掲載。B21非対応。VoLTE/IMS・実動作は別確認"
           },
           "au": {
             "rating": "○",
-            "basis": "主要LTE Band適合による技術評価",
-            "note": "B18/B26あり。n77/n78=あり。VoLTE/IMS・動作保証は別確認"
+            "basis": "主要LTE Band一致による技術評価",
+            "note": "B18対応、B26非対応。n77/n78掲載。VoLTE/IMS・実動作は別確認"
           },
           "SoftBank": {
             "rating": "◎",
             "basis": "販売元キャリア",
-            "note": "販売元での公式対応を基準。B8=あり、n77=あり"
+            "note": "B8/B41・n77掲載。契約条件を確認。SolQvia実機未検証"
           },
           "楽天モバイル": {
             "rating": "○",
-            "basis": "主要LTE Band適合による技術評価",
-            "note": "B3あり。n77=あり。VoLTE/IMS・動作保証は別確認"
+            "basis": "主要LTE Band一致による技術評価",
+            "note": "B3・n77掲載、B26非対応。VoLTE/IMS・実動作は別確認"
           }
         }
       },
@@ -6177,13 +6181,13 @@
       "gaps_ja": [
         "SolQvia実機確認なし",
         "通話・SMS・RCSのSolQvia実機確認なし",
-        "デュアルSIM構成は型番別確認が必要",
+        "物理SIM＋eSIMの同時利用は公式取説に記載。実動作は未検証",
         "端子規格の型番別確認が不足"
       ],
       "gaps_en": [
         "No SolQvia real-device observation",
         "No SolQvia real-device voice/SMS/RCS confirmation",
-        "Dual-SIM capability needs exact-model confirmation",
+        "Physical SIM + eSIM is documented; actual operation remains untested",
         "Exact connector capability is not confirmed"
       ],
       "links": {
@@ -6193,6 +6197,16 @@
         "evidence": "/{lang}/technology/smartphone/real-device-verification-ledger/?record=smartphone-c59365d5ba38",
         "article_ja": "/ja/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/",
         "article_en": "/en/technology/smartphone/digno-bx3-softbank-2025-carrier-compatibility/"
+      },
+      "phase181_identity_review": {
+        "checked_at": "2026-12-07",
+        "scope": "Exact model identity and, where present, verified SIM / domestic network specifications. Support, repair, account and runtime evidence unchanged.",
+        "official_sources": [
+          "https://www.softbank.jp/mobile/products/smartphone/digno-bx3-cameraless/",
+          "https://www.softbank.jp/mobile/set/common/pdf/products/digno-bx3-cameraless/spectrum.pdf",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/menu/43030/",
+          "https://www.softbank.jp/mobile/support/manual/smartphone/digno-bx3-cameraless/detail/142339/"
+        ]
       }
     },
     {
@@ -39258,7 +39272,7 @@
     {
       "id": "smartphone-703a3a66b983",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "original_carrier": "NTTドコモ",
       "release_date": "2026-03-11",
@@ -39271,9 +39285,12 @@
         "ja": "公式仕様＋SolQvia技術評価",
         "en": "Official specifications + SolQvia technical assessment",
         "has_real_device": false,
-        "source_count": 1,
+        "source_count": 4,
         "source_urls": [
-          "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html"
+          "https://www.docomo.ne.jp/info/news_release/2026/03/03_00.html",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
         ]
       },
       "network": {
@@ -39331,12 +39348,21 @@
         "evidence": "/{lang}/technology/smartphone/real-device-verification-ledger/?record=smartphone-703a3a66b983",
         "article_ja": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
         "article_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/"
+      },
+      "phase181_identity_review": {
+        "checked_at": "2026-12-07",
+        "scope": "Exact model identity and, where present, verified SIM / domestic network specifications. Support, repair, account and runtime evidence unchanged.",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ]
       }
     },
     {
       "id": "smartphone-a135ae6593c3",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "original_carrier": "SoftBank",
       "release_date": "2026-03-11",
@@ -39349,9 +39375,12 @@
         "ja": "公式仕様＋SolQvia技術評価",
         "en": "Official specifications + SolQvia technical assessment",
         "has_real_device": false,
-        "source_count": 1,
+        "source_count": 4,
         "source_urls": [
-          "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/"
+          "https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
         ]
       },
       "network": {
@@ -39409,12 +39438,21 @@
         "evidence": "/{lang}/technology/smartphone/real-device-verification-ledger/?record=smartphone-a135ae6593c3",
         "article_ja": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
         "article_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/"
+      },
+      "phase181_identity_review": {
+        "checked_at": "2026-12-07",
+        "scope": "Exact model identity and, where present, verified SIM / domestic network specifications. Support, repair, account and runtime evidence unchanged.",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ]
       }
     },
     {
       "id": "smartphone-f4af5911098c",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "original_carrier": "au",
       "release_date": "2026-03-11",
@@ -39427,9 +39465,12 @@
         "ja": "公式仕様＋SolQvia技術評価",
         "en": "Official specifications + SolQvia technical assessment",
         "has_real_device": false,
-        "source_count": 1,
+        "source_count": 4,
         "source_urls": [
-          "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html"
+          "https://newsroom.kddi.com/news/detail/kddi_nr-948_4355.html",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
         ]
       },
       "network": {
@@ -39487,12 +39528,21 @@
         "evidence": "/{lang}/technology/smartphone/real-device-verification-ledger/?record=smartphone-f4af5911098c",
         "article_ja": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
         "article_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/"
+      },
+      "phase181_identity_review": {
+        "checked_at": "2026-12-07",
+        "scope": "Exact model identity and, where present, verified SIM / domestic network specifications. Support, repair, account and runtime evidence unchanged.",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ]
       }
     },
     {
       "id": "smartphone-e5209dbbacb3",
       "model_name": "iPhone 17e",
-      "model_number": "",
+      "model_number": "A3575",
       "brand": "Apple",
       "original_carrier": "楽天モバイル",
       "release_date": "2026-03-11",
@@ -39505,9 +39555,12 @@
         "ja": "公式仕様＋SolQvia技術評価",
         "en": "Official specifications + SolQvia technical assessment",
         "has_real_device": false,
-        "source_count": 1,
+        "source_count": 4,
         "source_urls": [
-          "https://network.mobile.rakuten.co.jp/info/iphone-260304/"
+          "https://network.mobile.rakuten.co.jp/info/iphone-260304/",
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
         ]
       },
       "network": {
@@ -39565,6 +39618,15 @@
         "evidence": "/{lang}/technology/smartphone/real-device-verification-ledger/?record=smartphone-e5209dbbacb3",
         "article_ja": "/ja/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/",
         "article_en": "/en/technology/smartphone/iphone-17e-2026-japan-region-esim-band-carrier-compatibility/"
+      },
+      "phase181_identity_review": {
+        "checked_at": "2026-12-07",
+        "scope": "Exact model identity and, where present, verified SIM / domestic network specifications. Support, repair, account and runtime evidence unchanged.",
+        "official_sources": [
+          "https://www.apple.com/jp/iphone-17e/specs/",
+          "https://www.apple.com/jp/iphone/cellular/",
+          "https://support.apple.com/ja-jp/108044"
+        ]
       }
     },
     {

@@ -152,7 +152,7 @@
   ],
   "counts": {
     "device_records": 550,
-    "exact_dual_inventory_records": 116,
+    "exact_dual_inventory_records": 117,
     "exact_dual_esim_text_records": 84,
     "exact_dual_physical_text_records": 12,
     "platform_conditional_dual_esim_records": 80,

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "release": "phase181-6-derived-data-and-preflight",
+  "checked_at": "2026-12-07",
+  "source_commit": "aa65612a425982046fe9ae9d4741bbf5d5d0ff2a",
+  "verified_static_scope": {
+    "sitemap_urls": 802,
+    "unique_urls": 802,
+    "missing_html_files": 0,
+    "ja": 596,
+    "en": 205,
+    "root": 1,
+    "modified_articles": 12,
+    "broken_local_fragments": 0,
+    "missing_internal_targets": 0,
+    "duplicate_ids": 0,
+    "jsonld_parse_errors": 0,
+    "canonical_matches": 12
+  },
+  "derived_datasets": [
+    {
+      "path": "assets/data/phase102-communication-compatibility-lab-v1.json",
+      "blob_sha": "39e8d6ee15a51c2f8ff2aa692ba287967455fbb3",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase105-device-migration-safety-v1.json",
+      "blob_sha": "1eeec625c3b1473e2a99e8fbc734883891462c57",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase106-os-update-carrier-issue-database-v1.json",
+      "blob_sha": "cc94b14f44597b9000552f81f07bd3225d839206",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase107-lost-stolen-account-recovery-v1.json",
+      "blob_sha": "a74da09d2829807efdcaa603af3fe7f73ec82c96",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase108-satellite-emergency-connectivity-v1.json",
+      "blob_sha": "b01af87c45578f39df7bf92fad38d2a33379fa3b",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase109-usb-c-peripheral-compatibility-v1.json",
+      "blob_sha": "8c7facc122a734884c16abec3ecee4b92255a29d",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase115-used-smartphone-purchase-safety-v1.json",
+      "blob_sha": "441ccb978c4fd96541f16591eb3b5a7f922b218a",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase116-used-smartphone-model-check-v1.json",
+      "blob_sha": "ae25d33a3414522b79a5946a6a46934f8a9014eb",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase117-os-security-support-lifecycle-v1.json",
+      "blob_sha": "c4a17912befc66f55f79528a7973e8a76b95ac40",
+      "updated_rows": 5
+    },
+    {
+      "path": "assets/data/phase118-repair-parts-battery-service-v1.json",
+      "blob_sha": "34b1729721dcd760540a89e067cabf63cd261eea",
+      "updated_rows": 5
+    }
+  ],
+  "dual_counter": 117,
+  "unchanged_runtime_and_test_evidence": true,
+  "blocked_file": "assets/data/phase119-used-smartphone-purchase-flow-v1.json",
+  "blocker": "Two connector upload attempts failed with HTTP/2 transport error; original file retained. Local targeted sync script prepared, not executed in full repository.",
+  "audit_script": "scripts/phase181-site-preflight.mjs",
+  "audit_script_status": "Syntax checked only. Full 802-page content scan not executed.",
+  "sync_script": "scripts/phase181-purchase-flow-sync.mjs",
+  "historical_content_audit": {
+    "source": "assets/data/phase111-content-quality-audit-v1.json",
+    "date": "2026-08-09",
+    "matched_current_sitemap": 788,
+    "similarity_gte_0_95": 3,
+    "warning": "Historical scores, not a current full-content scan."
+  },
+  "remaining": [
+    "Run purchase-flow synchronization and verify",
+    "Run full site preflight",
+    "Audit English article counterparts and other derived records",
+    "Browser and live deployment tests",
+    "Google Search Console indexing checks"
+  ]
+}
