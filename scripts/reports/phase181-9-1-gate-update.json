@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "14584457996f3fa214e82a44a29081256014470b",
+  "scope": "Phase181-9.1 editorial gate tightening",
+  "prior_review_baseline": 28,
+  "new_review_baseline": 0,
+  "repetition": {
+    "prior_groups": 55,
+    "current_groups": 58,
+    "removed_groups": 2,
+    "new_groups": 5,
+    "explanation": "Five common evidence, compatibility and safe MNP statements cross the repetition threshold, while two prior generic compatibility/variant warnings no longer do. Group count is not an independent content quality score. Review article-specific usefulness separately."
+  },
+  "remaining_work": [
+    "Review 177 other listed English pages against their Japanese counterparts; semantic and current-source verification remains incomplete.",
+    "Review 58 repeated paragraph groups, prioritizing generic troubleshooting and variant record templates, and preserve necessary safety, shared procedures and privacy disclosures.",
+    "Audit cross-page and structured database consistency of A2782 Japan versus A2595 other-region iPhone SE (3rd generation) records; the current correction covered the target English article metadata and body only.",
+    "Browser-based diagnostic verification and production indexing remain outstanding."
+  ]
+}

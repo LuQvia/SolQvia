@@ -6,7 +6,7 @@ The read-only GitHub Actions workflow `SolQvia static quality gate` checks each 
 
 - 802 sitemap URLs; 1,720 tracked HTML pages; 918 noindex pages.
 - No hard static findings, missing anchor or breadcrumb findings, or duplicate titles/descriptions.
-- The 28 existing English editorial placeholder findings are an explicit temporary review baseline; removal is encouraged and new findings fail the check.
+- Phase181-9.1 reconciled all 28 English pages with their existing Japanese counterparts and removed 82 placeholder occurrences. The static review baseline is now zero; any new review finding fails the check. This is not a guarantee of complete translation quality or factual freshness.
 - The SC-51B template carry-over detector checks all tracked HTML and the known 130-page device article cohort. A newly detected candidate must be reviewed rather than automatically removed. Genuine comparison links require contextual review; the gate does not establish general factual accuracy.
 - The existing five-record purchase-flow synchronization check must produce no changes (515 total, 331 high priority).
 

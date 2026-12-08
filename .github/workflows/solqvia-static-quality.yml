@@ -40,12 +40,9 @@ jobs:
           const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
           const dir=process.env.RUNNER_TEMP+'/solqvia-quality/';
           const a=read(dir+'static.json'),r=read(dir+'reference.json'),p=read(dir+'purchase-flow.json');
-          const baseline=read('scripts/reports/phase181-8-4-full-site-audit.json');
-          const allowed=new Set(baseline.review.filter(x=>x.kind==='english_placeholder').map(x=>JSON.stringify(x)));
           if(!a.summary.pass||a.issues.length||a.summary.sitemap_urls!==802||a.summary.listed_html_checked!==802||a.summary.all_html_classified!==1720||a.summary.nonlisted_html.noindex!==918)throw Error('Static integrity or approved index scope changed');
           if(a.summary.duplicate_title_groups||a.summary.duplicate_description_groups)throw Error('Duplicate metadata');
-          const unexpected=a.review.filter(x=>!allowed.has(JSON.stringify(x)));
-          if(unexpected.length)throw Error('New review findings '+JSON.stringify(unexpected));
+          if(a.summary.review_count!==0||a.review.length!==0)throw Error('Static review findings '+JSON.stringify(a.review));
           if(!r.summary.pass||r.summary.hard_issues||r.summary.review_candidates||r.summary.tracked_html!==1720||r.summary.known_checked!==130)throw Error('Known reference quality gate failed');
           if(p.target_records!==5||p.total_records!==515||p.high_priority!==331||p.change_needed!==false)throw Error('Purchase flow recovery baseline changed');
           console.log(JSON.stringify({static:'pass',reference:'pass',purchase_flow:'pass',remaining_english_review:a.summary.review_count,release_scope:'recovery baseline only; browser, external source validity, and live Google indexing not established'},null,2));
