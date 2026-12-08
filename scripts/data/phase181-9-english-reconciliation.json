@@ -1,0 +1,733 @@
+{
+  "mnp": {
+    "cr-mobile-sim-mnp-reservation-number-guide": {
+      "one": "The recorded Xmobile support page describes the reservation-number method. Use One-Stop only if the receiving provider offers it for this exact service.",
+      "timing": "About four days after acceptance; sent to the registered email address.",
+      "validity": "14 days from issuance according to the recorded Xmobile instructions.",
+      "method": "Xmobile MY PAGE → Change contract details → Cancellation/MNP guide → Request MNP reservation number → review the notices and proceed.",
+      "block": "This service is listed under the shared Xmobile procedure. Verify the registered email address, and do not confuse ordinary cancellation with number transfer. The recorded instructions say monthly charges are not prorated for a mid-month transfer.",
+      "steps": [
+        "Sign in to Xmobile MY PAGE and select the correct contract.",
+        "Open the cancellation/MNP guide and choose the reservation-number request, not ordinary cancellation.",
+        "Review the notices and submit the MNP request.",
+        "Check the registered email after the stated processing period; confirm the number and its expiry.",
+        "Complete activation with the new provider before the number expires. The old line ends on completed port-out; do not separately cancel it first."
+      ],
+      "name": "CR MOBILE SIM"
+    },
+    "livedoor-mobile-sim-mnp-reservation-number-guide": {
+      "one": "The recorded Xmobile support page describes the reservation-number method. Use One-Stop only if the receiving provider offers it for this exact service.",
+      "timing": "About four days after acceptance; sent to the registered email address.",
+      "validity": "14 days from issuance according to the recorded Xmobile instructions.",
+      "method": "Xmobile MY PAGE → Change contract details → Cancellation/MNP guide → Request MNP reservation number → review the notices and proceed.",
+      "block": "This service is listed under the shared Xmobile procedure. Verify the registered email address, and do not confuse ordinary cancellation with number transfer. The recorded instructions say monthly charges are not prorated for a mid-month transfer.",
+      "steps": [
+        "Sign in to Xmobile MY PAGE and select the correct contract.",
+        "Open the cancellation/MNP guide and choose the reservation-number request, not ordinary cancellation.",
+        "Review the notices and submit the MNP request.",
+        "Check the registered email after the stated processing period; confirm the number and its expiry.",
+        "Complete activation with the new provider before the number expires. The old line ends on completed port-out; do not separately cancel it first."
+      ],
+      "name": "livedoor MOBILE SIM"
+    },
+    "metakozo-mobile-sim-mnp-reservation-number-guide": {
+      "one": "The recorded Xmobile support page describes the reservation-number method. Use One-Stop only if the receiving provider offers it for this exact service.",
+      "timing": "About four days after acceptance; sent to the registered email address.",
+      "validity": "14 days from issuance according to the recorded Xmobile instructions.",
+      "method": "Xmobile MY PAGE → Change contract details → Cancellation/MNP guide → Request MNP reservation number → review the notices and proceed.",
+      "block": "This service is listed under the shared Xmobile procedure. Verify the registered email address, and do not confuse ordinary cancellation with number transfer. The recorded instructions say monthly charges are not prorated for a mid-month transfer.",
+      "steps": [
+        "Sign in to Xmobile MY PAGE and select the correct contract.",
+        "Open the cancellation/MNP guide and choose the reservation-number request, not ordinary cancellation.",
+        "Review the notices and submit the MNP request.",
+        "Check the registered email after the stated processing period; confirm the number and its expiry.",
+        "Complete activation with the new provider before the number expires. The old line ends on completed port-out; do not separately cancel it first."
+      ],
+      "name": "MetaKozo MOBILE SIM"
+    },
+    "rerimoba-sim-mnp-reservation-number-guide": {
+      "one": "The recorded Xmobile support page describes the reservation-number method. Use One-Stop only if the receiving provider offers it for this exact service.",
+      "timing": "About four days after acceptance; sent to the registered email address.",
+      "validity": "14 days from issuance according to the recorded Xmobile instructions.",
+      "method": "Xmobile MY PAGE → Change contract details → Cancellation/MNP guide → Request MNP reservation number → review the notices and proceed.",
+      "block": "This service is listed under the shared Xmobile procedure. Verify the registered email address, and do not confuse ordinary cancellation with number transfer. The recorded instructions say monthly charges are not prorated for a mid-month transfer.",
+      "steps": [
+        "Sign in to Xmobile MY PAGE and select the correct contract.",
+        "Open the cancellation/MNP guide and choose the reservation-number request, not ordinary cancellation.",
+        "Review the notices and submit the MNP request.",
+        "Check the registered email after the stated processing period; confirm the number and its expiry.",
+        "Complete activation with the new provider before the number expires. The old line ends on completed port-out; do not separately cancel it first."
+      ],
+      "name": "Rerimoba SIM"
+    },
+    "xmobile-mnp-reservation-number-guide": {
+      "one": "The recorded Xmobile support page describes the reservation-number method. Use One-Stop only if the receiving provider offers it for this exact service.",
+      "timing": "About four days after acceptance; sent to the registered email address.",
+      "validity": "14 days from issuance according to the recorded Xmobile instructions.",
+      "method": "Xmobile MY PAGE → Change contract details → Cancellation/MNP guide → Request MNP reservation number → review the notices and proceed.",
+      "block": "The recorded shared procedure applies to the Shin and Green plans. Check the contract and registered email. The recorded instructions say monthly charges are not prorated for a mid-month transfer.",
+      "steps": [
+        "Sign in to Xmobile MY PAGE and select the correct contract.",
+        "Open the cancellation/MNP guide and choose the reservation-number request, not ordinary cancellation.",
+        "Review the notices and submit the MNP request.",
+        "Check the registered email after the stated processing period; confirm the number and its expiry.",
+        "Complete activation with the new provider before the number expires. The old line ends on completed port-out; do not separately cancel it first."
+      ],
+      "name": "Xmobile (Shin / Green plans)"
+    },
+    "daredemo-smartphone-mnp-reservation-number-guide": {
+      "name": "Daredemo Smartphone",
+      "one": "The recorded FAQ describes port-out with a reservation number. Confirm One-Stop availability in the receiving provider's current application.",
+      "timing": "No fixed port-out issuance time was specified in the reviewed FAQ. Ask the help desk.",
+      "validity": "Check the expiry provided with the issued number. The separate port-in requirement is a number valid for 15 days including issuance, with at least 12 days remaining.",
+      "method": "Contact the Daredemo Smartphone help desk to request an MNP reservation number.",
+      "block": "Do not assume a self-service web issuance screen or a fixed processing period. Prepare alternate access to essential SMS authentication before porting.",
+      "steps": [
+        "Contact the help desk for the eligible line and ask for timing and expiry.",
+        "Confirm the reservation-number procedure instead of ordinary cancellation.",
+        "Receive the number and check the receiving provider's remaining-validity requirement.",
+        "Complete the receiving-provider activation; retain account access until the transfer succeeds."
+      ]
+    },
+    "iijmio-mnp-reservation-number-guide": {
+      "name": "IIJmio",
+      "one": "The reviewed Japanese guide establishes the reservation-number route; current outbound One-Stop availability is not established by that source alone.",
+      "timing": "From the following day after 23:00 at the earliest to approximately four days.",
+      "validity": "15 days including the issuance date; number and expiry are sent to the registered email.",
+      "method": "Apply through the member-only web page. Telephone issuance is not supported in the recorded FAQ.",
+      "block": "A submitted cancellation request prevents issuance. Data-only SIM and SMS-only SIM are not eligible for port-out; certain plan changes and cancellation procedures are restricted while the number is being issued.",
+      "steps": [
+        "Confirm the selected line is voice-enabled and no cancellation request is pending.",
+        "Apply through the IIJmio member page, not by phone.",
+        "Allow the stated issuance period and check registered email.",
+        "Check the receiving carrier's required remaining validity and complete port-in."
+      ]
+    },
+    "lp-mobile-mnp-reservation-number-guide": {
+      "name": "LP Mobile",
+      "one": "The provider announced One-Stop support. The receiving provider must also support the method for this line.",
+      "timing": "No uniform issuance period for the reservation-number route was established in the reviewed public information.",
+      "validity": "Check the expiry displayed when issued.",
+      "method": "For One-Stop, select LP Mobile in the receiving provider's application. For a reservation number, consult the subscriber account or support center for the current procedure.",
+      "block": "Do not infer a specific reservation-number screen from older third-party instructions. Confirm identity and contract status with support if the request is blocked.",
+      "steps": [
+        "Check whether the receiving carrier offers One-Stop for LP Mobile.",
+        "If available, authenticate and consent using that workflow.",
+        "Otherwise ask LP Mobile's subscriber support how to request the reservation number and confirm timing.",
+        "Use only one method and complete receiving-carrier activation."
+      ]
+    },
+    "mineo-mnp-reservation-number-guide": {
+      "name": "mineo",
+      "one": "Supported when the receiving carrier offers it. If a reservation number is already issued and One-Stop cannot proceed, follow the guidance to reapply with that number.",
+      "timing": "Requests accepted 24 hours. Requests outside 09:02–20:59 are handled sequentially from 09:30 the next day; email notification by the following day according to the Japanese guide's source reviewed on 2026-09-23.",
+      "validity": "Confirm the number and expiry on the completion screen or notification.",
+      "method": "My Page → Support services → Cancellation / MNP reservation number issuance → select the line → consent → request. The recorded source states no issuance fee.",
+      "block": "If a number has already been issued, do not start a second conflicting One-Stop procedure. Check the existing number and use the receiving provider's supported route.",
+      "steps": [
+        "Log in to mineo My Page and choose the correct line.",
+        "Open the cancellation/MNP number menu, review the conditions and request the number.",
+        "Check the completion screen and registered contact email for the number and expiry.",
+        "If processing is pending, allow the documented service window; do not assume instant issuance.",
+        "Complete port-in through the selected method without ordinary cancellation first."
+      ],
+      "source": "https://support.mineo.jp/usqa/use/change/quit/40014508_8885.html",
+      "date": "2026-09-23"
+    },
+    "nifmo-mnp-reservation-number-guide": {
+      "name": "NifMo",
+      "one": "The reviewed official port-out instructions describe the reservation-number route. One-Stop availability is not established here.",
+      "timing": "Approximately one to two days after application; not immediate.",
+      "validity": "15 days from issuance.",
+      "method": "Use NifMo's cancellation/MNP transfer page to request port-out for a voice-enabled SIM.",
+      "block": "Data-only and SMS-only SIMs are ineligible. NifMo's ordinary cancellation cannot be reversed according to the recorded source, so distinguish it from port-out.",
+      "steps": [
+        "Verify voice-enabled SIM eligibility.",
+        "Open NifMo's MNP transfer procedure, not ordinary cancellation.",
+        "Allow the stated one-to-two-day processing period and confirm the expiry.",
+        "Finish the receiving provider's application while sufficient validity remains."
+      ]
+    },
+    "yu-mobile-mnp-reservation-number-guide": {
+      "name": "y.u mobile",
+      "one": "The recorded official help describes the reservation-number method; outbound One-Stop was not confirmed.",
+      "timing": "May take up to two days.",
+      "validity": "15 days including the date of issue.",
+      "method": "My Page → Confirm/change contract details → Change for the selected SIM → Issue MNP reservation number.",
+      "block": "An invalid payment method prevents issuance and can cancel an issued number. For plans with multiple SIMs, verify the selected SIM and contract state.",
+      "steps": [
+        "Check payment method and select the correct SIM in My Page.",
+        "Request the MNP number under that SIM rather than cancelling the plan.",
+        "Allow up to two days, check number and expiry, and keep payment details valid.",
+        "Complete the receiving-provider activation within the required validity window."
+      ]
+    }
+  },
+  "device": {
+    "anshin-family-smartphone-softbank-2024-carrier-compatibility": {
+      "name": "Anshin Family Smartphone",
+      "variant": "This record concerns the SoftBank sales version. Its carrier frequency table does not establish SIM/eSIM or FeliCa capabilities, and the exact model number is not registered in the reviewed record. Confirm the device label and individual specification before purchasing an eSIM or an overseas variant. B8 and n77 are listed, whereas B19/B21 and B18/B26 are not listed.",
+      "fits": [
+        [
+          "Partial / limited",
+          "B19/B21 not listed",
+          "n79 not listed; check coverage and voice."
+        ],
+        [
+          "Partial / limited",
+          "B18/B26 not listed",
+          "n77 is listed, but missing LTE coverage bands remain a limitation."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; B8 and n77 listed",
+          "Verify the exact service."
+        ],
+        [
+          "Major-band fit",
+          "B3 and n77 listed",
+          "Voice/IMS and provider support require separate confirmation."
+        ]
+      ]
+    },
+    "aquos-sense4-plus-rakuten-carrier-compatibility": {
+      "name": "AQUOS sense4 plus",
+      "fields": {
+        "VoLTE / IMS": "The reviewed Japanese record lists official VoLTE support for Rakuten Mobile, Docomo, au and SoftBank. Current plan/IMS support still requires confirmation.",
+        "FeliCa": "Supported (Osaifu-Keitai)."
+      },
+      "variant": "The Rakuten Mobile sales version is an LTE-only device with two nanoSIM slots. Its exact regional model number was not established in the reviewed record. FeliCa and the recorded four-carrier VoLTE support distinguish it from variants without these features; do not assume overseas devices share them.",
+      "fits": [
+        [
+          "Major-band fit",
+          "B19; recorded VoLTE support",
+          "LTE only; check target plan."
+        ],
+        [
+          "Major-band fit",
+          "B18/B26; recorded VoLTE support",
+          "LTE only; check target plan."
+        ],
+        [
+          "Major-band fit",
+          "B8; recorded VoLTE support",
+          "LTE only; check target plan."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; recorded VoLTE support",
+          "LTE only; no 5G setting can add 5G hardware."
+        ]
+      ]
+    },
+    "f-51c-docomo-2023-carrier-compatibility": {
+      "name": "arrows N F-51C",
+      "variant": "F-51C is the Docomo sales model. Its domestic table lists B19/B21 and n79, but not B18/B26 or B8. SIM/eSIM and FeliCa are not established by the frequency table used here; verify the exact F-51C product specification before ordering a profile.",
+      "fits": [
+        [
+          "Strongest fit",
+          "Original seller; B19/B21 and n79 listed",
+          "Confirm contract and service."
+        ],
+        [
+          "Partial / limited",
+          "B18/B26 not listed",
+          "n78 listed; LTE coverage remains limited."
+        ],
+        [
+          "Partial / limited",
+          "B8 not listed",
+          "n77 not listed; voice support separate."
+        ],
+        [
+          "Major-band fit",
+          "B3 listed",
+          "n77 not listed; check VoLTE/IMS and BYOD support."
+        ]
+      ]
+    },
+    "galaxy-s21-ultra-5g-sc52b-japan-carrier-compatibility": {
+      "name": "Galaxy S21 Ultra 5G SC-52B",
+      "fields": {
+        "SIM / eSIM": "Physical nanoUIM (nanoSIM).",
+        "VoLTE / IMS": "Docomo VoLTE is listed in the seller's specification; other-carrier IMS is a separate check."
+      },
+      "variant": "SC-52B is the Docomo model, not a generic global Galaxy S21 Ultra. The reviewed domestic table lists n78/n79/n257, with B19/B21 for Docomo, but not au B18/B26 or SoftBank B8. Confirm SIM lock status and target-carrier voice support before buying or switching.",
+      "fits": [
+        [
+          "Strongest fit",
+          "Original seller; B19/B21 and Docomo VoLTE",
+          "Verify active contract."
+        ],
+        [
+          "Partial / limited",
+          "B18/B26 absent from domestic list",
+          "Coverage and voice limitations."
+        ],
+        [
+          "Partial / limited",
+          "B8 absent from domestic list",
+          "Coverage and voice limitations."
+        ],
+        [
+          "Major-band fit",
+          "B3 listed",
+          "Not a guarantee of Rakuten service or voice."
+        ]
+      ]
+    },
+    "iphone-se-3rd-2022-japan-region-esim-band-carrier-compatibility": {
+      "name": "iPhone SE (3rd generation)",
+      "fields": {
+        "Device": "iPhone SE (3rd generation)",
+        "Model number": "A2782 (Japan)",
+        "Original sales channel": "Japan market; comparison of four domestic carriers",
+        "SIM / eSIM": "nanoSIM plus eSIM; dual eSIM also supported on A2782.",
+        "VoLTE / IMS": "VoLTE supported; IMS and plan eligibility depend on the target carrier."
+      },
+      "variant": "A2782 is the Japanese model. The reviewed Apple model list distinguishes A2595 (US/Canada and other listed regions), A2784 (Russia and other listed regions), A2785 (China), and A2783 (other regions). The Japan model has a physical nanoSIM tray and eSIM, including dual eSIM. Check the actual model and carrier before transferring a profile; do not use the A2595 model number as the identity of the Japanese sales record.",
+      "fits": [
+        [
+          "Strongest fit",
+          "Japan A2782: B19/B21 and n79",
+          "Confirm voice/IMS and contract."
+        ],
+        [
+          "Strongest fit",
+          "Japan A2782: B18/B26 and n77/n78",
+          "Confirm SA and eSIM eligibility."
+        ],
+        [
+          "Strongest fit",
+          "Japan A2782: B8 and n77",
+          "Confirm SIM and voice settings."
+        ],
+        [
+          "Strongest fit",
+          "Japan A2782: B3 and n77",
+          "Confirm provider support and eSIM reissue."
+        ]
+      ]
+    },
+    "opg02-au-carrier-compatibility": {
+      "name": "OPPO A54 5G OPG02",
+      "fields": {
+        "SIM / eSIM": "Physical SIM; confirm exact slot and eSIM specification in the model-specific documentation.",
+        "VoLTE / IMS": "Original au network supported in the reviewed record; other-carrier IMS requires separate confirmation.",
+        "FeliCa": "Not established by the reviewed Japanese record.",
+        "5G bands": "n28 / n78 / n77"
+      },
+      "variant": "OPG02 is the au sales version of OPPO A54 5G. B19, B18/B26, B8 and B3 appear in the reviewed frequency record; those overlaps do not establish voice, eSIM or FeliCa. Confirm the actual OPG02 model before using specifications for another A54 variant.",
+      "fits": [
+        [
+          "Major-band fit",
+          "B19 listed",
+          "Verify voice/IMS."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; B18/B26 listed",
+          "Check contract."
+        ],
+        [
+          "Major-band fit",
+          "B8 listed",
+          "Verify voice/IMS."
+        ],
+        [
+          "Major-band fit",
+          "B3 listed",
+          "Verify voice/IMS."
+        ]
+      ]
+    },
+    "oppo-a5-2020-rakuten-carrier-compatibility": {
+      "name": "OPPO A5 2020",
+      "fields": {
+        "VoLTE / IMS": "Recorded official support: Rakuten Mobile, Docomo and au; SoftBank VoLTE not supported in the reviewed specification.",
+        "FeliCa": "Not supported (Osaifu-Keitai)."
+      },
+      "variant": "This Rakuten Mobile sales record describes a 4G phone with two nanoSIM slots. Although B8 appears in the frequency list, the recorded specification does not support SoftBank VoLTE. Do not use radio overlap alone to select a voice line; 5G and FeliCa are not supported in this record.",
+      "fits": [
+        [
+          "Major-band fit",
+          "B19; recorded VoLTE support",
+          "LTE only."
+        ],
+        [
+          "Major-band fit",
+          "B18/B26; recorded VoLTE support",
+          "LTE only."
+        ],
+        [
+          "Partial / limited",
+          "B8 present; recorded VoLTE unsupported",
+          "Do not assume voice works."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; recorded VoLTE support",
+          "LTE only."
+        ]
+      ]
+    },
+    "oppo-a73-rakuten-carrier-compatibility": {
+      "name": "OPPO A73",
+      "fields": {
+        "VoLTE / IMS": "Recorded official support: Rakuten Mobile, Docomo and au; SoftBank VoLTE not supported in the reviewed specification.",
+        "FeliCa": "Not supported (Osaifu-Keitai)."
+      },
+      "variant": "The Rakuten Mobile A73 record supports nanoSIM/eSIM but not 5G. It is different from the OPPO A5 2020 dual-physical-SIM record. B8 coverage does not overcome the recorded lack of SoftBank VoLTE; check eSIM issuance and voice support separately.",
+      "fits": [
+        [
+          "Major-band fit",
+          "B19; recorded VoLTE support",
+          "LTE only."
+        ],
+        [
+          "Major-band fit",
+          "B18/B26; recorded VoLTE support",
+          "LTE only."
+        ],
+        [
+          "Partial / limited",
+          "B8 present; recorded VoLTE unsupported",
+          "Do not assume voice works."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; recorded VoLTE support",
+          "Confirm eSIM issuance; LTE only."
+        ]
+      ]
+    },
+    "oppo-reno3-5g-softbank-carrier-compatibility": {
+      "name": "OPPO Reno3 5G",
+      "fields": {
+        "SIM / eSIM": "Physical SIM; exact slot and eSIM capability require model-specific confirmation.",
+        "VoLTE / IMS": "Original SoftBank network supported in the reviewed record; other-carrier IMS is a separate check.",
+        "FeliCa": "Not established by the reviewed Japanese record.",
+        "5G bands": "n3 / n28 / n77"
+      },
+      "variant": "The SoftBank Reno3 5G record lists B19, B18/B26, B8 and B3 along with n3/n28/n77. It must not be conflated with Reno3 A or a differently named overseas version. Verify the exact model, SIM/eSIM and FeliCa before purchase.",
+      "fits": [
+        [
+          "Major-band fit",
+          "B19 listed",
+          "n79 not listed; verify voice."
+        ],
+        [
+          "Major-band fit",
+          "B18/B26 listed",
+          "Verify service and voice."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; B8/n77 listed",
+          "Confirm contract."
+        ],
+        [
+          "Major-band fit",
+          "B3/n77 listed",
+          "Verify service and voice."
+        ]
+      ]
+    },
+    "scg13-au-2022-carrier-compatibility": {
+      "name": "Galaxy S22 SCG13",
+      "variant": "SCG13 is the au Galaxy S22, not the Galaxy S22 Ultra SCG14. The reviewed au other-SIM test table records calls and data for Docomo, SoftBank and Rakuten as successful, while the radio table does not establish every supported feature. Check the SCG13 product page for SIM/eSIM and FeliCa.",
+      "fits": [
+        [
+          "Major-band fit",
+          "au's recorded other-SIM call/data test: positive",
+          "Not target-provider guarantee."
+        ],
+        [
+          "Strongest fit",
+          "Original seller",
+          "Confirm the exact service."
+        ],
+        [
+          "Major-band fit",
+          "au's recorded other-SIM call/data test: positive",
+          "Not target-provider guarantee."
+        ],
+        [
+          "Major-band fit",
+          "au's recorded other-SIM call/data test: positive",
+          "Not target-provider guarantee."
+        ]
+      ]
+    },
+    "scg14-au-2022-carrier-compatibility": {
+      "name": "Galaxy S22 Ultra SCG14",
+      "variant": "SCG14 is the au Galaxy S22 Ultra; the SCG13 S22 is a distinct sales record. The reviewed domestic table lists n28/n3/n41/n77/n78/n257. au's recorded other-SIM call/data test is positive for three other carriers, not a guarantee from them. Confirm the Ultra-specific SIM/eSIM and FeliCa specification.",
+      "fits": [
+        [
+          "Major-band fit",
+          "au's recorded other-SIM call/data test: positive",
+          "Not target-provider guarantee."
+        ],
+        [
+          "Strongest fit",
+          "Original seller",
+          "Confirm the exact service."
+        ],
+        [
+          "Major-band fit",
+          "au's recorded other-SIM call/data test: positive",
+          "Not target-provider guarantee."
+        ],
+        [
+          "Major-band fit",
+          "au's recorded other-SIM call/data test: positive",
+          "Not target-provider guarantee."
+        ]
+      ]
+    },
+    "xperia-ace-ii-so41b-japan-carrier-compatibility": {
+      "name": "Xperia Ace II SO-41B",
+      "fields": {
+        "SIM / eSIM": "Physical nanoUIM (nanoSIM).",
+        "VoLTE / IMS": "Docomo VoLTE is listed in the seller's specification; other-carrier IMS requires separate confirmation."
+      },
+      "variant": "SO-41B is the Docomo Xperia Ace II record, an LTE-only model with B1/B3/B19. B18/B26 and B8 are not listed, and no setting can add 5G support. Check the physical SIM and carrier voice compatibility rather than comparing against a different Xperia model.",
+      "fits": [
+        [
+          "Strongest fit",
+          "Original seller; B19 and Docomo VoLTE",
+          "LTE only."
+        ],
+        [
+          "Partial / limited",
+          "B18/B26 absent",
+          "LTE coverage and voice limitations."
+        ],
+        [
+          "Partial / limited",
+          "B8 absent",
+          "LTE coverage and voice limitations."
+        ],
+        [
+          "Major-band fit",
+          "B3 listed",
+          "Not a guarantee of Rakuten voice or data."
+        ]
+      ]
+    },
+    "zte-axon-10-pro-5g-softbank-carrier-compatibility": {
+      "name": "ZTE Axon 10 Pro 5G",
+      "fields": {
+        "SIM / eSIM": "Physical SIM; exact slot and eSIM capability require model-specific confirmation.",
+        "VoLTE / IMS": "Original SoftBank network supported in the reviewed record; other-carrier IMS requires separate confirmation.",
+        "FeliCa": "Not established by the reviewed Japanese record."
+      },
+      "variant": "The SoftBank Axon 10 Pro 5G record lists B1/B3/B8/B28/B42 and n77, but not Docomo B19 or au B18/B26. Do not reuse global Axon 10 specifications for this sales record. Verify the precise model and carrier voice support.",
+      "fits": [
+        [
+          "Major-band fit",
+          "B1/B3 listed; B19 absent",
+          "Coverage limitation; voice separate."
+        ],
+        [
+          "Partial / limited",
+          "B18/B26 absent",
+          "Coverage and voice limitations."
+        ],
+        [
+          "Strongest fit",
+          "Original seller; B8/n77 listed",
+          "Confirm service."
+        ],
+        [
+          "Major-band fit",
+          "B3/n77 listed",
+          "Verify provider support."
+        ]
+      ]
+    }
+  },
+  "special": {
+    "docomo-dtab-d51f-other-sim-band": {
+      "kind": "tablet",
+      "lead": "dtab d-51F is a data tablet with nanoSIM and eSIM. Its Docomo-focused radio list includes B19/B21 and n78/n79 but not au B18/B26 or SoftBank B8. The recorded specification does not support voice VoLTE; do not treat a mobile-data connection as proof of voice service.",
+      "rows": [
+        [
+          "Device",
+          "dtab d-51F"
+        ],
+        [
+          "SIM",
+          "nanoSIM + eSIM"
+        ],
+        [
+          "LTE",
+          "B1 / B3 / B19 / B21 / B28 / B42"
+        ],
+        [
+          "5G",
+          "n1 / n28 / n78 / n79"
+        ],
+        [
+          "5G SA",
+          "Supported; Docomo subscription requirements apply."
+        ],
+        [
+          "Voice VoLTE",
+          "Not supported (data tablet)."
+        ]
+      ],
+      "steps": [
+        "Confirm the d-51F model, data plan and SIM/eSIM type.",
+        "Connect to Wi-Fi; check that the provider issued the correct profile and follow the linked eSIM setup instructions. Use manual input only when the actual screen offers it.",
+        "Enable the profile and confirm activation before changing APN.",
+        "If signal is present but data fails, select the correct data line and check the carrier APN.",
+        "Compare radio coverage and check SA eligibility separately. Do not troubleshoot unsupported voice VoLTE as an APN failure."
+      ]
+    },
+    "softbank-a503sh-other-sim-apn-band": {
+      "kind": "router",
+      "lead": "Pocket WiFi 5G A503SH includes the key domestic LTE bands B19, B18, B8 and B3, but not Docomo B21/n79. It accepts nanoSIM and the reviewed manual provides APN profiles. SoftBank does not guarantee other-network operation.",
+      "rows": [
+        [
+          "Device",
+          "Pocket WiFi 5G A503SH"
+        ],
+        [
+          "Model",
+          "A503SH"
+        ],
+        [
+          "SIM",
+          "nanoSIM; no SIM lock in the reviewed record"
+        ],
+        [
+          "LTE",
+          "B1 / B3 / B8 / B18 / B19 / B28 / B41 / B42"
+        ],
+        [
+          "5G",
+          "n3 / n28 / n77 / n78"
+        ],
+        [
+          "5G SA",
+          "Setting available; eligibility separate"
+        ],
+        [
+          "Other-network guarantee",
+          "Not provided; data router, not a voice handset."
+        ]
+      ],
+      "steps": [
+        "Confirm the exact A503SH and a compatible data subscription.",
+        "Connect to the router and open its WebUI.",
+        "Open Settings → Mobile network settings → APN profile settings.",
+        "Create a profile with the provider's APN, authentication and IP type; the reviewed manual allows up to ten profiles.",
+        "Apply and allow the router to restart. Test data and check radio coverage; for used devices also verify network restrictions and battery condition."
+      ]
+    },
+    "mobile-wifi-router-carrier-band-compatibility": {
+      "kind": "router-comparison",
+      "lead": "This comparison covers five portable routers, not home-router AirTerminal6. SH-54C, X12 and A503SH have documented APN configuration routes; Rakuten WiFi Pocket 5G is eSIM-only. Compare the physical or electronic SIM, bands, data subscription and APN interface before switching.",
+      "headers": [
+        "Model",
+        "SIM",
+        "LTE",
+        "5G",
+        "APN / other-network boundary"
+      ],
+      "matrix": [
+        [
+          "Wi-Fi STATION SH-54C",
+          "nanoSIM",
+          "B1/B3/B19/B21/B42",
+          "n1/n28/n78/n79/n257",
+          "APN/DNN profiles; up to ten. Recorded Docomo other-network data tests do not guarantee service."
+        ],
+        [
+          "Speed Wi-Fi 5G X12 NAR03",
+          "nanoSIM",
+          "B1/B3/B18/B41",
+          "n3/n28/n41/n77/n78",
+          "WebUI profile configuration; au does not guarantee third-party SIM behavior."
+        ],
+        [
+          "Pocket WiFi 5G A503SH",
+          "nanoSIM",
+          "B1/B3/B8/B18/B19/B28/B41/B42",
+          "n3/n28/n77/n78",
+          "APN profiles (up to ten); restart on apply. Other-network operation not guaranteed."
+        ],
+        [
+          "Rakuten WiFi Pocket 5G",
+          "eSIM only",
+          "B1/B3/B4/B7/B12/B17/B18/B19/B26/B28/B38/B41",
+          "n77/n78",
+          "eSIM profile setup documented; general third-party APN creation not established."
+        ],
+        [
+          "Rakuten WiFi Pocket Platinum",
+          "nanoSIM",
+          "B1/B3/B7/B18/B19/B26/B28A/B38/B41",
+          "None",
+          "General arbitrary APN creation not established; other-network use not guaranteed."
+        ]
+      ],
+      "steps": [
+        "Select the exact portable router; do not use a home-router record as evidence.",
+        "Check SIM type, data subscription and intended frequency bands.",
+        "Verify whether the model's management interface accepts the carrier's APN or eSIM profile.",
+        "Activate and test data; separately verify SA/NSA and provider support.",
+        "Retain a working profile and avoid resetting a router until its configuration can be restored."
+      ]
+    },
+    "kids-phone-crosscarrier-apn-volte-location-comparison": {
+      "kind": "kids",
+      "lead": "Six kids-phone models differ in SIM provisioning, APN access, voice, data and location services. A signal indicator or editable APN does not prove that family-location or messaging services work after moving carriers. The comparison below reflects the recorded Japanese guide, not a new physical test.",
+      "headers": [
+        "Model",
+        "SIM / LTE",
+        "APN and portability boundary"
+      ],
+      "matrix": [
+        [
+          "Docomo SK-41D",
+          "eSIM; B1/B19",
+          "General manual APN screen unconfirmed; Docomo table lists conditional calls on au/SoftBank but no data."
+        ],
+        [
+          "Docomo KY-41C",
+          "eSIM; B1/B19",
+          "Manual APN and direct server-address input documented; Docomo table lists conditional calls on au/SoftBank but no data."
+        ],
+        [
+          "Docomo SH-03M",
+          "eSIM; B1/B19",
+          "General manual APN screen unconfirmed; Docomo table lists conditional calls on au/SoftBank but no data."
+        ],
+        [
+          "au mamorino6",
+          "nanoSIM or eSIM, not simultaneous; B1/B3/B18",
+          "SIM unlocked; general manual APN screen unconfirmed and other-carrier use not guaranteed."
+        ],
+        [
+          "SoftBank Kids Phone 4",
+          "eSIM; B1/B3/B8/B41",
+          "Administrator settings → Network → APN settings. Other-network provisioning and family services not guaranteed."
+        ],
+        [
+          "SoftBank Kids Phone 3",
+          "eSIM; B1/B3/B8/B41",
+          "Administrator settings → Device settings → APN settings. Other-network provisioning and family services not guaranteed."
+        ]
+      ],
+      "steps": [
+        "Identify the exact kids-phone and carrier-supported contract.",
+        "For eSIM, check issuance and profile activation first. Do not substitute APN values for a profile.",
+        "Use only a documented APN screen; never infer data compatibility from a visible menu.",
+        "Test permitted calls, data and messaging separately under the provider's documented conditions.",
+        "Check the family-location service, registered contacts, guardian-side subscription and notification functions separately before relying on the new line."
+      ]
+    }
+  }
+}
