@@ -1,0 +1,80 @@
+name: Phase181-8.3 local navigation repair
+on:
+  push:
+    branches:
+      - phase181-pixel-recovery-20261207
+    paths:
+      - .github/workflows/phase181-navigation-repair.yml
+permissions:
+  contents: read
+concurrency:
+  group: phase181-release-preflight
+  cancel-in-progress: false
+jobs:
+  repair:
+    if: github.ref == 'refs/heads/phase181-pixel-recovery-20261207'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout exact recovery commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Repair verified semantic navigation targets
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = phase181-pixel-recovery-20261207
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          node --check scripts/phase181-navigation-repair.mjs
+          node scripts/phase181-navigation-repair.mjs --write --report=scripts/reports/phase181-8-3-navigation-repair.json
+          node scripts/phase181-navigation-repair.mjs --report="$RUNNER_TEMP/navigation-idempotence.json"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const a=read('scripts/reports/phase181-8-3-navigation-repair.json'),b=read(process.env.RUNNER_TEMP+'/navigation-idempotence.json');
+          if(a.checked_pages!==127||a.changed_pages!==127||a.total_repairs!==127||b.changed_pages!==0||b.total_repairs!==0)throw Error('Unexpected repair scope or idempotence');
+          NODE
+      - name: Full audit and release regression gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/phase181-cross-page-audit.mjs scripts/reports/phase181-8-3-full-site-audit.json
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const a=read('scripts/reports/phase181-8-3-full-site-audit.json'),b=read('scripts/reports/phase181-8-2-full-site-audit.json');
+          if(a.source_commit!==process.env.GITHUB_SHA||a.summary.sitemap_urls!==802||a.summary.listed_html_checked!==802||a.summary.all_html_classified!==1720||a.summary.nonlisted_html.noindex!==918)throw Error('Audit scope/index policy changed');
+          if(a.summary.hard_issue_count!==0||!a.summary.pass||a.issues.length!==0)throw Error('Hard issue gate failed');
+          const key=i=>JSON.stringify(i);
+          if(JSON.stringify(a.review.map(key).sort())!==JSON.stringify(b.review.filter(i=>i.kind!=='unresolved_static_fragments').map(key).sort()))throw Error('Unrelated review regression');
+          if(a.summary.duplicate_title_groups!==b.summary.duplicate_title_groups||a.summary.duplicate_description_groups!==b.summary.duplicate_description_groups||a.summary.repeated_paragraph_groups!==b.summary.repeated_paragraph_groups)throw Error('Unexpected content metric changes');
+          console.log(JSON.stringify({navigation_gate:'pass',remaining_global_issues:a.summary.hard_issue_count,remaining_review:a.summary.review_count,static_gate:a.summary.pass},null,2));
+          NODE
+      - name: Commit approved changes to recovery branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = phase181-pixel-recovery-20261207
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const r=JSON.parse(fs.readFileSync('scripts/reports/phase181-8-3-navigation-repair.json','utf8'));
+          const expected=r.changes.filter(x=>x.changed).map(x=>x.page).sort();
+          const actual=execFileSync('git',['diff','--name-only','-z'],{encoding:'utf8'}).split('\0').filter(Boolean).sort();
+          if(JSON.stringify(actual)!==JSON.stringify(expected))throw Error('Unexpected changed files');
+          const reports=['scripts/reports/phase181-8-3-navigation-repair.json','scripts/reports/phase181-8-3-full-site-audit.json'];
+          execFileSync('git',['add','--',...expected,...reports]);
+          const staged=execFileSync('git',['diff','--cached','--name-only','-z'],{encoding:'utf8'}).split('\0').filter(Boolean).sort();
+          if(JSON.stringify(staged)!==JSON.stringify([...expected,...reports].sort()))throw Error('Unexpected staged files');
+          NODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Phase181-8.3: repair semantic navigation and pass full static audit'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
