@@ -1,0 +1,53 @@
+name: SolQvia static quality gate
+on:
+  push:
+    branches:
+      - main
+      - phase181-pixel-recovery-20261207
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: solqvia-static-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  static-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout reviewed commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Static site and known reference audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/solqvia-quality"
+          node scripts/phase181-cross-page-audit.mjs "$RUNNER_TEMP/solqvia-quality/static.json"
+          node scripts/phase181-template-reference-gate.mjs "$RUNNER_TEMP/solqvia-quality/reference.json"
+          node scripts/phase181-purchase-flow-sync.mjs > "$RUNNER_TEMP/solqvia-quality/purchase-flow.json"
+      - name: Enforce approved recovery baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const dir=process.env.RUNNER_TEMP+'/solqvia-quality/';
+          const a=read(dir+'static.json'),r=read(dir+'reference.json'),p=read(dir+'purchase-flow.json');
+          const baseline=read('scripts/reports/phase181-8-4-full-site-audit.json');
+          const allowed=new Set(baseline.review.filter(x=>x.kind==='english_placeholder').map(x=>JSON.stringify(x)));
+          if(!a.summary.pass||a.issues.length||a.summary.sitemap_urls!==802||a.summary.listed_html_checked!==802||a.summary.all_html_classified!==1720||a.summary.nonlisted_html.noindex!==918)throw Error('Static integrity or approved index scope changed');
+          if(a.summary.duplicate_title_groups||a.summary.duplicate_description_groups)throw Error('Duplicate metadata');
+          const unexpected=a.review.filter(x=>!allowed.has(JSON.stringify(x)));
+          if(unexpected.length)throw Error('New review findings '+JSON.stringify(unexpected));
+          if(!r.summary.pass||r.summary.hard_issues||r.summary.review_candidates||r.summary.tracked_html!==1720||r.summary.known_checked!==130)throw Error('Known reference quality gate failed');
+          if(p.target_records!==5||p.total_records!==515||p.high_priority!==331||p.change_needed!==false)throw Error('Purchase flow recovery baseline changed');
+          console.log(JSON.stringify({static:'pass',reference:'pass',purchase_flow:'pass',remaining_english_review:a.summary.review_count,release_scope:'recovery baseline only; browser, external source validity, and live Google indexing not established'},null,2));
+          NODE
+          test -z "$(git status --porcelain)"
