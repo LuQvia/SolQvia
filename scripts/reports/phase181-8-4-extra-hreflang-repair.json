@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "e39a849c84d9ddd2105f8c80b14e5810076b2d0c",
+  "finding": {
+    "page": "ja/technology/smartphone/2022-domestic-carrier-android-band-compatibility/index.html",
+    "kind": "copied_sc51b_self_hreflang"
+  },
+  "verified": {
+    "both_companions_noindex": true,
+    "both_canonical_self": true,
+    "removed_hreflang_tags": 6,
+    "html_files": 2
+  },
+  "policy": "Both unlisted noindex companions have no hreflang annotations. Preserve all other HTML, canonical, robots and links."
+}

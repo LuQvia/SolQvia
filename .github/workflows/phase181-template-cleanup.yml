@@ -1,4 +1,4 @@
-name: Phase181-8.4 inherited reference cleanup
+name: Phase181-8.4 inherited reference cleanup and verification
 on:
   push:
     branches:
