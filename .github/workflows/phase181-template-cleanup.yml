@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/phase181-template-cleanup.yml
       - scripts/phase181-template-cleanup.mjs
+      - scripts/phase181-template-reference-gate.mjs
 permissions:
   contents: read
 concurrency:

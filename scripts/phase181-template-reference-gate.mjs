@@ -60,4 +60,4 @@ for(const p of known)if(!knownChecked.has(p))add(issues,p,"known_page_missing",n
 const sourceCommit=execFileSync("git",["rev-parse","HEAD"],{cwd:root,encoding:"utf8"}).trim();
 const report={schema_version:"1.0",source_commit:sourceCommit,scope:"All tracked HTML: precise inherited SC-51B identity/crumb/self-reference errors and known 130-page template cohort; other model-specific source references flagged for context review, not deleted automatically.",summary:{tracked_html:html.length,known_cohort:known.size,known_checked:knownChecked.size,hard_issues:issues.length,review_candidates:review.length,legitimate_sc51b_model_pages:legitimateModelPages.length,pass:issues.length===0},issues,review,legitimate_model_pages:legitimateModelPages};
 const output=process.argv[2];if(output){fs.mkdirSync(path.dirname(path.resolve(output)),{recursive:true});fs.writeFileSync(path.resolve(output),JSON.stringify(report,null,2)+"\n");}
-console.log(JSON.stringify(report.summary,null,2));if(issues.length)process.exitCode=1;
+console.log(JSON.stringify(report.summary,null,2));if(issues.length){console.error(JSON.stringify(issues,null,2));process.exitCode=1;}
