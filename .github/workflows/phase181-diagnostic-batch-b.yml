@@ -1,0 +1,84 @@
+name: Phase181-9.2b symptom-specific bilingual guides
+on:
+  push:
+    branches:
+      - phase181-pixel-recovery-20261207
+    paths:
+      - .github/workflows/phase181-diagnostic-batch-b.yml
+      - scripts/phase181-diagnostic-batch-b.mjs
+      - scripts/data/phase181-9-2b-diagnostics.json
+permissions:
+  contents: read
+concurrency:
+  group: phase181-release-preflight
+  cancel-in-progress: false
+jobs:
+  improve:
+    if: github.ref == 'refs/heads/phase181-pixel-recovery-20261207'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout exact recovery commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Rewrite approved symptom guides
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          node --check scripts/phase181-diagnostic-batch-b.mjs
+          node scripts/phase181-diagnostic-batch-b.mjs --write --report=scripts/reports/phase181-9-2b-diagnostic-repair.json
+          node scripts/phase181-diagnostic-batch-b.mjs --report="$RUNNER_TEMP/idempotence.json"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const a=read('scripts/reports/phase181-9-2b-diagnostic-repair.json'),b=read(process.env.RUNNER_TEMP+'/idempotence.json');
+          if(a.checked!==32||a.changed!==32||b.changed!==0)throw Error('Scope or idempotence failed');
+          NODE
+      - name: Full static and reference regression gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/phase181-cross-page-audit.mjs scripts/reports/phase181-9-2b-full-site-audit.json
+          node scripts/phase181-template-reference-gate.mjs "$RUNNER_TEMP/reference.json"
+          node scripts/phase181-purchase-flow-sync.mjs > "$RUNNER_TEMP/purchase.json"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const a=read('scripts/reports/phase181-9-2b-full-site-audit.json'),r=read(process.env.RUNNER_TEMP+'/reference.json'),p=read(process.env.RUNNER_TEMP+'/purchase.json');
+          if(!a.summary.pass||a.summary.hard_issue_count||a.summary.review_count||a.summary.duplicate_title_groups||a.summary.duplicate_description_groups||a.summary.sitemap_urls!==802||a.summary.listed_html_checked!==802||a.summary.all_html_classified!==1720||a.summary.nonlisted_html.noindex!==918)throw Error('Static regression '+JSON.stringify(a.summary));
+          if(!r.summary.pass||r.summary.hard_issues||r.summary.review_candidates||p.change_needed!==false||p.total_records!==515||p.high_priority!==331)throw Error('Reference or DB regression');
+          const original=read('scripts/reports/phase181-9-1-english-reconciliation.json'),old=new Set(original.repeated_paragraph_baseline.inventory.filter(x=>x.category==='generic-diagnostic-prose').map(x=>x.text));
+          const prior=read('scripts/reports/phase181-9-2-full-site-audit.json'),current=new Set(a.repeated_paragraphs.filter(x=>old.has(x.text)).flatMap(x=>x.pages)),before=new Set(prior.repeated_paragraphs.filter(x=>old.has(x.text)).flatMap(x=>x.pages));
+          const targets=read('scripts/reports/phase181-9-2b-diagnostic-repair.json').changes.filter(x=>x.page.startsWith('en/')).map(x=>x.page);
+          if(targets.some(p=>current.has(p))||before.size!==107)throw Error('Residual target template');
+          console.log(JSON.stringify({static:'pass',remaining_generic_english_pages:current.size,repeated_groups:a.summary.repeated_paragraph_groups},null,2));
+          NODE
+      - name: Commit only approved paths
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = phase181-pixel-recovery-20261207
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const r=JSON.parse(fs.readFileSync('scripts/reports/phase181-9-2b-diagnostic-repair.json','utf8'));
+          const expected=r.changes.filter(x=>x.changed).map(x=>x.page).sort();
+          const actual=execFileSync('git',['diff','--name-only','-z'],{encoding:'utf8'}).split('\0').filter(Boolean).sort();
+          if(JSON.stringify(actual)!==JSON.stringify(expected))throw Error('Unexpected modified paths');
+          const reports=['scripts/reports/phase181-9-2b-diagnostic-repair.json','scripts/reports/phase181-9-2b-full-site-audit.json'];
+          execFileSync('git',['add','--',...expected,...reports]);
+          const staged=execFileSync('git',['diff','--cached','--name-only','-z'],{encoding:'utf8'}).split('\0').filter(Boolean).sort();
+          if(JSON.stringify(staged)!==JSON.stringify([...expected,...reports].sort()))throw Error('Unexpected staged paths');
+          NODE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Phase181-9.2b: replace generic diagnostics in 16 bilingual symptom guides'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

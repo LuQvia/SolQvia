@@ -1,0 +1,1410 @@
+{
+  "android-app-links-not-opening": {
+    "ja": {
+      "intro": "Webリンクがブラウザで開く場合、アプリの起動自体ができないのか、特定のドメインだけ関連付けに失敗するのかを確認します。Androidのアプリリンクは、既定ブラウザの設定だけでなく、対応ドメインとアプリの関連付けにも依存します。",
+      "rows": [
+        [
+          "特定サイトだけブラウザになる",
+          "URLのドメインがアプリの対応リンクに含まれるか確認。"
+        ],
+        [
+          "すべてのリンクがブラウザになる",
+          "対象アプリの対応リンクを開く設定と既定アプリを確認。"
+        ],
+        [
+          "別アプリが起動する",
+          "複数アプリのリンク関連付けを確認。"
+        ],
+        [
+          "アプリ内ブラウザからだけ失敗",
+          "同じ信頼できるURLを通常ブラウザで比較。"
+        ]
+      ],
+      "steps": [
+        "対象アプリを直接開き、正常に使えるか確認する。",
+        "設定のアプリ情報から「デフォルトで開く」「対応リンクを開く」に相当する項目を探す。",
+        "対応ドメインの一覧があれば実際のURLと照合する。",
+        "競合する関連付けだけを変更し、同じURLを再試験する。",
+        "改善しなければアプリ提供者へドメインと発生経路を伝える。"
+      ],
+      "advanced": "サイト側のアプリリンク検証や対応ドメインに問題がある場合、端末の既定アプリ変更だけでは解決しません。アプリのデータ消去や不明なリンクの起動許可は避け、正規のURLで試験してください。",
+      "faq": [
+        [
+          "すべてのWebリンクを特定アプリで開ける？",
+          "いいえ。アプリが対応するURLとOSの関連付け条件に依存します。"
+        ],
+        [
+          "既定ブラウザを変えれば直る？",
+          "ブラウザ選択とアプリリンクの関連付けは別です。"
+        ],
+        [
+          "対象アプリのデータ削除は必要？",
+          "通常は不要です。対応リンク設定とドメインから確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Distinguish an app that cannot launch from a URL that opens in the browser only for a particular domain. Android App Links depend on supported domains and app associations, not just the default browser.",
+      "rows": [
+        [
+          "One site opens in the browser",
+          "Check whether the URL domain is supported by the app."
+        ],
+        [
+          "Every link opens in the browser",
+          "Inspect the app's supported-link setting and defaults."
+        ],
+        [
+          "A different app launches",
+          "Check competing app associations."
+        ],
+        [
+          "Only an in-app browser fails",
+          "Compare the same trusted URL in a regular browser."
+        ]
+      ],
+      "steps": [
+        "Launch the target app directly and confirm it works.",
+        "Open its app information and look for Open by default or Open supported links.",
+        "If a supported-domain list is available, compare it with the actual URL.",
+        "Change only the conflicting association and retest the same link.",
+        "Report the domain and launch path to the app provider if unresolved."
+      ],
+      "advanced": "A website-side App Links verification or unsupported domain cannot necessarily be fixed through device defaults. Avoid clearing app data or allowing unknown links; use a trusted URL for testing.",
+      "faq": [
+        [
+          "Can every web URL open in a chosen app?",
+          "No. The app must support the URL and meet OS association requirements."
+        ],
+        [
+          "Will changing the default browser fix it?",
+          "Browser selection and supported App Links are separate."
+        ],
+        [
+          "Must I clear the app's data?",
+          "Usually not. Check supported links and domain matching first."
+        ]
+      ]
+    }
+  },
+  "android-battery-optimization-app-stops": {
+    "ja": {
+      "intro": "画面を閉じた後だけ同期や通知が止まるなら、アプリ内の動作条件とAndroidのバックグラウンド制限を分けます。常時動作が必要なアプリだけを対象とし、全アプリの省電力解除は行いません。",
+      "rows": [
+        [
+          "画面消灯後だけ停止",
+          "対象アプリのバッテリー使用制限を確認。"
+        ],
+        [
+          "通知だけ遅れる",
+          "通知権限、通知カテゴリ、通信制限も確認。"
+        ],
+        [
+          "再起動後に起動しない",
+          "メーカー独自の自動起動設定とアプリ仕様を確認。"
+        ],
+        [
+          "解除後に発熱・電池消費増加",
+          "元の最適化設定へ戻し、アプリの使用状況を確認。"
+        ]
+      ],
+      "steps": [
+        "対象アプリを開いた状態と画面消灯後で症状を比較する。",
+        "アプリ情報のバッテリー設定と端末の省電力モードを確認する。",
+        "必要なら公式案内に従い、そのアプリだけ制限を変更する。",
+        "同じ条件で通知・同期を再試験し、電池使用量も確認する。",
+        "改善しなければ元の設定へ戻し、アプリ提供者に相談する。"
+      ],
+      "advanced": "制限なしにしても、OSによるバックグラウンド処理の管理やアプリ側の制約は残ります。健康・安全に関わる通知をこの設定だけに依存せず、必要な動作を実際に確認してください。",
+      "faq": [
+        [
+          "制限なしなら常時動く？",
+          "保証されません。アプリ設計やOS、通信状態も影響します。"
+        ],
+        [
+          "全アプリを最適化対象外にするべき？",
+          "いいえ。必要なアプリだけ変更し、発熱と消費電力を確認します。"
+        ],
+        [
+          "通知が遅れるのは電池設定だけが原因？",
+          "通知許可やデータ通信、アプリ側の配信も別に確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "If sync or alerts stop after the screen turns off, distinguish app requirements from Android background restrictions. Exempt only an app that genuinely needs background operation rather than disabling optimization for everything.",
+      "rows": [
+        [
+          "Stops only with screen off",
+          "Check the affected app's battery restrictions."
+        ],
+        [
+          "Alerts delayed but app works",
+          "Check notification permission, categories and data restrictions."
+        ],
+        [
+          "Fails after restart",
+          "Check manufacturer auto-start controls and app requirements."
+        ],
+        [
+          "More heat or drain after exemption",
+          "Restore optimization and review battery usage."
+        ]
+      ],
+      "steps": [
+        "Compare foreground behavior with screen-off behavior.",
+        "Inspect the app's battery setting and the device power-saving mode.",
+        "If needed, change only that app's restriction using its official instructions.",
+        "Retest sync or alerts under the same conditions and check battery usage.",
+        "Restore the previous setting if ineffective, then consult the app provider."
+      ],
+      "advanced": "Unrestricted battery use does not guarantee uninterrupted execution: OS scheduling and app limitations remain. Verify essential health or safety alerts independently instead of relying on this setting alone.",
+      "faq": [
+        [
+          "Does unrestricted mean the app always runs?",
+          "No. App design, OS behavior and connectivity still matter."
+        ],
+        [
+          "Should I exempt every app?",
+          "No. Limit exemptions to necessary apps and monitor heat and power usage."
+        ],
+        [
+          "Is battery optimization the only cause of delayed alerts?",
+          "No. Also inspect notification permission, connectivity and service delivery."
+        ]
+      ]
+    }
+  },
+  "android-notification-history-guide": {
+    "ja": {
+      "intro": "通知履歴は、機能が利用でき、事前に有効になっていた場合に過去の通知を確認する機能です。削除した通知を必ず復元できるわけではなく、通知自体が届いていない場合の確認とは区別します。",
+      "rows": [
+        [
+          "履歴機能が見つからない",
+          "設定の通知領域と機種別の対応を確認。"
+        ],
+        [
+          "有効化前の通知がない",
+          "後から有効化しても以前の通知は通常復元されない。"
+        ],
+        [
+          "通知が一部だけない",
+          "保持期間、対象外通知、アプリ側の送信状況を確認。"
+        ],
+        [
+          "履歴に個人情報が残る",
+          "端末の利用者・ロック状態とプライバシーを確認。"
+        ]
+      ],
+      "steps": [
+        "設定内で通知履歴を検索し、利用可否を確認する。",
+        "必要なら履歴の保持とプライバシーを理解して有効化する。",
+        "機密情報を含まないテスト通知を受信し、消した後に履歴へ表示されるか確認する。",
+        "履歴がない場合は元のアプリ内の受信箱や通知設定を確認する。",
+        "不要になったら履歴の利用を見直す。"
+      ],
+      "advanced": "保持期間と画面構成は端末の実装によって異なります。履歴はメッセージの完全なバックアップではなく、他者の通知を監視するための機能でもありません。",
+      "faq": [
+        [
+          "有効化する前の通知は見られる？",
+          "通常は見られません。事前に有効化されている必要があります。"
+        ],
+        [
+          "履歴がないなら通知は届いていない？",
+          "断定できません。保持期間や対象外の通知もあります。"
+        ],
+        [
+          "メッセージのバックアップ代わりになる？",
+          "なりません。アプリの正式な履歴やバックアップを利用します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Notification History can retain prior alerts when supported and enabled in advance. It is not a guaranteed recovery tool for dismissed notifications and does not establish whether an alert was delivered in the first place.",
+      "rows": [
+        [
+          "History menu missing",
+          "Check notification settings and model-specific support."
+        ],
+        [
+          "Older alerts missing",
+          "Enabling history later generally does not recover earlier alerts."
+        ],
+        [
+          "Only some alerts missing",
+          "Check retention, excluded alerts and app delivery."
+        ],
+        [
+          "Sensitive text retained",
+          "Review device access, lock state and privacy."
+        ]
+      ],
+      "steps": [
+        "Search Settings for Notification History and verify availability.",
+        "Enable it only after considering retention and privacy.",
+        "Receive a harmless test notification, dismiss it and check history.",
+        "If absent, inspect the originating app's inbox and notification settings.",
+        "Review whether history should remain enabled."
+      ],
+      "advanced": "Retention and interface vary by device implementation. History is not a complete message backup and should not be used to monitor another person's notifications.",
+      "faq": [
+        [
+          "Can I view alerts from before enabling history?",
+          "Normally not. History must already have been enabled."
+        ],
+        [
+          "Does missing history prove an alert never arrived?",
+          "No. Retention and excluded alert types matter."
+        ],
+        [
+          "Can history replace a message backup?",
+          "No. Use the app's legitimate history or backup feature."
+        ]
+      ]
+    }
+  },
+  "android-private-dns-not-working": {
+    "ja": {
+      "intro": "Private DNSの設定後にサイトが開かなくなった場合、ネット接続そのものと名前解決を区別します。手動指定する場合は提供元のDNS-over-TLS用ホスト名を確認し、一般のIPアドレスやURLを推測で入力しません。",
+      "rows": [
+        [
+          "ホスト名を保存できない",
+          "提供元指定のホスト名と入力形式を確認。"
+        ],
+        [
+          "Wi-Fiだけ通信できない",
+          "ネットワークのDNS-over-TLS対応・接続制限を確認。"
+        ],
+        [
+          "VPN利用時だけ失敗",
+          "VPNやフィルタリング設定との競合を確認。"
+        ],
+        [
+          "証明書エラーが出る",
+          "警告を無視せず、時刻・接続先・提供元を確認。"
+        ]
+      ],
+      "steps": [
+        "現在のPrivate DNS設定と発生するネットワークを記録する。",
+        "正規の提供元のホスト名を照合する。",
+        "許可された別ネットワークで同じ設定を比較する。",
+        "必要かつ許可される場合だけ自動設定へ戻して名前解決を比較する。",
+        "管理者や提供元にエラーを伝え、意図したプライバシー設定を復元する。"
+      ],
+      "advanced": "会社・学校のDNSポリシーは勝手に変更しません。DNS変更で通信経路すべてが暗号化されるわけではなく、VPNとは役割が異なります。",
+      "faq": [
+        [
+          "IPアドレスを入れればよい？",
+          "手動Private DNSでは通常、提供元指定のホスト名が必要です。"
+        ],
+        [
+          "自動に戻すと直るのはなぜ？",
+          "手動指定先の到達性やネットワーク制約が原因候補になります。"
+        ],
+        [
+          "Private DNSはVPNと同じ？",
+          "いいえ。主にDNSの名前解決を扱い、通信全体のトンネルとは異なります。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "If sites stop loading after enabling Private DNS, separate underlying connectivity from name resolution. For manual configuration, use the provider's documented DNS-over-TLS hostname rather than guessing an IP address or URL.",
+      "rows": [
+        [
+          "Hostname will not save",
+          "Verify the provider's exact hostname and input format."
+        ],
+        [
+          "Fails only on Wi-Fi",
+          "Check network reachability and DNS-over-TLS restrictions."
+        ],
+        [
+          "Fails only with VPN",
+          "Check conflicts with VPN or filtering configuration."
+        ],
+        [
+          "Certificate warning",
+          "Do not bypass it; check time, endpoint and provider."
+        ]
+      ],
+      "steps": [
+        "Record the current Private DNS setting and affected network.",
+        "Verify the hostname against the legitimate provider's instructions.",
+        "Compare the same setting on another authorized network.",
+        "Only if necessary and permitted, compare automatic DNS mode.",
+        "Report the error to the provider or administrator and restore intended privacy settings."
+      ],
+      "advanced": "Do not override workplace or school DNS policy. Private DNS does not encrypt all traffic and serves a different purpose from a VPN.",
+      "faq": [
+        [
+          "Can I enter an IP address?",
+          "Manual Private DNS generally expects the provider's documented hostname."
+        ],
+        [
+          "Why might automatic mode work?",
+          "Manual resolver reachability or a network restriction may be involved."
+        ],
+        [
+          "Is Private DNS a VPN?",
+          "No. It handles DNS resolution rather than a general traffic tunnel."
+        ]
+      ]
+    }
+  },
+  "android-system-webview-app-crashes": {
+    "ja": {
+      "intro": "複数アプリのログイン画面や埋め込みWeb画面が同時に落ちる場合、個別アプリだけの障害とWebView系コンポーネントの問題を切り分けます。単独アプリの異常だけでWebViewが原因とは断定しません。",
+      "rows": [
+        [
+          "複数アプリのWeb画面が落ちる",
+          "WebView・Chromeなどの更新状況を確認。"
+        ],
+        [
+          "一つのアプリだけ落ちる",
+          "対象アプリの更新、障害、保存データを確認。"
+        ],
+        [
+          "ベータ版導入後に発生",
+          "公式の安定版への復帰方法と影響を確認。"
+        ],
+        [
+          "更新後も改善しない",
+          "OS・アプリ・WebViewの版と再現画面を記録。"
+        ]
+      ],
+      "steps": [
+        "通常のブラウザと複数アプリの埋め込み画面を比較する。",
+        "正規のアプリストアで対象アプリ、WebView、Chromeの更新有無を確認する。",
+        "必要な更新を適用し、端末を再起動して再試験する。",
+        "キャッシュを消す場合は対象を限定し、アプリデータ消去と区別する。",
+        "未解決ならバージョンと発生条件を公式サポートへ伝える。"
+      ],
+      "advanced": "WebViewの提供方式はAndroid版や端末によって異なります。非公式APKの導入、セキュリティ更新の無効化、全アプリのデータ消去は行わず、メーカーの案内を優先します。",
+      "faq": [
+        [
+          "WebViewがアプリ一覧に見えないのは故障？",
+          "端末によって提供方式や表示が異なります。機種別の案内を確認します。"
+        ],
+        [
+          "キャッシュ消去でログイン情報は消える？",
+          "キャッシュとデータ消去は別操作です。画面の警告を確認してください。"
+        ],
+        [
+          "WebViewを無効化すればよい？",
+          "他のアプリに影響し得るため、正規の更新・復旧方法を優先します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "When login views or embedded web pages crash across multiple apps, distinguish a shared WebView component problem from a single-app failure. One crashing app alone does not prove WebView is responsible.",
+      "rows": [
+        [
+          "Embedded pages crash in several apps",
+          "Check WebView/Chrome component updates."
+        ],
+        [
+          "Only one app crashes",
+          "Check that app's update, service status and saved data."
+        ],
+        [
+          "Started after beta enrollment",
+          "Review the official stable-version return procedure and consequences."
+        ],
+        [
+          "Still fails after updates",
+          "Record OS, app and WebView versions and reproduction screen."
+        ]
+      ],
+      "steps": [
+        "Compare a normal browser with embedded pages in multiple apps.",
+        "Check the legitimate app store for app, WebView and Chrome updates.",
+        "Apply applicable updates, restart and retest.",
+        "If clearing cache, limit it to the affected app and distinguish it from clearing data.",
+        "Send version and reproduction details to official support if unresolved."
+      ],
+      "advanced": "WebView implementation varies by Android version and device. Avoid unofficial APKs, disabling security updates or clearing every app's data; follow model-specific guidance.",
+      "faq": [
+        [
+          "Is missing WebView in the app list a fault?",
+          "Not necessarily. Its implementation and visibility can vary."
+        ],
+        [
+          "Does clearing cache delete login data?",
+          "Cache and app-data clearing are distinct. Read the confirmation before proceeding."
+        ],
+        [
+          "Should I disable WebView?",
+          "It may affect other apps. Prefer official updates and recovery instructions."
+        ]
+      ]
+    }
+  },
+  "iphone-accessory-not-supported": {
+    "ja": {
+      "intro": "アクセサリ警告が出る時は、特定のケーブル・変換器だけで発生するのか、正常な対応品でも起きるのかを分けます。液体検出や端子の破損がある場合は充電や接続を継続しません。",
+      "rows": [
+        [
+          "特定のケーブルだけ警告",
+          "端子規格、認証・対応仕様を確認。"
+        ],
+        [
+          "ハブ経由だけ失敗",
+          "給電条件と接続規格を確認。"
+        ],
+        [
+          "液体検出の警告",
+          "取り外して公式の乾燥手順に従う。"
+        ],
+        [
+          "正常な対応品でも失敗",
+          "端子の損傷や本体側の問題を疑う。"
+        ]
+      ],
+      "steps": [
+        "警告の文言を確認し、液体・異常発熱・損傷があれば取り外す。",
+        "iPhoneの端子とアクセサリの公式対応仕様を照合する。",
+        "安全な状態で既知の正常な対応ケーブルを直接接続して比較する。",
+        "給電が必要なアクセサリは公式条件を確認する。",
+        "改善しなければ警告と使用品をAppleまたはメーカーへ伝える。"
+      ],
+      "advanced": "LightningとUSB-Cでは対応規格が異なります。端子に金属工具を差し込んだり、液体検出を無視して充電したりせず、物理的な異常があれば点検を依頼してください。",
+      "faq": [
+        [
+          "充電できれば全機能が対応？",
+          "いいえ。給電、データ、映像などの対応条件は別です。"
+        ],
+        [
+          "液体警告は無視してよい？",
+          "いいえ。接続を外し、メーカーの安全案内を確認します。"
+        ],
+        [
+          "ケーブル交換で必ず直る？",
+          "本体端子や給電条件、アクセサリの互換性も原因候補です。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Distinguish a warning caused by one cable or adapter from a failure with known-compatible accessories. Stop charging or connecting when liquid detection or physical port damage is suspected.",
+      "rows": [
+        [
+          "Only one cable triggers the warning",
+          "Check connector, certification and compatibility specifications."
+        ],
+        [
+          "Fails only through a hub",
+          "Check power and connection requirements."
+        ],
+        [
+          "Liquid detection alert",
+          "Disconnect and follow official drying guidance."
+        ],
+        [
+          "Known-compatible items also fail",
+          "Suspect port damage or a device-side issue."
+        ]
+      ],
+      "steps": [
+        "Read the alert; disconnect if liquid, overheating or damage is suspected.",
+        "Compare official compatibility for the iPhone connector and accessory.",
+        "When safe, test a known-good compatible cable directly.",
+        "Check official power requirements for powered accessories.",
+        "Report the warning and accessory details to Apple or its maker if unresolved."
+      ],
+      "advanced": "Lightning and USB-C have different compatibility requirements. Never insert metal tools into the port or ignore liquid alerts; arrange inspection for physical abnormalities.",
+      "faq": [
+        [
+          "Does charging prove every feature is supported?",
+          "No. Power, data and video support differ."
+        ],
+        [
+          "Can I ignore a liquid warning?",
+          "No. Disconnect and follow manufacturer safety guidance."
+        ],
+        [
+          "Will a replacement cable always fix it?",
+          "No. Port damage, power needs or compatibility may be involved."
+        ]
+      ]
+    }
+  },
+  "iphone-background-app-refresh-not-working": {
+    "ja": {
+      "intro": "アプリを開いた時だけ内容が更新される場合、Appのバックグラウンド更新とプッシュ通知を区別します。バックグラウンド更新を許可しても、任意の時刻に実行される保証はありません。",
+      "rows": [
+        [
+          "更新設定がグレーアウト",
+          "低電力モード、スクリーンタイム、管理制限を確認。"
+        ],
+        [
+          "一つのアプリだけ更新しない",
+          "アプリ別設定とサービス側の仕様を確認。"
+        ],
+        [
+          "モバイル通信時だけ失敗",
+          "モバイルデータ許可と省データ条件を確認。"
+        ],
+        [
+          "通知だけ来ない",
+          "通知設定とFocusを別に確認。"
+        ]
+      ],
+      "steps": [
+        "設定の一般・Appのバックグラウンド更新に相当する画面を確認する。",
+        "全体と対象アプリの更新許可を確認する。",
+        "低電力モード、省データ、モバイル通信設定の影響を確認する。",
+        "アプリの公式案内に従い、不要な強制終了を避けて通常利用で比較する。",
+        "通知の問題が残る場合は通知・Focus・アプリの配信状況を別診断する。"
+      ],
+      "advanced": "バックグラウンド更新の実行時刻はOSやアプリに依存します。重要な通知は実際の受信を確認し、管理制限を回避したり全設定をリセットしたりしないでください。",
+      "faq": [
+        [
+          "バックグラウンド更新で通知も必ず届く？",
+          "いいえ。通知配信とバックグラウンド更新は別の仕組みです。"
+        ],
+        [
+          "低電力モードは関係する？",
+          "バックグラウンド処理が制限される場合があります。"
+        ],
+        [
+          "許可すれば毎分更新される？",
+          "保証されません。OSとアプリが実行条件を決めます。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "If content updates only when an app opens, distinguish Background App Refresh from push notification delivery. Enabling refresh does not guarantee execution at a chosen interval.",
+      "rows": [
+        [
+          "Refresh control is unavailable",
+          "Check Low Power Mode, Screen Time and management restrictions."
+        ],
+        [
+          "Only one app fails",
+          "Inspect its individual setting and service behavior."
+        ],
+        [
+          "Fails only on cellular",
+          "Check cellular permission and Low Data Mode."
+        ],
+        [
+          "Only notifications are missing",
+          "Check notification settings and Focus separately."
+        ]
+      ],
+      "steps": [
+        "Locate Background App Refresh under General settings.",
+        "Check the global setting and the individual app.",
+        "Review Low Power Mode, data restrictions and cellular permission.",
+        "Follow the app's official guidance and avoid unnecessary force-quitting during comparison.",
+        "If alerts remain missing, diagnose notification permission, Focus and delivery separately."
+      ],
+      "advanced": "Scheduling depends on iOS and app behavior. Confirm delivery of important alerts independently, and do not bypass management restrictions or reset all settings as a first response.",
+      "faq": [
+        [
+          "Does Background App Refresh guarantee alerts?",
+          "No. Push delivery and background refresh are different mechanisms."
+        ],
+        [
+          "Does Low Power Mode matter?",
+          "It can restrict background activity."
+        ],
+        [
+          "Will an enabled app refresh every minute?",
+          "No guarantee; the OS and app determine execution conditions."
+        ]
+      ]
+    }
+  },
+  "iphone-focus-blocking-notifications": {
+    "ja": {
+      "intro": "通知が届いているのに音や表示が抑制される場合は、現在有効な集中モードを確認します。アプリ自体の通知許可、消音設定、集中モードによる通知制御は別に切り分けます。",
+      "rows": [
+        [
+          "特定の時間帯だけ通知なし",
+          "集中モードのスケジュール・自動化を確認。"
+        ],
+        [
+          "特定の相手・アプリだけ通知なし",
+          "許可・通知を知らせない対象の一覧を確認。"
+        ],
+        [
+          "他のApple端末と同時に有効",
+          "デバイス間共有設定を確認。"
+        ],
+        [
+          "集中モード解除後も通知なし",
+          "アプリの通知権限、音量、配信状態を確認。"
+        ]
+      ],
+      "steps": [
+        "コントロールセンターで有効な集中モードを確認する。",
+        "該当モードの人・アプリの通知条件を確認する。",
+        "時間・場所・アプリによる自動有効化とデバイス間共有を確認する。",
+        "必要な相手から通常のテスト通知を受け、期待する表示や音になるか確認する。",
+        "重要な連絡を受ける条件を見直し、必要な集中モードだけを残す。"
+      ],
+      "advanced": "緊急・重要な通知の扱いは通知種別や許可設定によって異なります。すべての緊急通知が届くと仮定せず、必要な連絡手段を別に確保してください。",
+      "faq": [
+        [
+          "集中モードは通知自体を消す？",
+          "通知の提示や許可条件を制御します。アプリの配信停止とは別です。"
+        ],
+        [
+          "解除したのにまた有効になるのは？",
+          "スケジュールや共有・自動化が関係する場合があります。"
+        ],
+        [
+          "特定の連絡先だけ許可できる？",
+          "モードの人・アプリの設定で対応条件を確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "If notifications arrive but are silenced or hidden, inspect the active Focus. App notification permission, silent mode and Focus filtering are separate layers.",
+      "rows": [
+        [
+          "Missing only at certain times",
+          "Check Focus schedules and automation."
+        ],
+        [
+          "Only certain contacts/apps affected",
+          "Check allowed or silenced people and apps."
+        ],
+        [
+          "Active on another Apple device",
+          "Inspect Share Across Devices."
+        ],
+        [
+          "Still missing with Focus off",
+          "Check app permission, sound and service delivery."
+        ]
+      ],
+      "steps": [
+        "Check the active Focus in Control Center.",
+        "Review the relevant mode's people and app notification rules.",
+        "Inspect time, location or app automation and cross-device sharing.",
+        "Use an ordinary test alert from an intended contact to confirm sound and visibility.",
+        "Review important-contact settings and keep only the intended Focus rules."
+      ],
+      "advanced": "Critical or emergency notification behavior depends on alert type and configuration. Do not assume every urgent message will arrive; maintain another appropriate contact channel.",
+      "faq": [
+        [
+          "Does Focus erase notifications?",
+          "It controls presentation and permission rules, not necessarily underlying delivery."
+        ],
+        [
+          "Why does Focus turn on again?",
+          "Schedules, automation or shared state may activate it."
+        ],
+        [
+          "Can I allow specific contacts?",
+          "Check the people and app rules for the selected Focus mode."
+        ]
+      ]
+    }
+  },
+  "iphone-private-relay-network-problem": {
+    "ja": {
+      "intro": "iCloudプライベートリレー利用時にSafariのサイトが開かない、地域判定が変わる場合、元のネットワーク障害とリレー経由の問題を分けます。VPNと同じ機能とは考えず、保護機能の解除は必要最小限にします。",
+      "rows": [
+        [
+          "特定サイトだけ失敗",
+          "サイト側のIP制限や地域判定を確認。"
+        ],
+        [
+          "特定Wi-Fiだけ警告",
+          "ネットワークの対応条件と管理者の案内を確認。"
+        ],
+        [
+          "設定が利用できない",
+          "iCloud+、アカウント、地域・管理条件を確認。"
+        ],
+        [
+          "VPN併用時だけ失敗",
+          "VPN・フィルタリングとの競合を確認。"
+        ]
+      ],
+      "steps": [
+        "iCloudのプライベートリレー状態と発生サイトを確認する。",
+        "別の信頼できるネットワークで同じサイトを比較する。",
+        "接続先ごとのIPアドレス追跡制限の設定を確認する。",
+        "許可された場合だけ公式の一時的な比較方法を使い、保護を戻す。",
+        "警告・サイト・回線情報をAppleまたはネットワーク管理者へ伝える。"
+      ],
+      "advanced": "プライベートリレーはすべてのアプリ通信を対象とするVPNではありません。ネットワーク管理ポリシーを無断で回避せず、地域判定の変化も実際のGPS位置の変化とは区別します。",
+      "faq": [
+        [
+          "プライベートリレーはVPNと同じ？",
+          "いいえ。対象通信や仕組みが異なります。"
+        ],
+        [
+          "地域表示が変わるとGPSも変わる？",
+          "IPアドレスによる推定位置と端末の位置情報は別です。"
+        ],
+        [
+          "常に無効化した方がよい？",
+          "いいえ。必要なネットワークでの許可された比較に限り、意図した保護設定を維持します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "If a Safari site fails or IP-based location changes with iCloud Private Relay, separate an underlying network outage from a relay-path problem. Do not treat Private Relay as a general VPN or disable privacy controls unnecessarily.",
+      "rows": [
+        [
+          "One website fails",
+          "Check site-side IP restrictions and region detection."
+        ],
+        [
+          "Warning only on one Wi-Fi network",
+          "Check network compatibility and administrator guidance."
+        ],
+        [
+          "Private Relay unavailable",
+          "Check iCloud+, account, region and management eligibility."
+        ],
+        [
+          "Fails only with a VPN",
+          "Check VPN or filtering conflicts."
+        ]
+      ],
+      "steps": [
+        "Check iCloud Private Relay status and the affected website.",
+        "Compare the same site on another trusted network.",
+        "Review the network's Limit IP Address Tracking setting.",
+        "Only where authorized, follow the official temporary comparison procedure and restore protection.",
+        "Report the warning, site and network details to Apple or the administrator."
+      ],
+      "advanced": "Private Relay is not a VPN covering every app's traffic. Do not bypass management policy. IP-based location estimates and the phone's GPS location are distinct.",
+      "faq": [
+        [
+          "Is Private Relay the same as a VPN?",
+          "No. Traffic coverage and mechanism differ."
+        ],
+        [
+          "Does changed region detection mean GPS changed?",
+          "No. IP-based location and device location are separate."
+        ],
+        [
+          "Should I leave Private Relay off?",
+          "No. Limit authorized comparisons to the affected network and restore intended protection."
+        ]
+      ]
+    }
+  },
+  "smartphone-bluetooth-audio-stutters": {
+    "ja": {
+      "intro": "音切れと映像に対する音の遅延は別の症状です。まず端末の近くで保存済み音源を再生し、ストリーミング回線の問題とBluetooth伝送の問題を区別します。",
+      "rows": [
+        [
+          "保存済み音源でも途切れる",
+          "距離、遮蔽物、2.4GHz干渉、電池を確認。"
+        ],
+        [
+          "ストリーミングだけ途切れる",
+          "元の通信状態とアプリを確認。"
+        ],
+        [
+          "複数端末接続時だけ発生",
+          "マルチポイントや別端末の再生を確認。"
+        ],
+        [
+          "動画だけ音が遅れる",
+          "コーデック、アプリの同期処理、機器仕様を確認。"
+        ]
+      ],
+      "steps": [
+        "端末とイヤホンを近づけ、充電状態を確認する。",
+        "保存済み音源とストリーミングを比較する。",
+        "他の接続端末や周辺無線の影響を一つずつ確認する。",
+        "正規のアプリ・ファームウェア更新と音声出力先を確認する。",
+        "別の正常なイヤホンで比較し、必要な場合だけ対象機器を再ペアリングする。"
+      ],
+      "advanced": "コーデックや遅延の対応は双方の機器に依存します。開発者設定で未対応コーデックを強制したり、全ネットワーク設定をリセットしたりする前に、機器単位で原因を分けてください。",
+      "faq": [
+        [
+          "Bluetooth音切れはネット速度のせい？",
+          "保存済み音源でも起きるかで通信回線とBluetoothを分けられます。"
+        ],
+        [
+          "高音質コーデックなら遅延も減る？",
+          "保証されません。機器とアプリの対応方式によります。"
+        ],
+        [
+          "全ペアリングを消すべき？",
+          "まず対象機器だけの比較・再接続を試します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Audio dropouts and lip-sync delay are different symptoms. Play a local audio file near the accessory first to separate streaming connectivity from Bluetooth transmission.",
+      "rows": [
+        [
+          "Local audio also cuts out",
+          "Check distance, obstacles, 2.4 GHz interference and battery."
+        ],
+        [
+          "Only streaming cuts out",
+          "Inspect the underlying internet connection and app."
+        ],
+        [
+          "Only with multiple connected devices",
+          "Check multipoint and playback on other devices."
+        ],
+        [
+          "Only video audio is delayed",
+          "Check codec, app synchronization and accessory limitations."
+        ]
+      ],
+      "steps": [
+        "Bring the devices close together and confirm charge level.",
+        "Compare local audio with streaming.",
+        "Inspect other connected devices and nearby wireless interference one at a time.",
+        "Check legitimate app/firmware updates and the selected audio route.",
+        "Compare a known-good headset; re-pair only the affected accessory if necessary."
+      ],
+      "advanced": "Codec and latency behavior depends on both devices. Do not force unsupported developer-option codecs or reset all network settings before isolating the accessory.",
+      "faq": [
+        [
+          "Is Bluetooth stutter caused by internet speed?",
+          "A local-audio comparison distinguishes streaming failures from Bluetooth failures."
+        ],
+        [
+          "Does a higher-quality codec guarantee less delay?",
+          "No. Device and app implementation determine latency."
+        ],
+        [
+          "Should I erase all pairings?",
+          "First compare or reconnect only the affected accessory."
+        ]
+      ]
+    }
+  },
+  "smartphone-captive-portal-login-not-opening": {
+    "ja": {
+      "intro": "ホテルなどのWi-Fiで接続済みなのにインターネットが使えない場合、ログインポータルの認証が未完了か確認します。正規のSSID・運営者を確認し、証明書警告のあるページへ認証情報を入力しません。",
+      "rows": [
+        [
+          "ログイン画面が出ない",
+          "端末のネットワークサインイン通知や公式案内を確認。"
+        ],
+        [
+          "認証画面が繰り返し出る",
+          "セッション期限、端末登録、Cookieの条件を確認。"
+        ],
+        [
+          "VPNやDNS利用時のみ失敗",
+          "運営者・管理者の許可の範囲で接続条件を比較。"
+        ],
+        [
+          "証明書警告が表示される",
+          "続行せず、正規のログイン先を運営者へ確認。"
+        ]
+      ],
+      "steps": [
+        "施設が案内する正規SSIDに接続する。",
+        "Wi-Fiのサインイン通知または施設の案内するログイン先を開く。",
+        "接続済み表示とインターネット利用可否を分けて確認する。",
+        "認証ループなら運営者に登録条件と有効期限を確認する。",
+        "認証後は意図したVPNやDNSの保護設定を確認する。"
+      ],
+      "advanced": "未知のログイン画面でパスワードや決済情報を入力しないでください。会社のVPN強制設定を無断で解除せず、ログインが必要な場合は施設または管理者に正規手順を確認します。",
+      "faq": [
+        [
+          "Wi-Fi接続済みなら認証も完了？",
+          "いいえ。無線接続とポータル認証は別です。"
+        ],
+        [
+          "証明書警告を無視してログインしてよい？",
+          "いいえ。正規のログイン先を確認します。"
+        ],
+        [
+          "MACアドレスを固定すべき？",
+          "施設側で必要と確認した場合だけ、そのネットワークでの設定を検討します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "When hotel or public Wi-Fi connects without internet access, check whether captive-portal authentication is incomplete. Verify the legitimate SSID/operator and never enter credentials on a page with an unresolved certificate warning.",
+      "rows": [
+        [
+          "No sign-in page",
+          "Check the device's network sign-in notification and official venue instructions."
+        ],
+        [
+          "Repeated sign-in loop",
+          "Check session expiry, device registration and cookie requirements."
+        ],
+        [
+          "Fails only with VPN or custom DNS",
+          "Compare conditions only with operator/administrator authorization."
+        ],
+        [
+          "Certificate warning",
+          "Stop and ask the operator for the legitimate login route."
+        ]
+      ],
+      "steps": [
+        "Connect to the venue's documented SSID.",
+        "Open the network sign-in notification or operator-provided portal.",
+        "Distinguish wireless association from actual internet access.",
+        "For a login loop, ask the operator about registration and expiry.",
+        "After authentication, confirm intended VPN and DNS protection settings."
+      ],
+      "advanced": "Do not enter passwords or payment details into an unverified portal. Do not bypass a mandatory organizational VPN; obtain the legitimate sign-in procedure from the venue or administrator.",
+      "faq": [
+        [
+          "Does connected Wi-Fi mean portal authentication is complete?",
+          "No. Wireless association and portal authorization are separate."
+        ],
+        [
+          "Can I ignore a certificate warning to sign in?",
+          "No. Verify the legitimate login destination first."
+        ],
+        [
+          "Should I use a fixed MAC address?",
+          "Consider it only for the specific network when the operator confirms registration requires it."
+        ]
+      ]
+    }
+  },
+  "smartphone-default-app-opens-wrong-app": {
+    "ja": {
+      "intro": "URL、PDF、地図、電話番号などのどの種類が意図しないアプリで開くのかを確認します。既定ブラウザ、ファイルを開くアプリ、対応リンクの関連付けは同じ設定ではありません。",
+      "rows": [
+        [
+          "Webリンクだけ違う",
+          "既定ブラウザと対応リンクを確認。"
+        ],
+        [
+          "PDFなどだけ違う",
+          "ファイル形式と対応アプリ・関連付けを確認。"
+        ],
+        [
+          "共有操作だけ違う",
+          "共有先の選択と開く操作を区別。"
+        ],
+        [
+          "設定項目がない",
+          "OS・端末・地域・管理制限を確認。"
+        ]
+      ],
+      "steps": [
+        "問題が起きるファイル形式またはURLを一つ特定する。",
+        "対象アプリを直接開いてその形式に対応するか確認する。",
+        "端末の既定アプリ設定または対象アプリ情報を確認する。",
+        "該当する関連付けだけを変更し、同じファイルやリンクで試す。",
+        "選択肢がない場合は対応仕様と公式の開く・共有手順を確認する。"
+      ],
+      "advanced": "OSがすべてのファイルやURLに既定アプリ選択を提供しているとは限りません。関連付けの問題でアプリデータや端末全体を初期化する必要は通常ありません。",
+      "faq": [
+        [
+          "既定ブラウザ変更でPDFも変わる？",
+          "必ずしも変わりません。ファイルとリンクの関連付けは別です。"
+        ],
+        [
+          "共有先と既定アプリは同じ？",
+          "違います。共有操作は個別のアプリ選択を含む場合があります。"
+        ],
+        [
+          "アプリを削除しないと既定を解除できない？",
+          "通常は設定で確認できます。端末が対応する方法を利用します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Identify whether a URL, PDF, map link or phone number launches the wrong app. Default browsers, file-opening associations and supported links are not a single setting.",
+      "rows": [
+        [
+          "Only web links are wrong",
+          "Check browser defaults and supported links."
+        ],
+        [
+          "Only PDFs or other files are wrong",
+          "Check file type, capable apps and associations."
+        ],
+        [
+          "Only sharing behaves differently",
+          "Distinguish share destinations from open actions."
+        ],
+        [
+          "No control is offered",
+          "Check OS, device, region and management limitations."
+        ]
+      ],
+      "steps": [
+        "Identify one affected file type or trusted URL.",
+        "Launch the intended app directly and verify it supports that content.",
+        "Inspect default-app settings or the app's information screen.",
+        "Change only the relevant association and retest the same content.",
+        "If no option exists, check the official open/share procedure and supported capabilities."
+      ],
+      "advanced": "An OS may not offer default-app selection for every file or URL type. App-data deletion or a factory reset is normally unnecessary for an association issue.",
+      "faq": [
+        [
+          "Does changing the browser change PDF handling too?",
+          "Not necessarily. File and link associations differ."
+        ],
+        [
+          "Is a share destination the default app?",
+          "No. Sharing may require a separate app choice."
+        ],
+        [
+          "Must I uninstall the app to clear a default?",
+          "Normally not; use the device's supported settings if available."
+        ]
+      ]
+    }
+  },
+  "smartphone-quick-share-nearby-not-working": {
+    "ja": {
+      "intro": "Quick Shareで相手が表示されない場合と、転送開始後に止まる場合を分けます。双方の端末が対応し、受信範囲・接続条件を満たしているか確認します。",
+      "rows": [
+        [
+          "相手が見つからない",
+          "受信範囲、対応端末、Bluetooth/Wi-Fi、距離を確認。"
+        ],
+        [
+          "相手が表示されるが送れない",
+          "受信側の承認、画面状態、空き容量を確認。"
+        ],
+        [
+          "連絡先限定で失敗",
+          "対象アカウント・連絡先条件を確認。"
+        ],
+        [
+          "大きいファイルだけ失敗",
+          "小さいファイルとの比較で容量・接続を切り分ける。"
+        ]
+      ],
+      "steps": [
+        "双方のQuick Share対応と有効状態を確認する。",
+        "端末を近づけ、必要な無線機能を有効にする。",
+        "受信側の許可範囲を確認し、必要なら一時的に許可された範囲で比較する。",
+        "機密でない小さなファイルを送信し、受信側で内容を確認する。",
+        "転送後は元の受信範囲に戻し、未解決なら機種・エラーを記録する。"
+      ],
+      "advanced": "Quick Shareの対応機種や画面はOS・メーカー・版によって異なります。見知らぬ端末からの受信を恒久的に許可せず、管理端末の共有制限を回避しません。",
+      "faq": [
+        [
+          "相手が表示されないのはBluetooth故障？",
+          "断定できません。受信範囲、対応、距離なども条件です。"
+        ],
+        [
+          "受信範囲は常に全員でよい？",
+          "必要な時だけ広げ、転送後は意図した範囲に戻します。"
+        ],
+        [
+          "転送が止まったら何を試す？",
+          "まず小さなファイルで比較し、空き容量と受信承認を確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Separate a recipient who is not discovered from a transfer that stalls after starting. Both devices must support Quick Share and meet visibility and connection requirements.",
+      "rows": [
+        [
+          "Recipient not found",
+          "Check visibility, device support, Bluetooth/Wi-Fi and proximity."
+        ],
+        [
+          "Recipient shown but transfer fails",
+          "Check receiver acceptance, screen state and available storage."
+        ],
+        [
+          "Contacts-only sharing fails",
+          "Check account/contact eligibility."
+        ],
+        [
+          "Only large files fail",
+          "Compare a small file to isolate storage and connection conditions."
+        ]
+      ],
+      "steps": [
+        "Verify Quick Share support and active state on both devices.",
+        "Keep them nearby and enable the required radios.",
+        "Inspect receiver visibility and use only a permitted temporary comparison if needed.",
+        "Send a small non-sensitive file and confirm its receipt.",
+        "Restore intended visibility and record model/error details if unresolved."
+      ],
+      "advanced": "Quick Share interfaces and eligibility vary by device and software version. Do not leave unsolicited receiving broadly enabled or bypass managed-device sharing restrictions.",
+      "faq": [
+        [
+          "Does missing discovery prove Bluetooth is broken?",
+          "No. Visibility, compatibility and proximity also matter."
+        ],
+        [
+          "Should visibility always be Everyone?",
+          "Use broader visibility only when needed and restore the intended setting."
+        ],
+        [
+          "What if transfer stalls?",
+          "Compare a small file, storage availability and recipient acceptance first."
+        ]
+      ]
+    }
+  },
+  "smartphone-random-mac-wifi-problem": {
+    "ja": {
+      "intro": "端末登録制のWi-Fiで接続できない場合、ネットワークが記憶しているMACアドレスと端末がそのSSIDで使うアドレスを照合します。MACランダム化はプライバシー機能なので、必要のないネットワークでは維持します。",
+      "rows": [
+        [
+          "登録済みなのに拒否される",
+          "SSIDごとの現在のアドレスと登録値を確認。"
+        ],
+        [
+          "再接続後だけログイン要求",
+          "アドレスの変化やセッション期限を確認。"
+        ],
+        [
+          "他のWi-Fiでは正常",
+          "対象ネットワークの登録方式を管理者に確認。"
+        ],
+        [
+          "固定アドレスが必要と言われた",
+          "正規の管理者に条件を確認し、対象SSIDだけ検討。"
+        ]
+      ],
+      "steps": [
+        "正規のネットワーク管理者から登録条件を確認する。",
+        "端末の該当Wi-Fi詳細画面で使用アドレス方式を確認する。",
+        "管理者と登録値を照合し、更新登録で解決できるか確認する。",
+        "必要・許可がある場合に限り、該当SSIDのアドレス設定を変更する。",
+        "再接続で動作を確認し、他のネットワークのプライバシー設定は維持する。"
+      ],
+      "advanced": "MACアドレス変更は利用権限を得る手段ではありません。他端末のアドレスを偽装したりアクセス制御を回避したりせず、登録は正規の管理者に依頼します。",
+      "faq": [
+        [
+          "ランダムMACは故障？",
+          "いいえ。ネットワーク上の追跡を減らすための機能です。"
+        ],
+        [
+          "固定MACにすると全Wi-Fiが直る？",
+          "いいえ。登録制ネットワークに関係する場合だけ検討します。"
+        ],
+        [
+          "他の端末のMACを使って登録できる？",
+          "正規の端末登録を使い、他のアドレスを偽装しないでください。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "On registration-controlled Wi-Fi, compare the address registered by the network with the address the phone uses for that SSID. MAC randomization is a privacy feature; retain it where fixed registration is unnecessary.",
+      "rows": [
+        [
+          "Registered device rejected",
+          "Compare the current per-network address with registration."
+        ],
+        [
+          "Sign-in requested after reconnect",
+          "Check address changes and session expiry."
+        ],
+        [
+          "Other Wi-Fi works",
+          "Ask the administrator about this network's registration method."
+        ],
+        [
+          "Fixed address is required",
+          "Confirm with the legitimate administrator; limit changes to that SSID."
+        ]
+      ],
+      "steps": [
+        "Obtain registration requirements from the legitimate administrator.",
+        "Inspect the address mode in the affected Wi-Fi network details.",
+        "Compare the registered value and ask whether registration can be updated.",
+        "Change the address setting only for that SSID if necessary and authorized.",
+        "Reconnect and test while retaining privacy settings on other networks."
+      ],
+      "advanced": "Changing an address does not confer network authorization. Do not impersonate another device or bypass access controls; use the administrator's legitimate registration process.",
+      "faq": [
+        [
+          "Is a randomized MAC a fault?",
+          "No. It is designed to reduce network tracking."
+        ],
+        [
+          "Will a fixed address fix all Wi-Fi problems?",
+          "No. Consider it only when the specific registration system requires it."
+        ],
+        [
+          "Can I use another device's address?",
+          "Use legitimate registration and do not impersonate another device."
+        ]
+      ]
+    }
+  },
+  "smartphone-unknown-certificate-warning": {
+    "ja": {
+      "intro": "証明書警告は、通信先の正当性を確認できない状態を示すことがあります。警告を無視して続行せず、URL・端末時刻・ネットワーク・管理者配布の証明書を切り分けます。",
+      "rows": [
+        [
+          "一つのサイトだけ警告",
+          "正規のURLか、サイト側の証明書問題かを確認。"
+        ],
+        [
+          "複数のサイトで警告",
+          "日時・タイムゾーン、ネットワークやVPNの影響を確認。"
+        ],
+        [
+          "公共Wi-Fiでだけ警告",
+          "施設の正規ログイン手順を確認。"
+        ],
+        [
+          "会社管理端末だけ発生",
+          "管理者へ証明書・検査プロキシの正規設定を確認。"
+        ]
+      ],
+      "steps": [
+        "警告画面を閉じ、パスワードや決済情報を入力しない。",
+        "信頼できる公式経路で正しいURLを確認する。",
+        "端末の日時・タイムゾーンが正しいか確認する。",
+        "許可された信頼できる別回線で同じ公式サイトを比較する。",
+        "警告と発生条件をサイト提供者または管理者へ伝える。"
+      ],
+      "advanced": "未知のルート証明書をインストールしたり、証明書検証を無効化したりしないでください。組織の証明書が必要なら、正規の管理者から検証済み手順を取得します。",
+      "faq": [
+        [
+          "警告を無視してログインしてよい？",
+          "いいえ。接続先の正当性が確認できるまで入力しません。"
+        ],
+        [
+          "時計がずれると警告が出る？",
+          "証明書の有効期間判定に影響するため原因候補です。"
+        ],
+        [
+          "証明書を追加すれば直る？",
+          "未知の証明書の追加は危険です。正規の管理者またはサービス提供者へ確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "A certificate warning can mean the connection's identity cannot be validated. Do not continue past it; distinguish URL, device time, network and legitimately administered certificates.",
+      "rows": [
+        [
+          "Only one website warns",
+          "Verify the official URL and possible site certificate problem."
+        ],
+        [
+          "Many websites warn",
+          "Check date/time zone, network and VPN effects."
+        ],
+        [
+          "Only on public Wi-Fi",
+          "Verify the venue's legitimate portal procedure."
+        ],
+        [
+          "Only on a managed device",
+          "Ask the administrator about approved certificate or inspection settings."
+        ]
+      ],
+      "steps": [
+        "Close the warning and enter no passwords or payment information.",
+        "Confirm the correct URL through a trusted official channel.",
+        "Check device date, time and time zone.",
+        "Compare the same official site on another authorized trusted network.",
+        "Report the exact warning and conditions to the site operator or administrator."
+      ],
+      "advanced": "Never install an unknown root certificate or disable certificate validation. If an organizational certificate is required, obtain verified instructions from the legitimate administrator.",
+      "faq": [
+        [
+          "Can I ignore the warning and sign in?",
+          "No. Do not submit credentials until the connection's identity is verified."
+        ],
+        [
+          "Can a wrong clock trigger it?",
+          "Yes. Time affects certificate validity checks."
+        ],
+        [
+          "Will adding a certificate fix it?",
+          "An unknown certificate is dangerous; consult the legitimate administrator or provider."
+        ]
+      ]
+    }
+  },
+  "smartphone-wifi-calling-not-working": {
+    "ja": {
+      "intro": "Wi-Fi Callingは、Wi-Fiへ接続できるだけで使える機能ではありません。端末型番、キャリア、契約、地域における公式対応条件が前提です。特に日本国内の契約へ海外事業者の案内をそのまま適用しないでください。",
+      "rows": [
+        [
+          "設定項目がない",
+          "対象型番・契約・提供地域での機能対応を確認。"
+        ],
+        [
+          "有効化できない",
+          "回線の開通、事業者側登録、必要な住所登録等を確認。"
+        ],
+        [
+          "特定Wi-Fiだけ発信不可",
+          "信頼できる別ネットワークで比較し、管理者に条件を確認。"
+        ],
+        [
+          "接続表示はあるが通話不可",
+          "通常の音声契約・発信先・回線選択を確認。"
+        ]
+      ],
+      "steps": [
+        "契約事業者の公式案内で正確な型番とプランの対応を確認する。",
+        "通常の音声通話が利用可能か確認する。",
+        "必要な事業者側登録や緊急通報用住所の条件を、提供される場合のみ確認する。",
+        "許可された正常なWi-Fiで通常の発信を試し、VPN等の条件を比較する。緊急番号は試験に使わない。",
+        "事業者へ発生時刻、型番、契約、エラーを伝える。"
+      ],
+      "advanced": "Wi-Fi Callingとアプリ内のインターネット通話は別です。キャリアの未提供機能をAPNやルーター設定で有効化できると考えず、緊急通報は事業者の公式条件を確認してください。",
+      "faq": [
+        [
+          "Wi-Fiが使えればWi-Fi Callingも使える？",
+          "いいえ。キャリアと契約、端末の対応が必要です。"
+        ],
+        [
+          "設定がないのは故障？",
+          "未提供地域・契約・型番の場合もあります。"
+        ],
+        [
+          "LINEなどの通話と同じ？",
+          "いいえ。キャリアの音声サービスとアプリ通話は別です。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Wi-Fi connectivity alone does not enable carrier Wi-Fi Calling. Exact device, provider, plan and region eligibility are prerequisites. Do not apply an overseas carrier's instructions to a Japanese subscription without confirmation.",
+      "rows": [
+        [
+          "No setting shown",
+          "Check exact model, plan and service-region eligibility."
+        ],
+        [
+          "Activation fails",
+          "Check active subscription, carrier provisioning and required address registration where applicable."
+        ],
+        [
+          "Calls fail only on one Wi-Fi",
+          "Compare another trusted network and consult its administrator."
+        ],
+        [
+          "Indicator shown but call fails",
+          "Check normal voice service, destination and selected line."
+        ]
+      ],
+      "steps": [
+        "Verify the exact model and plan in the carrier's official instructions.",
+        "Confirm ordinary voice calling works.",
+        "Check carrier registration and emergency-address requirements only where applicable.",
+        "Try an ordinary call over authorized working Wi-Fi and compare permitted VPN/network conditions; never test emergency numbers.",
+        "Report time, model, plan and error to the provider."
+      ],
+      "advanced": "Carrier Wi-Fi Calling differs from app-based internet calls. APN or router settings cannot create an unavailable carrier service; consult official emergency-calling conditions.",
+      "faq": [
+        [
+          "Does working Wi-Fi guarantee Wi-Fi Calling?",
+          "No. Carrier, plan and device support are required."
+        ],
+        [
+          "Does a missing setting mean a fault?",
+          "No. The service may be unavailable for the model, plan or region."
+        ],
+        [
+          "Is it the same as a LINE call?",
+          "No. Carrier voice service and app calling are distinct."
+        ]
+      ]
+    }
+  }
+}
