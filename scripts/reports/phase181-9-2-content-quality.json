@@ -1,0 +1,4081 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "f6faefa760d56090981ae6c5f4b0994be8203db6",
+  "write": true,
+  "planned_pages": 229,
+  "checked_pages": 229,
+  "changed_pages": 229,
+  "device_changed": 205,
+  "diagnostic_changed": 24,
+  "single_record_comparisons_removed": 73,
+  "delta_review_candidates": [
+    {
+      "page": "ja/technology/smartphone/5-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-zero5g-basic-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-5a-5g-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/leitz-phone-2-softbank-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-reno3-5g-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-note-10t-softbank-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-note-9t-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xiaomi-12t-pro-softbank-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense4-sh41a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense5g-sh53a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "opposing_delta_overlap",
+          "radio": "lte",
+          "bands": [
+            "B28"
+          ]
+        },
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-we-f51b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-1-iii-so51b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-ii-so52a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-iii-so53b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-so01m-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "opposing_delta_overlap",
+          "radio": "lte",
+          "bands": [
+            "B42"
+          ]
+        },
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a51-5g-sc54a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-note20-ultra-5g-sc53a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s20-5g-sc51a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s20plus-5g-sc52a-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s21-5g-sc51b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-flip3-5g-sc54b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold3-5g-sc55b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/sc-51c-docomo-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/sc-52c-docomo-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/sc-53c-docomo-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/so-53c-docomo-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-10-iii-so52b-japan-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg01-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg06-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg07-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg09-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg13-au-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg14-au-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/scg15-au-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/sog01-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/sog08-au-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-we-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-iii-softbank-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/sog02-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/kyv47-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/kyv48-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/opg02-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/opg03-au-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/shg09-au-2022-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-r5g-rakuten-carrier-compatibility/index.html",
+      "flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "changes": [
+    {
+      "page": "ja/technology/smartphone/5-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "シンプルスマホ5 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/anshin-family-smartphone-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "あんしんファミリースマホ / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:△ / au:△ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B42",
+        "なし",
+        "n3 / n28 / n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-zero5g-basic-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "AQUOS zero5G basic / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/duraforce-ex-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "DuraForce EX / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-5a-5g-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Google Pixel 5a (5G) / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/leitz-phone-2-softbank-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "LEITZ PHONE 2 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B11 / B18 / B19 / B21 / B42",
+        "なし",
+        "n3 / n28 / n77 / n78 / n79 / n257",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/moto-g37-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "moto g37 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/motorola-edge-50s-pro-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "motorola edge 50s pro / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B11 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n8 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/motorola-razr-40s-softbank-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "motorola razr 40s / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B11 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n8 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/motorola-razr-50-ultra-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "motorola razr 50 ultra / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B11 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n8 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/motorola-razr-50s-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "motorola razr 50s / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B11 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/natural-ai-phone-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Natural AI Phone / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B21 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-reno10-pro-5g-softbank-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Reno10 Pro 5G / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-reno3-5g-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Reno3 5G / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n3 / n28 / n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-12-5g-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Redmi 12 5G / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-15-5g-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "REDMI 15 5G / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-note-10t-softbank-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Redmi Note 10T / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:△ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B28 / B42",
+        "なし",
+        "n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-note-9t-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Redmi Note 9T / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n3 / n28 / n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/simple-smartphone-7-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "シンプルスマホ7 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26",
+        "なし",
+        "n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sumikko-gurashi-smartphone-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "すみっコぐらしスマホ / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:△ / au:△ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B42",
+        "なし",
+        "n3 / n28 / n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xiaomi-12t-pro-softbank-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Xiaomi 12T Pro / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xiaomi-13t-pro-softbank-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Xiaomi 13T Pro / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xiaomi-14t-pro-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Xiaomi 14T Pro / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/zte-axon-10-pro-5g-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "ZTE Axon 10 Pro 5G / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:△ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B28 / B42",
+        "なし",
+        "n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense4-lite-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "AQUOS sense4 lite / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:△ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B5 / B8 / B12 / B17 / B18 / B19 / B39 / B41",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-rx-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "arrows RX / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:△ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B5 / B12 / B17 / B18 / B19 / B26",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/cmf-phone-2-pro-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "CMF Phone 2 Pro / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B20 / B26 / B28 / 他7件",
+        "なし",
+        "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n28 / n38 / n40 / n41 / n66 / n71 / 他2件",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/moto-g37j-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "moto g37j / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B26 / B28 / B38 / 他3件",
+        "なし",
+        "n1 / n3 / n28 / n40 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/nubia-s2r-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "nubia S2R / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B26 / B28 / B41 / 他1件",
+        "なし",
+        "n1 / n3 / n28 / n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-a3-5g-rakuten-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO A3 5G / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B17 / B18 / B19 / B26 / B28 / 他5件",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-a5-2020-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO A5 2020 / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:△ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B18 / B19 / B20 / B26 / B28 / B38 / B39 / 他2件",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-a73-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO A73 / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:△ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B18 / B19 / B26 / B28 / B38 / B41",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-a79-5g-rakuten-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO A79 5G / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B17 / B18 / B19 / B26 / B28 / 他5件",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-reno11-a-rakuten-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Reno11 A / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B13 / B17 / B18 / B19 / B20 / B26 / 他6件",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-reno15-a-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Reno15 A / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B20 / B26 / B28 / 他7件",
+        "なし",
+        "n1 / n3 / n28 / n40 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-reno9-a-rakuten-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Reno9 A / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B4 / B5 / B8 / B12 / B17 / B18 / B19 / B26 / B28 / B38 / B40 / B41 / 他1件",
+        "なし",
+        "n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/phone-3a-lite-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Phone (3a) Lite / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B20 / B26 / B28 / 他6件",
+        "なし",
+        "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n28 / n38 / n40 / n41 / n66 / n71 / 他2件",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/phone-4a-pro-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Phone (4a) Pro / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B20 / B25 / B26 / 他8件",
+        "なし",
+        "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n25 / n28 / n38 / n40 / n41 / n42 / 他5件",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/rakuten-big-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Rakuten BIG / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:△ / au:△ / SoftBank:△ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "なし",
+        "Sub6＋n257",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/rakuten-big-s-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Rakuten BIG s / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:△ / au:△ / SoftBank:△ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B4 / B5 / B7 / B12 / B17 / B18 / B19 / B26 / B38 / B41 / B42",
+        "なし",
+        "n77 / n257",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/rakuten-hand-5g-rakuten-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Rakuten Hand 5G / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B26 / B28 / B38 / 他3件",
+        "なし",
+        "n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/rakuten-mini-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Rakuten Mini / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:△ / SoftBank:△ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B18 / B19 / B26 / B28 / B41（IMEI世代で構成差あり）",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/redmi-note-11-pro-5g-rakuten-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Redmi Note 11 Pro 5G / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B38 / B40 / B41 / B42",
+        "なし",
+        "n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense4-sh41a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "AQUOS sense4 / NTTドコモ / SH-41A",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-5g-f51a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "arrows 5G / NTTドコモ / F-51A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B42",
+        "なし",
+        "n78 / n79 / n257",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-be4-f41a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "arrows Be4 / NTTドコモ / F-41A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-be4-plus-f41b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "arrows Be4 Plus / NTTドコモ / F-41B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-nx9-f52a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "arrows NX9 / NTTドコモ / F-52A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B42",
+        "なし",
+        "n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/f-51c-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "arrows N / NTTドコモ / F-51C",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B42",
+        "なし",
+        "n1 / n28 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/f-53e-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "らくらくスマートフォン / NTTドコモ / F-53E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B11 / B18 / B19 / B21 / B26 / B28",
+        "なし",
+        "n1 / n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a21-sc42a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy A21 / NTTドコモ / SC-42A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a22-5g-sc56b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy A22 5G / NTTドコモ / SC-56B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B42",
+        "なし",
+        "n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a41-sc41a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy A41 / NTTドコモ / SC-41A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a52-5g-sc53b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy A52 5G / NTTドコモ / SC-53B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B42",
+        "なし",
+        "n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s21-ultra-5g-sc52b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy S21 Ultra 5G / NTTドコモ / SC-52B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B28 / B42",
+        "なし",
+        "n78 / n79 / n257",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/lg-style3-l41a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "LG style3 / NTTドコモ / L-41A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/lg-velvet-l52a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "LG VELVET / NTTドコモ / L-52A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21 / B42",
+        "なし",
+        "n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/m-51f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "motorola razr 60d / NTTドコモ / M-51F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B21 / B26 / B28 / B42",
+        "なし",
+        "n1 / n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-53e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy A55 5G / NTTドコモ / SC-53E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B21 / B26 / B28 / B42",
+        "なし",
+        "n1 / n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-54f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Galaxy A36 5G / NTTドコモ / SC-54F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B21 / B26 / B28 / B42",
+        "なし",
+        "n1 / n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-10-ii-so41a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Xperia 10 II / NTTドコモ / SO-41A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19 / B21",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-ace-ii-so41b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Xperia Ace II / NTTドコモ / SO-41B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B19",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense5g-sh53a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "AQUOS sense5G / NTTドコモ / SH-53A",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "opposing_delta_overlap",
+          "radio": "lte",
+          "bands": [
+            "B28"
+          ]
+        },
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B21 / B28 ほか",
+        "26 / B8 / B18 / B28 / B42",
+        "n79（ドコモ公式表）",
+        "n3 / n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-zero2-sh01m-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "AQUOS zero2 / NTTドコモ / SH-01M",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B21",
+        "B11",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-we-f51b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "arrows We / NTTドコモ / F-51B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19",
+        "26 / B8 / B18 / B28",
+        "n79",
+        "n3 / n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-7a-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 7a / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B26",
+        "B41",
+        "なし",
+        "n1 / n3 / n8 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8 / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n1 / n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8-pro-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8 Pro / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n1 / n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 9 / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n8 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-51f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy S25 / NTTドコモ / SC-51F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B11",
+        "B41 / B42",
+        "なし",
+        "n3 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-52f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy S25 Ultra / NTTドコモ / SC-52F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B11",
+        "B41",
+        "なし",
+        "n3 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-56f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy Z Fold7 / NTTドコモ / SC-56F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sh-53e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "AQUOS sense9 / NTTドコモ / SH-53E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-51c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 IV / NTTドコモ / SO-51C",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B21",
+        "B11 / B41",
+        "n1 / n79",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-51d-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 V / NTTドコモ / SO-51D",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B21",
+        "B11 / B41",
+        "n1 / n79",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-51e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 VI / NTTドコモ / SO-51E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B21",
+        "B11 / B41",
+        "n1 / n79",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-52f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 10 VII / NTTドコモ / SO-52F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B21",
+        "B41",
+        "n79",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-1-iii-so51b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 III / NTTドコモ / SO-51B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B8 / B11 / B18",
+        "n79",
+        "n3 / n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-ii-so52a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 5 II / NTTドコモ / SO-52A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B8 / B11 / B18",
+        "n79",
+        "n3 / n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-iii-so53b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 5 III / NTTドコモ / SO-53B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B8 / B11 / B18",
+        "n79",
+        "n3 / n28 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-so01m-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 5 / NTTドコモ / SO-01M",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "opposing_delta_overlap",
+          "radio": "lte",
+          "bands": [
+            "B42"
+          ]
+        },
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21 / B42",
+        "26 / B8 / B18 / B28（au公式表の主要確認帯） / B42（SoftBank公式表の主要確認帯）",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a51-5g-sc54a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy A51 5G / NTTドコモ / SC-54A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18 / B28",
+        "n79",
+        "n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-note20-ultra-5g-sc53a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Note20 Ultra 5G / NTTドコモ / SC-53A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n79",
+        "n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s20-5g-sc51a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S20 5G / NTTドコモ / SC-51A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n79",
+        "n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s20plus-5g-sc52a-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S20+ 5G / NTTドコモ / SC-52A",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n79",
+        "n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s21-5g-sc51b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S21 5G / NTTドコモ / SC-51B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n79",
+        "n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-flip3-5g-sc54b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Flip3 5G / NTTドコモ / SC-54B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n79",
+        "n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold3-5g-sc55b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Fold3 5G / NTTドコモ / SC-55B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n79",
+        "n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-51c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S22 / NTTドコモ / SC-51C",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n1 / n79",
+        "n3 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-51e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S24 / NTTドコモ / SC-51E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-52c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S22 Ultra / NTTドコモ / SC-52C",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n1 / n79",
+        "n3 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-52d-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S23 Ultra / NTTドコモ / SC-52D",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-52e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S24 Ultra / NTTドコモ / SC-52E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-53c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy A53 5G / NTTドコモ / SC-53C",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21",
+        "26 / B18",
+        "n1 / n79",
+        "n3 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-53d-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy A54 5G / NTTドコモ / SC-53D",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-54e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Flip6 / NTTドコモ / SC-54E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-55e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Fold6 / NTTドコモ / SC-55E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sh-51c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "AQUOS wish2 / NTTドコモ / SH-51C",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "なし",
+        "n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-53c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Xperia Ace III / NTTドコモ / SO-53C",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19",
+        "26 / B18",
+        "n79",
+        "n3 / n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-10-iii-so52b-japan-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Xperia 10 III / NTTドコモ / SO-52B",
+      "ratings": "NTTドコモ:◎ / au:△ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B19 / B21 / B42",
+        "26 / B18",
+        "n79",
+        "n28 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg01-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S20 5G / au / SCG01",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19 / B21",
+        "n77",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg06-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Note20 Ultra 5G / au / SCG06",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19 / B21",
+        "n28 / n77",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg07-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy A51 5G / au / SCG07",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18 / B28",
+        "B19 / B21",
+        "n77",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg09-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S21 5G / au / SCG09",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19 / B21",
+        "n28 / n77",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg13-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S22 / au / SCG13",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19 / B21",
+        "n3 / n41 / n77",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg14-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S22 Ultra / au / SCG14",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19 / B21",
+        "n3 / n41 / n77",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg15-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy A53 5G / au / SCG15",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19 / B21",
+        "n3 / n41 / n77",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg16-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Fold4 / au / SCG16",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "なし",
+        "n3 / n41",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg20-au-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S23 Ultra / au / SCG20",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n3 / n41",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg21-au-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy A54 5G / au / SCG21",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n3 / n41 / n77",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg23-au-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Flip5 / au / SCG23",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n3 / n41",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg25-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S24 / au / SCG25",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n3 / n41",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg26-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy S24 Ultra / au / SCG26",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n3 / n41",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/scg29-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Galaxy Z Flip6 / au / SCG29",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n3 / n41",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog01-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Xperia 1 II / au / SOG01",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B11 / B18",
+        "B19 / B21",
+        "n77",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog08-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 2,
+      "record": "Xperia Ace III / au / SOG08",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B19",
+        "n3 / n28 / n77",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/fcg02-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "arrows We2 / au / FCG02",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B26 / B38 / B39",
+        "なし",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a25-5g-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy A25 5G / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B5 / B12 / B38 / B39 / B66",
+        "なし",
+        "n5 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-plus-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26+ / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-ultra-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 Ultra / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-flip8-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Flip8 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold8-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Fold8 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他6件",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n66 / n71 / n75 / 他1件"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 Pro / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他6件",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n66 / n71 / n75 / 他1件"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10a-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10a / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B17 / B20 / B32 / B38 / B40 / B66 / B75",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n20 / n26 / n38 / n66 / n75"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9a-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 9a / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B14 / B17 / B20 / B32 / B38 / B39 / B40 / B66 / B75",
+        "なし",
+        "n1 / n2 / n5 / n7 / n8 / n12 / n20 / n26 / n38 / n40 / n66 / n75"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog07-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 IV / au / SOG07",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B21 / B38 / B41 / B42",
+        "n41",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog09-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 5 IV / au / SOG09",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B7 / B12 / B13 / B17 / B21 / B26 / B38 / B39 / B40 / B41",
+        "なし",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog11-au-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 V / au / SOG11",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B21 / B26 / B38",
+        "n41",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog14-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 VI / au / SOG14",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B21 / B26 / B28 / B38",
+        "n41",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-we2-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "arrows We2 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B38 / B39 / B41",
+        "なし",
+        "n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a25-5g-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy A25 5G / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B5 / B12 / B38 / B39 / B41 / B66",
+        "n41",
+        "n5"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-plus-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26+ / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-ultra-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 Ultra / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n5 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-flip8-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Flip8 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n5 / n40 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold8-ultra-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Fold8 Ultra / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n5 / n40 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 Pro / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他7件",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n66 / n71 / n75 / 他1件"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他7件",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n66 / n71 / n75 / 他1件"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10a-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10a / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B17 / B20 / B32 / B38 / B40 / B41 / B66 / B75",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n20 / n26 / n38 / n66 / n75"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9a-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 9a / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B14 / B17 / B20 / B32 / B38 / B39 / B40 / B41 / B66 / 他1件",
+        "なし",
+        "n2 / n5 / n7 / n12 / n20 / n26 / n38 / n40 / n66 / n75"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-10-iv-softbank-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 IV / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B21 / B38 / B41",
+        "なし",
+        "n1 / n41 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-10-vi-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 VI / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B21 / B28 / B38 / B41",
+        "なし",
+        "n1 / n41 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-iv-softbank-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 5 IV / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B7 / B12 / B13 / B17 / B21 / B26 / B38 / B39 / B40 / B41",
+        "なし",
+        "n1 / n41 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/f-52e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "arrows We2 / NTTドコモ / F-52E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B38 / B39 / B41",
+        "なし",
+        "n3 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他7件",
+        "なし",
+        "n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n40 / n41 / 他4件"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 Pro / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他7件",
+        "なし",
+        "n2 / n3 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n40 / n41 / 他4件"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10a-docomo-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10a / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B17 / B20 / B32 / B38 / B40 / B41 / B66 / B75",
+        "なし",
+        "n2 / n3 / n5 / n7 / n8 / n12 / n20 / n26 / n38 / n40 / n41 / n66 / n75"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9a-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 9a / NTTドコモ / 型番未登録",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B14 / B17 / B20 / B32 / B38 / B39 / B40 / B41 / B66 / 他1件",
+        "なし",
+        "n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n26 / n38 / n40 / n41 / n66 / n75"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-51g-docomo-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 / NTTドコモ / SC-51G",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n3 / n5 / n40 / n41 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-53f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy A25 5G / NTTドコモ / SC-53F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B5 / B12 / B38 / B39 / B41 / B66",
+        "なし",
+        "n3 / n5 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-53g-docomo-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 Ultra / NTTドコモ / SC-53G",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n3 / n5 / n40 / n41 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sc-57g-docomo-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Fold8 / NTTドコモ / SC-57G",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B41 / B66",
+        "なし",
+        "n3 / n5 / n40 / n41 / n66"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sh-53f-docomo-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "AQUOS sense10 / NTTドコモ / SH-53F",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B2 / B5 / B7 / B12 / B17 / B38 / B39 / B40 / B41",
+        "なし",
+        "n3 / n7 / n38 / n40 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-52c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 IV / NTTドコモ / SO-52C",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B38 / B41",
+        "n1",
+        "n3 / n41 / n77"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-52d-docomo-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 V / NTTドコモ / SO-52D",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B26",
+        "B4 / B5 / B12 / B38 / B41",
+        "n1",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-52e-docomo-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 10 VI / NTTドコモ / SO-52E",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B12 / B28 / B38 / B41",
+        "n1",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/so-54c-docomo-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Xperia 5 IV / NTTドコモ / SO-54C",
+      "ratings": "NTTドコモ:◎ / au:○ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B4 / B5 / B7 / B11 / B12 / B13 / B17 / B26 / B38 / B39 / B40 / B41",
+        "n1",
+        "n3 / n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense9-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "AQUOS sense9 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "n40"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/arrows-we-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "arrows We / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:△ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B8",
+        "26 / B18 / B19 / B28",
+        "なし",
+        "n78 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s25-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy S25 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B11 / B41",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-flip7-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy Z Flip7 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41 / B42",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold7-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy Z Fold7 / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41 / B42",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-fold-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 10 Pro Fold / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-xl-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 10 Pro XL / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8-pro-softbank-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8 Pro / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B41",
+        "n1",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8a-softbank-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8a / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B28 / B41",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-1-v-softbank-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 V / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B21 / B26 / B41",
+        "なし",
+        "n1 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-1-vii-softbank-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 VII / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B21 / B41 / B42",
+        "なし",
+        "n40"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-1-viii-softbank-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 1 VIII / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B21 / B41 / B42",
+        "なし",
+        "n40"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xperia-5-iii-softbank-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 5 III / SoftBank / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:△ / SoftBank:◎ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B8",
+        "26 / B18 / B19 / B21",
+        "なし",
+        "n41 / n78 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s25-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy S25 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "B11",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s25-ultra-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy S25 Ultra / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "B11",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold7-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Galaxy Z Fold7 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-fold-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 10 Pro Fold / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8-au-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "なし",
+        "n1"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8-pro-au-2023-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8 Pro / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "なし",
+        "n1"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-8a-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 8a / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "B26",
+        "なし",
+        "n1"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 9 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n40",
+        "n8"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9-pro-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Google Pixel 9 Pro / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "なし",
+        "n40",
+        "n8"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/shg14-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "AQUOS sense9 / au / SHG14",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B41",
+        "B26",
+        "n40",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/shv47-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "AQUOS zero2 / au / SHV47",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "なし",
+        "B21",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/sog02-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 3,
+      "record": "Xperia 5 II / au / SOG02",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B18",
+        "B8 / B19 / B21",
+        "なし",
+        "n3 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/basio-active3-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "BASIO active3 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B41 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/kyv47-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "BASIO4 / au / KYV47",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B18",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/kyv48-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "GRATINA / au / KYV48",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:△ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B18",
+        "なし",
+        "なし",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/motorola-razr-60-ultra-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "motorola razr 60 ultra / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B41 / B42",
+        "なし",
+        "n1 / n3 / n28 / n40 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/opg02-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO A54 5G / au / OPG02",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/opg03-au-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Find X3 Pro / au / OPG03",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19 / B28 / B42",
+        "なし",
+        "n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/oppo-find-x9-au-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "OPPO Find X9 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B41 / B42",
+        "なし",
+        "n1 / n3 / n28 / n40 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/rakuraku-smartphone-lite-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "らくらくスマートフォン Lite / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B41 / B42",
+        "なし",
+        "n1 / n3 / n28 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/shg09-au-2022-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "BASIO active / au / SHG09",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "26 / B1 / B3 / B8 / B18 / B19",
+        "なし",
+        "n3 / n28 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/torque-g07-au-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "TORQUE G07 / au / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B41 / B42",
+        "なし",
+        "n1 / n3 / n28 / n41 / n77 / n78 / n79",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/xig06-au-2024-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 1,
+      "record": "Xiaomi 14T / au / XIG06",
+      "ratings": "NTTドコモ:○ / au:◎ / SoftBank:○ / 楽天モバイル:○",
+      "single_record_comparison_removed": true,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B1 / B3 / B8 / B18 / B19 / B26 / B28 / B41 / B42",
+        "なし",
+        "n1 / n3 / n28 / n40 / n41 / n77 / n78",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-r5g-rakuten-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "AQUOS R5G / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [
+        {
+          "kind": "ambiguous_unprefixed_lte_token"
+        }
+      ],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B13 / B17 / B20 / B38 / B39 / B40 / B41",
+        "26 / B21 / B42 ほか（ドコモ公式表で広帯域）",
+        "なし",
+        "n3 / n28 / n78 / n79"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/aquos-sense10-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "AQUOS sense10 / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B5 / B7 / B12 / B17 / B38 / B39 / B40",
+        "B26",
+        "n7 / n38",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-a25-5g-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy A25 5G / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B5 / B12 / B38 / B39 / B66",
+        "なし",
+        "n5",
+        "n41"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-s26-ultra-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy S26 Ultra / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold8-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Fold8 / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/galaxy-z-fold8-ultra-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Galaxy Z Fold8 Ultra / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B13 / B20 / B25 / B38 / B39 / B40 / B66",
+        "なし",
+        "n5 / n66",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-pro-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 Pro / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他6件",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n66 / n71 / n75 / 他1件",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10 / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B13 / B14 / B17 / B20 / B25 / B29 / B30 / B32 / B38 / 他6件",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n14 / n20 / n25 / n26 / n30 / n38 / n66 / n71 / n75 / 他1件",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-10a-rakuten-2026-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 10a / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B17 / B20 / B32 / B38 / B40 / B66 / B75",
+        "なし",
+        "n2 / n5 / n7 / n8 / n12 / n20 / n26 / n38 / n66 / n75",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/google-pixel-9a-rakuten-2025-carrier-compatibility/index.html",
+      "changed": true,
+      "sales_record_count": 4,
+      "record": "Google Pixel 9a / 楽天モバイル / 型番未登録",
+      "ratings": "NTTドコモ:○ / au:○ / SoftBank:○ / 楽天モバイル:◎",
+      "single_record_comparison_removed": false,
+      "delta_review_flags": [],
+      "prior_delta": [
+        "B2 / B4 / B5 / B7 / B12 / B14 / B17 / B20 / B32 / B38 / B39 / B40 / B66 / B75",
+        "なし",
+        "n2 / n5 / n7 / n12 / n20 / n26 / n38 / n40 / n66 / n75",
+        "なし"
+      ],
+      "kind": "device"
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-apn-settings-not-working/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-apn-settings-not-working/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-dual-sim-wrong-line/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-dual-sim-wrong-line/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-rcs-chat-not-verifying/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-rcs-chat-not-verifying/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-volte-calls-drop-data/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-volte-calls-drop-data/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-5g-not-showing/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-5g-not-showing/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-vpn-connected-no-internet/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-vpn-connected-no-internet/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-icloud-backup-stuck/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/iphone-icloud-backup-stuck/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/authenticator-app-transfer-before-reset/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/authenticator-app-transfer-before-reset/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-unavailable-security-lockout/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/iphone-unavailable-security-lockout/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/android-usb-otg-storage-not-mounted/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/android-usb-otg-storage-not-mounted/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-usb-c-display-output-not-working/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-usb-c-display-output-not-working/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-airdrop-stuck-waiting/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "ja",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    },
+    {
+      "page": "en/technology/smartphone/iphone-airdrop-stuck-waiting/index.html",
+      "changed": true,
+      "kind": "diagnostic",
+      "language": "en",
+      "faq_count": 3,
+      "symptom_rows": 4,
+      "steps": 5
+    }
+  ],
+  "scope": "Existing variant tables and ratings, not new technical or official-source verification. For one-record cases, do not present absence of a peer record as a band difference. Twelve bilingual symptom guides use safe editorial decision trees; FAQ JSON-LD matches visible questions. Existing IDs, links, dates, metadata and index policies preserved. Skipped pages require manual review."
+}
