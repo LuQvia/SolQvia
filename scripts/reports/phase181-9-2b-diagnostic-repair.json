@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "ceb78697bf05e1a91129fac2b06629c844a07352",
+  "write": true,
+  "checked": 32,
+  "changed": 32,
+  "topics": 16,
+  "listed_changed": 32,
+  "idempotent": true,
+  "changes": [
+    {
+      "page": "ja/technology/smartphone/android-app-links-not-opening/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/android-app-links-not-opening/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/android-battery-optimization-app-stops/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/android-battery-optimization-app-stops/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/android-notification-history-guide/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/android-notification-history-guide/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/android-private-dns-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/android-private-dns-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/android-system-webview-app-crashes/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/android-system-webview-app-crashes/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-accessory-not-supported/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/iphone-accessory-not-supported/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-background-app-refresh-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/iphone-background-app-refresh-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-focus-blocking-notifications/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/iphone-focus-blocking-notifications/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/iphone-private-relay-network-problem/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/iphone-private-relay-network-problem/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-bluetooth-audio-stutters/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-bluetooth-audio-stutters/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-captive-portal-login-not-opening/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-captive-portal-login-not-opening/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-default-app-opens-wrong-app/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-default-app-opens-wrong-app/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-quick-share-nearby-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-quick-share-nearby-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-random-mac-wifi-problem/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-random-mac-wifi-problem/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-unknown-certificate-warning/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-unknown-certificate-warning/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "ja/technology/smartphone/smartphone-wifi-calling-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    },
+    {
+      "page": "en/technology/smartphone/smartphone-wifi-calling-not-working/index.html",
+      "listed": true,
+      "changed": true,
+      "rows": 4,
+      "steps": 5,
+      "faqs": 3
+    }
+  ],
+  "scope": "Sixteen symptom guides in both Japanese and English. Existing article context and stable technical reasoning; no fresh provider-source checks or physical tests. Replaced generic diagnosis, symptom table, ordered steps, escalation and visible FAQ plus matching FAQ JSON-LD. Preserve links, metadata, all existing IDs and unaffected sections."
+}
