@@ -1,0 +1,1058 @@
+{
+  "smartphone-apn-settings-not-working": {
+    "ja": {
+      "intro": "アンテナが立っているのにモバイルデータだけ使えない場合と、APNの保存自体ができない場合を分けます。まずWi-Fiを切った状態でデータ通信を試し、通話・SMSの可否も別々に確認します。回線未開通やSIM未認識ならAPNの編集より先に回線側を確認してください。",
+      "rows": [
+        [
+          "保存後にAPNが消える",
+          "選択中のSIM、MCC/MNC、キャリア側の編集制限を確認。SIMと合わない値を推測で入力しない。"
+        ],
+        [
+          "保存できるが通信不可",
+          "契約に適用される公式APN、APNタイプ、認証方式、プロトコルを照合。"
+        ],
+        [
+          "データだけ使えない",
+          "既定のデータSIM、データ通信ON、開通状態と容量制限を確認。"
+        ],
+        [
+          "データ可・音声不可",
+          "VoLTE/IMS・音声契約を確認。APNだけでは音声互換性を追加できない。"
+        ]
+      ],
+      "steps": [
+        "Wi-Fiを切り、既定のデータSIMと回線開通状態を確認する。",
+        "利用中の事業者と契約種別に対応する公式APN手順を開き、既存の設定値を控える。",
+        "編集可能なら公式指定の値だけを入力し、保存したプロファイルを選択する。",
+        "必要に応じて機内モードを切り替え、同じ場所でWeb通信を確認する。",
+        "保存不可なら編集制限とSIM情報、通信不可なら回線側の登録とBand相性を公式窓口に確認する。"
+      ],
+      "advanced": "キャリア設定でAPNが固定される機種では、編集できないこと自体は故障ではありません。問い合わせ時は契約先・型番・OS・保存時の警告・通話/SMS/データの結果を伝え、認証情報は公開しないでください。",
+      "faq": [
+        [
+          "APNが保存されないのはなぜ？",
+          "SIMと合わないMCC/MNCや編集制限などが原因候補です。公式値を照合し、推測で変更しないでください。"
+        ],
+        [
+          "4G表示ならAPNは正常？",
+          "いいえ。電波への登録とデータ通信の成立は別です。契約とデータSIM、APNを確認してください。"
+        ],
+        [
+          "APNリセットで通話が直る？",
+          "データ設定の復旧には役立つ場合がありますが、非対応VoLTEや音声契約の問題は別に確認が必要です。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Separate a profile that will not save from a saved profile that cannot pass mobile data. Turn Wi-Fi off for a controlled data test and record calls and SMS separately. If the SIM is not recognized or the line is inactive, resolve that first.",
+      "rows": [
+        [
+          "APN disappears after saving",
+          "Check the selected SIM, MCC/MNC and carrier editing restrictions; never invent values."
+        ],
+        [
+          "APN saved but no data",
+          "Compare the exact subscription's official APN, type, authentication and protocol."
+        ],
+        [
+          "Only mobile data fails",
+          "Check the default data SIM, mobile data switch, activation and allowance."
+        ],
+        [
+          "Data works but calls fail",
+          "Check voice-plan and VoLTE/IMS eligibility separately. APN changes do not add voice compatibility."
+        ]
+      ],
+      "steps": [
+        "Disable Wi-Fi temporarily and confirm the selected data SIM and line activation.",
+        "Open the provider's APN instructions for the exact subscription and record existing values.",
+        "If editing is supported, enter only the official values, save and select the profile.",
+        "Toggle airplane mode if needed and repeat a web-data test in the same location.",
+        "If saving fails, ask about editing restrictions and SIM identity; if data fails, ask about provisioning and radio compatibility."
+      ],
+      "advanced": "A carrier-locked APN editor is not automatically a fault. Give support the model, OS, subscription, exact save error and separate call/SMS/data results; never publish credentials.",
+      "faq": [
+        [
+          "Why will the APN not save?",
+          "A SIM mismatch or carrier editing restriction may be involved. Use only the provider's documented MCC/MNC and other values."
+        ],
+        [
+          "Does a 4G icon prove the APN works?",
+          "No. Radio registration and usable mobile data are distinct. Check activation, data-line selection and APN."
+        ],
+        [
+          "Will resetting APN restore calls?",
+          "It may restore a data profile, but unsupported VoLTE or an ineligible voice contract needs separate diagnosis."
+        ]
+      ]
+    }
+  },
+  "smartphone-dual-sim-wrong-line": {
+    "ja": {
+      "intro": "通話・SMS・モバイルデータのどれが意図しない回線を使うのかを特定します。既定回線だけを変えても、連絡先ごとの回線指定や自動データ切替が残っていれば期待と違う動作になる場合があります。",
+      "rows": [
+        [
+          "特定の相手への発信だけ違う",
+          "連絡先または発信画面の回線指定を確認。"
+        ],
+        [
+          "すべての発信が違う",
+          "音声の既定回線を確認。"
+        ],
+        [
+          "データが別回線になる",
+          "データ既定SIMと自動切替、ローミングを確認。"
+        ],
+        [
+          "SMSだけ違う",
+          "メッセージ送信時の回線と対象番号を確認。"
+        ]
+      ],
+      "steps": [
+        "各回線を契約先・用途が分かる名称にする。",
+        "音声とデータの既定回線を確認し、SMS送信時の回線も確認する。",
+        "特定の連絡先でだけ起こる場合は、その連絡先の優先回線を確認する。",
+        "自動データ切替を利用する条件とローミング設定を確認する。",
+        "少額・安全なテストで発信とデータ通信を分けて確認し、想定外の課金を防ぐ。"
+      ],
+      "advanced": "片方を停止して原因を確認する場合は、認証SMSや着信の必要性を確認してから一時的に無効化し、試験後に戻します。eSIMプロファイルの削除は回線選択の診断には不要です。",
+      "faq": [
+        [
+          "データSIMを変えれば発信番号も変わる？",
+          "音声とデータの既定回線は別です。発信画面の回線も確認してください。"
+        ],
+        [
+          "特定の相手だけ回線が違うのは？",
+          "連絡先ごとの優先回線や過去の選択が影響する場合があります。"
+        ],
+        [
+          "eSIMを削除して設定し直す必要は？",
+          "通常は不要です。既定回線と自動切替の設定を先に確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Identify whether calls, SMS or data use the unexpected line. A default-line change may not override per-contact selections or automatic data switching.",
+      "rows": [
+        [
+          "Only one contact uses the wrong line",
+          "Inspect the contact or dialer line preference."
+        ],
+        [
+          "All outgoing calls use the wrong line",
+          "Check the default voice line."
+        ],
+        [
+          "Data switches unexpectedly",
+          "Inspect the default data SIM, automatic switching and roaming."
+        ],
+        [
+          "Only SMS uses the wrong line",
+          "Check the selected sending line and destination number."
+        ]
+      ],
+      "steps": [
+        "Label both lines so their provider and purpose are clear.",
+        "Verify default voice and data lines and the line selected for sending SMS.",
+        "If only one recipient is affected, inspect the contact's preferred line.",
+        "Review automatic data switching and roaming conditions.",
+        "Run separate low-impact call and data tests to avoid unexpected charges."
+      ],
+      "advanced": "If temporarily disabling a line, first ensure that essential incoming calls and authentication SMS can still be received, then restore it. Deleting an eSIM profile is not required for line-selection diagnosis.",
+      "faq": [
+        [
+          "Does changing the data SIM change my caller number?",
+          "Voice and data defaults are separate. Verify the line shown on the dialer."
+        ],
+        [
+          "Why is only one contact affected?",
+          "A per-contact preference or previous line selection may override the general default."
+        ],
+        [
+          "Should I delete the eSIM and set it up again?",
+          "Usually not. Inspect line defaults and automatic switching first."
+        ]
+      ]
+    }
+  },
+  "smartphone-rcs-chat-not-verifying": {
+    "ja": {
+      "intro": "RCSが番号確認中のままの場合は、通常のSMS受信ができるか、対象番号と既定のSMS回線が一致しているかを先に確認します。SMSが受信できない状態でRCSの登録操作を繰り返しても、回線側の原因は解消できません。",
+      "rows": [
+        [
+          "確認SMSも届かない",
+          "番号・音声/SMS契約・開通・受信制限を確認。"
+        ],
+        [
+          "SMSは届くがRCS確認中",
+          "メッセージアプリ、RCSの登録状態、対応条件を確認。"
+        ],
+        [
+          "機種変更後だけ失敗",
+          "旧端末のRCS登録が残っていないか公式手順を確認。"
+        ],
+        [
+          "VPN利用時だけ失敗",
+          "管理ポリシーを守り、別の正常な接続で比較。"
+        ]
+      ],
+      "steps": [
+        "対象番号が正しく、既定のSMS回線が一致するか確認する。",
+        "通常のSMS送受信とデータ通信を別々に試す。",
+        "メッセージアプリの更新とRCS登録状態を確認する。",
+        "旧端末からの移行直後なら、利用サービスの公式登録解除・再登録手順を確認する。",
+        "登録を繰り返す前に表示されたエラー、時刻、回線を記録し、アプリまたは事業者のサポートへ相談する。"
+      ],
+      "advanced": "RCSの対応はアプリ・OS・キャリア・契約によって異なります。番号確認が失敗する場合も通常SMSの利用可否を別判定し、認証コードを他人に共有しないでください。",
+      "faq": [
+        [
+          "SMSが送れるならRCSも使える？",
+          "SMS成功はRCS登録成功を保証しません。データ接続とRCS対応条件も必要です。"
+        ],
+        [
+          "旧端末の登録は関係する？",
+          "機種変更直後の問題では登録状態を確認する価値があります。公式の解除手順を使います。"
+        ],
+        [
+          "何度も認証をやり直すべき？",
+          "先に番号とSMS回線、エラーを確認し、無意味な繰り返しを避けます。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "If RCS remains on verifying, first confirm ordinary SMS reception and that the number matches the selected SMS line. Repeated RCS registration cannot fix an inactive or ineligible SMS line.",
+      "rows": [
+        [
+          "Verification SMS also fails",
+          "Check number, voice/SMS plan, activation and reception restrictions."
+        ],
+        [
+          "SMS works but RCS remains pending",
+          "Check the messaging app, RCS registration and service eligibility."
+        ],
+        [
+          "Failure began after phone migration",
+          "Check the old phone's registration and the service's official migration procedure."
+        ],
+        [
+          "Failure only with VPN",
+          "Respect management policy and compare a known-good connection."
+        ]
+      ],
+      "steps": [
+        "Verify the phone number and default SMS line.",
+        "Test ordinary SMS and data connectivity independently.",
+        "Check messaging app updates and RCS registration status.",
+        "After migration, consult the official deregistration/re-enrollment procedure for the old device.",
+        "Before retrying repeatedly, record the error, time and line and consult app or carrier support."
+      ],
+      "advanced": "RCS availability varies with app, OS, provider and plan. Ordinary SMS and RCS must be tested separately. Never disclose a verification code to anyone.",
+      "faq": [
+        [
+          "Does working SMS prove RCS will work?",
+          "No. Data connectivity and RCS registration and eligibility also matter."
+        ],
+        [
+          "Can registration on the old phone matter?",
+          "Yes, especially after migration. Check the official procedure rather than erasing the old device first."
+        ],
+        [
+          "Should I keep requesting verification?",
+          "Check the number, SMS line and error first; avoid repeated blind retries."
+        ]
+      ]
+    }
+  },
+  "smartphone-volte-calls-drop-data": {
+    "ja": {
+      "intro": "通話を開始した時だけデータが止まる場合、音声とデータを同じ回線で使う時と別SIMで使う時を分けて確認します。4G/5G表示だけでVoLTE/IMSの利用可否は判断できません。",
+      "rows": [
+        [
+          "通話中だけデータ停止",
+          "音声回線、通話中のネットワーク表示、VoLTE/IMSを確認。"
+        ],
+        [
+          "別SIMのデータが停止",
+          "同時利用・データ自動切替の対応条件を確認。"
+        ],
+        [
+          "通話自体ができない",
+          "音声契約、対象型番の持込対応とIMS登録を確認。"
+        ],
+        [
+          "特定場所だけ発生",
+          "同じ回線・機種で場所を変えて比較。"
+        ]
+      ],
+      "steps": [
+        "Wi-Fiを切り、通話前のデータ通信を確認する。",
+        "通常の通話で通話中の表示とデータ通信を確認する。緊急番号をテストに使わない。",
+        "音声回線と既定データ回線が同じかを確認する。",
+        "VoLTE設定が表示される場合は公式案内に従う。表示されないだけで非対応とは断定しない。",
+        "改善しない場合は対象型番とSIM契約、通話時の症状をキャリアへ伝える。"
+      ],
+      "advanced": "データ通信の成功は音声IMSの成立を保証しません。SIMの削除やネットワークリセットより先に、販売版・キャリアの音声対応・デュアルSIMの動作条件を確認します。",
+      "faq": [
+        [
+          "5G表示ならVoLTEも使える？",
+          "5G表示は音声対応の保証ではありません。音声回線とIMSを別に確認します。"
+        ],
+        [
+          "通話中に別SIMのデータが止まるのは故障？",
+          "端末の同時利用方式や回線切替条件で起こる場合があります。"
+        ],
+        [
+          "APNを変えれば音声が直る？",
+          "APN変更で非対応VoLTEや契約制約を解消することはできません。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "When data stops only during a call, distinguish calls and data on the same line from calls and data on different SIMs. A 4G/5G indicator alone does not prove voice IMS support.",
+      "rows": [
+        [
+          "Data stops only during calls",
+          "Observe the voice line, network indicator and VoLTE/IMS condition."
+        ],
+        [
+          "Data on the other SIM stops",
+          "Check simultaneous-use limits and data-switching eligibility."
+        ],
+        [
+          "Calls themselves fail",
+          "Check voice subscription, exact BYOD variant and IMS registration."
+        ],
+        [
+          "Only one location is affected",
+          "Compare the same device and line in another suitable location."
+        ]
+      ],
+      "steps": [
+        "Turn Wi-Fi off and test mobile data before a call.",
+        "Use an ordinary call and observe the network indicator and data. Never test using emergency numbers.",
+        "Confirm whether the voice and default data lines are the same.",
+        "Follow the official VoLTE instructions if a control is exposed; a hidden control alone does not prove lack of support.",
+        "Give carrier support the exact model, subscription and call-time symptoms if unresolved."
+      ],
+      "advanced": "Working data is not proof of voice IMS. Check the sales variant, provider voice support and dual-SIM limits before deleting a profile or resetting network settings.",
+      "faq": [
+        [
+          "Does 5G on the screen prove VoLTE works?",
+          "No. Voice eligibility and IMS are separate checks."
+        ],
+        [
+          "Is losing data on the other SIM during a call a fault?",
+          "Not necessarily. Concurrent SIM operation and automatic switching depend on the device and service."
+        ],
+        [
+          "Will changing APN restore unsupported voice?",
+          "No. APN editing cannot add unsupported VoLTE or remove a contract restriction."
+        ]
+      ]
+    }
+  },
+  "smartphone-5g-not-showing": {
+    "ja": {
+      "intro": "4G/LTEでは通信できるのに5Gにならない場合、型番別の対応周波数、現在地の5Gエリア、契約・SIMの5G対応を先に確認します。5G SAとNSAの対応は別で、画面表示だけでは実際の通信方式を確定できません。",
+      "rows": [
+        [
+          "特定の場所だけLTE",
+          "事業者のエリア情報と同じ場所での比較を確認。"
+        ],
+        [
+          "他社へ変更後ずっとLTE",
+          "型番・地域版と対象事業者の主要n帯を照合。"
+        ],
+        [
+          "5G設定がない",
+          "契約、OS、キャリア設定とSA/NSA対応を確認。"
+        ],
+        [
+          "節電時だけLTE",
+          "優先ネットワークや省電力の条件を確認。"
+        ]
+      ],
+      "steps": [
+        "正確な型番と販売地域を確認する。",
+        "対象回線の公式Band表・5Gエリア・持込条件を照合する。",
+        "5G利用可能な契約とSIM/eSIMが選択されているか確認する。",
+        "優先ネットワーク設定や省電力条件を確認し、変更前の状態を記録する。",
+        "同じ場所と時間帯で再テストし、未対応BandやSA条件は設定の問題と分ける。"
+      ],
+      "advanced": "APN変更や初期化で端末にない周波数を追加することはできません。LTEで通信できるなら、データ通信そのものの故障と5G接続条件の問題を分けて相談します。",
+      "faq": [
+        [
+          "5Gスマホなら国内4社で5Gになる？",
+          "型番、Band、契約、エリアによって異なります。"
+        ],
+        [
+          "5G SA対応ならNSAも必ず使える？",
+          "対応方式とキャリアの提供条件は別に確認します。"
+        ],
+        [
+          "APNでn79を追加できる？",
+          "できません。ハードウェア・販売版の対応周波数が前提です。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "When LTE data works but 5G does not appear, first verify the exact variant's bands, local coverage and subscription/SIM eligibility. SA and NSA requirements differ; an icon alone does not establish the connection mode.",
+      "rows": [
+        [
+          "LTE only in one area",
+          "Check provider coverage and compare under the same local conditions."
+        ],
+        [
+          "LTE after moving providers",
+          "Compare the exact regional model with the target network's important NR bands."
+        ],
+        [
+          "No 5G control",
+          "Check subscription, OS, carrier provisioning and SA/NSA eligibility."
+        ],
+        [
+          "LTE only while saving power",
+          "Check network preference and power-saving conditions."
+        ]
+      ],
+      "steps": [
+        "Identify the precise model number and sales region.",
+        "Compare official bands, coverage and BYOD conditions for the target network.",
+        "Confirm the active SIM/eSIM and plan permit 5G.",
+        "Record existing network preference and power settings before changing them.",
+        "Retest in the same area and separate unsupported bands or SA requirements from configuration errors."
+      ],
+      "advanced": "APN edits and resets cannot add an absent radio band. If LTE works, distinguish the 5G eligibility or coverage problem from a general data failure.",
+      "faq": [
+        [
+          "Will any 5G phone get 5G on all four Japan carriers?",
+          "No. Model variant, bands, contract and coverage all matter."
+        ],
+        [
+          "Does SA support guarantee NSA service?",
+          "Check each mode and provider eligibility separately."
+        ],
+        [
+          "Can APN add n79?",
+          "No. The radio hardware and exact sales variant determine supported frequencies."
+        ]
+      ]
+    }
+  },
+  "smartphone-vpn-connected-no-internet": {
+    "ja": {
+      "intro": "VPN接続済みなのに通信できない時は、VPNなしでも接続できないのか、VPN経由だけ失敗するのかを分けます。会社・学校の管理VPNや遮断機能を無断解除せず、許可された環境で比較してください。",
+      "rows": [
+        [
+          "VPNなしでも不可",
+          "元のWi-Fi/モバイル回線やログイン画面を確認。"
+        ],
+        [
+          "VPN時だけ全通信不可",
+          "接続先、プロトコル、遮断設定を確認。"
+        ],
+        [
+          "特定サイトだけ不可",
+          "DNS、接続先制限、経路設定を確認。"
+        ],
+        [
+          "Wi-Fiとモバイルで差がある",
+          "ネットワーク側の制約とVPN経路を比較。"
+        ]
+      ],
+      "steps": [
+        "管理ポリシーと常時接続・キルスイッチの設定を確認する。",
+        "許可された範囲で正常なネットワークとVPN接続状態を比較する。",
+        "VPNアプリの公式案内に沿って接続先とプロトコルを確認する。",
+        "DNSや競合するVPN/構成プロファイルを確認し、設定は一つずつ変更する。",
+        "通信不可の時刻、接続先、エラーを記録して管理者またはVPN事業者へ相談する。"
+      ],
+      "advanced": "接続済み表示はトンネルの成立を示しても、DNSや目的の通信経路まで保証しません。管理設定や証明書を勝手に削除したり、セキュリティ機能を恒久的に無効化したりしないでください。",
+      "faq": [
+        [
+          "VPN接続済みならインターネットも正常？",
+          "必ずしも正常ではありません。DNS・経路・遮断設定を切り分けます。"
+        ],
+        [
+          "キルスイッチを切るべき？",
+          "管理ルールや保護目的を優先し、許可がない場合は変更しません。"
+        ],
+        [
+          "別の回線で試す意味は？",
+          "元のネットワーク制約かVPN側の問題かを比較できます。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Separate an underlying connection failure from a VPN-only failure. Do not bypass a workplace or school VPN, management policy or traffic-blocking protection; compare only in an authorized environment.",
+      "rows": [
+        [
+          "No access even without VPN",
+          "Inspect the underlying Wi-Fi/mobile connection and captive portal."
+        ],
+        [
+          "All traffic fails only with VPN",
+          "Check endpoint, protocol and traffic-blocking configuration."
+        ],
+        [
+          "Only certain destinations fail",
+          "Inspect DNS, destination restrictions and routing."
+        ],
+        [
+          "Wi-Fi differs from mobile data",
+          "Compare underlying network restrictions and VPN path."
+        ]
+      ],
+      "steps": [
+        "Check management policy, always-on VPN and kill-switch settings.",
+        "Compare a known-good network and VPN state only where authorized.",
+        "Follow the provider's endpoint and protocol instructions.",
+        "Review DNS and conflicting VPN profiles; change one permitted variable at a time.",
+        "Record time, endpoint and error, then contact the administrator or VPN provider."
+      ],
+      "advanced": "A connected tunnel does not establish working DNS or reachability to the destination. Do not delete managed profiles or certificates or permanently disable protection to obtain connectivity.",
+      "faq": [
+        [
+          "Does connected VPN mean internet access works?",
+          "Not necessarily. DNS, routing and traffic-blocking controls may still prevent access."
+        ],
+        [
+          "Should I turn off the kill switch?",
+          "Respect its protection purpose and management rules. Do not change it without authorization."
+        ],
+        [
+          "Why compare another network?",
+          "It helps distinguish an underlying network restriction from a VPN-side failure."
+        ]
+      ]
+    }
+  },
+  "iphone-icloud-backup-stuck": {
+    "ja": {
+      "intro": "iCloudバックアップが進まない時は、iPhone本体の空き容量とiCloud契約容量を混同しないことが重要です。次回バックアップの見込み容量、最終成功日時、Wi-Fi・電源条件を確認してから操作します。",
+      "rows": [
+        [
+          "容量不足",
+          "iCloudの空き容量と次回バックアップサイズを比較。"
+        ],
+        [
+          "進捗が変わらない",
+          "安定したWi-Fi、電源、残り時間の表示を確認。"
+        ],
+        [
+          "特定アプリが大きい",
+          "バックアップ対象の内訳を確認。削除の影響を理解してから変更。"
+        ],
+        [
+          "認証・暗号化の警告",
+          "Apple Accountと復旧手段を確認。"
+        ]
+      ],
+      "steps": [
+        "設定のApple Account・iCloud・バックアップ画面で最終成功日時と警告を確認する。",
+        "iCloudストレージの空き容量と次回バックアップの見込みを比較する。",
+        "安定したWi-Fiと電源を用意し、バックアップの進行を確認する。",
+        "不要なデータの整理を検討する場合は、同期とバックアップの違い、削除の影響を確認する。",
+        "成功日時が更新されたことを確認するまでは旧端末を消去しない。"
+      ],
+      "advanced": "旧バックアップを削除したりApple Accountからサインアウトしたりする前に、別の復旧手段と残すデータを確認してください。長時間改善しない時は空き容量、エラー、最終成功日時をAppleサポートへ伝えます。",
+      "faq": [
+        [
+          "本体容量が空いていればバックアップできる？",
+          "iCloud側の容量も必要です。次回サイズと空き容量を比較します。"
+        ],
+        [
+          "旧バックアップを消しても大丈夫？",
+          "復元に使う可能性があるため、代替バックアップと削除の影響を確認してから判断します。"
+        ],
+        [
+          "初期化してからバックアップできる？",
+          "未保存データは失われます。成功日時を確認するまで消去しないでください。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Do not confuse free iPhone storage with available iCloud storage. Check the estimated next backup size, last successful backup and Wi-Fi/power conditions before making changes.",
+      "rows": [
+        [
+          "Insufficient storage",
+          "Compare free iCloud capacity with next backup size."
+        ],
+        [
+          "Progress does not move",
+          "Check stable Wi-Fi, power and displayed progress."
+        ],
+        [
+          "Large individual app",
+          "Review backup contents and understand deletion consequences first."
+        ],
+        [
+          "Account/encryption warning",
+          "Check Apple Account access and recovery options."
+        ]
+      ],
+      "steps": [
+        "Open the Apple Account/iCloud backup screen and note the last success and warning.",
+        "Compare available iCloud storage with the estimated next backup.",
+        "Use stable Wi-Fi and power and monitor the backup.",
+        "Before removing data, understand sync versus backup and deletion effects.",
+        "Do not erase the old phone until the successful backup date is confirmed."
+      ],
+      "advanced": "Before deleting an old backup or signing out, confirm another recovery path and the data to preserve. Give Apple support the storage figures, error and last successful backup if the problem persists.",
+      "faq": [
+        [
+          "Is free iPhone storage enough?",
+          "No. Available iCloud storage and next backup size matter separately."
+        ],
+        [
+          "Can I delete the old backup?",
+          "Only after checking its restoration value and confirming an alternative backup."
+        ],
+        [
+          "Can I erase first and back up later?",
+          "Unsaved data will be lost. Confirm backup success before erasing."
+        ]
+      ]
+    }
+  },
+  "authenticator-app-transfer-before-reset": {
+    "ja": {
+      "intro": "認証アプリの移行はアプリが新端末に入っただけでは完了ではありません。サービスごとに認証方法が引き継がれたか、バックアップコードや別の認証手段が使えるかを旧端末の初期化前に確認します。",
+      "rows": [
+        [
+          "クラウド同期型",
+          "アプリの公式同期・復元条件と対象アカウントを確認。"
+        ],
+        [
+          "端末間エクスポート型",
+          "公式移行手順を使い、移行用QRや秘密情報を共有しない。"
+        ],
+        [
+          "個別サービス再登録型",
+          "ログイン中のサービスで新しい認証方法を登録。"
+        ],
+        [
+          "旧端末が使えない",
+          "バックアップコード・公式アカウント復旧を使う。"
+        ]
+      ],
+      "steps": [
+        "認証アプリに登録したサービスを一覧化する。秘密鍵やコードは一覧に転記しない。",
+        "各サービスの復旧コード、別認証方法、管理者窓口を確認する。",
+        "アプリ公式の同期・エクスポート・再登録手順を使う。",
+        "旧端末が利用できる間に新端末で各サービスへのログインを検証する。",
+        "すべての重要アカウントの復旧手段が確認できるまで旧端末を初期化しない。"
+      ],
+      "advanced": "仕事用アカウントは組織の管理者が再登録を承認する必要がある場合があります。秘密鍵・QR・ワンタイムコードをチャットや第三者に送らず、復旧できない場合はサービス公式窓口を利用してください。",
+      "faq": [
+        [
+          "アプリのバックアップだけで全部移る？",
+          "方式はアプリや登録サービスによって異なります。実際のログイン確認が必要です。"
+        ],
+        [
+          "旧端末を先に初期化していい？",
+          "認証手段を失うおそれがあります。新端末で検証してから消去します。"
+        ],
+        [
+          "復旧コードもない時は？",
+          "本人確認を含む各サービスの公式アカウント復旧や組織管理者に相談します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Installing an authenticator on the new phone does not complete migration. Verify each account's authentication and alternate recovery methods before erasing the original device.",
+      "rows": [
+        [
+          "Cloud-synced authenticator",
+          "Check the app's official sync/restore conditions and correct account."
+        ],
+        [
+          "Device-to-device export",
+          "Use official migration; never share export QR or secret material."
+        ],
+        [
+          "Service-specific enrollment",
+          "Register the new factor through the signed-in service."
+        ],
+        [
+          "Old device unavailable",
+          "Use backup codes or official account recovery."
+        ]
+      ],
+      "steps": [
+        "Inventory services enrolled in the authenticator without copying secrets or one-time codes.",
+        "Confirm recovery codes, alternate factors and administrator contact routes.",
+        "Use the app's official sync, export or re-enrollment process.",
+        "Test each important account on the new phone while the old one remains available.",
+        "Do not erase the old phone until recovery access for essential accounts is confirmed."
+      ],
+      "advanced": "Managed accounts may require an organization's administrator to approve re-enrollment. Never send secret keys, QR codes or OTPs in chats. Use official recovery when access cannot be restored.",
+      "faq": [
+        [
+          "Does the app backup migrate every account?",
+          "Not necessarily. The app and enrolled service determine recovery; test real sign-in."
+        ],
+        [
+          "Can I reset the old phone first?",
+          "That risks losing authentication. Verify the new phone before erasing."
+        ],
+        [
+          "What if I lack recovery codes?",
+          "Use the service's official identity-verified recovery or your organization's administrator."
+        ]
+      ]
+    }
+  },
+  "iphone-unavailable-security-lockout": {
+    "ja": {
+      "intro": "iPhoneの「使用できません」「セキュリティロックアウト」は、表示された待機時間と正しいパスコードの有無を最初に確認します。所有者が正規の復旧を行う前提で、推測入力や未確認の解除ツールは使用しません。",
+      "rows": [
+        [
+          "待機時間が表示される",
+          "表示された時間を待ち、確実に分かるパスコードだけを使う。"
+        ],
+        [
+          "変更直後に忘れた",
+          "以前のパスコードを使う正規オプションが実際に表示されるか確認。"
+        ],
+        [
+          "パスコード不明",
+          "Appleの公式消去・復旧手順とバックアップを確認。"
+        ],
+        [
+          "Apple Accountも不明",
+          "消去前にアカウント復旧とアクティベーション条件を確認。"
+        ]
+      ],
+      "steps": [
+        "画面の文言、待機時間、接続状態を確認し、推測入力を止める。",
+        "正しいパスコードが分かる場合は表示案内に従う。",
+        "直近の変更に関する公式の以前のパスコードオプションが表示される場合だけ、その条件を確認する。",
+        "利用可能なバックアップとApple Accountへのアクセスを別端末で確認する。",
+        "消去が必要ならAppleの公式手順を利用し、未保存データが失われることを理解する。"
+      ],
+      "advanced": "アクティベーションロックの解除には正当な所有者のアカウント等が必要です。未確認の解除業者やロック回避ソフトではなく、Appleの公式復旧・サポートを利用してください。",
+      "faq": [
+        [
+          "待機時間を飛ばせる？",
+          "表示された正規の案内に従います。推測入力を続けないでください。"
+        ],
+        [
+          "パスコード不明でもデータは必ず残る？",
+          "保証されません。消去が必要な場合、未保存データは失われます。"
+        ],
+        [
+          "Apple Accountが分からない場合は？",
+          "消去前に公式アカウント復旧と所有者確認の手段を確認してください。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "For iPhone Unavailable or Security Lockout, start with the displayed wait time and whether the correct passcode is known. This guide is for legitimate owner recovery, not bypassing the lock.",
+      "rows": [
+        [
+          "A wait time is shown",
+          "Wait as instructed and use only a known correct passcode."
+        ],
+        [
+          "Passcode recently changed",
+          "Check whether the official previous-passcode option is actually offered."
+        ],
+        [
+          "Passcode unknown",
+          "Review Apple's official erase/recovery procedure and available backups."
+        ],
+        [
+          "Apple Account also unavailable",
+          "Check account recovery and activation requirements before erasing."
+        ]
+      ],
+      "steps": [
+        "Record the exact message, wait time and connectivity; stop guessing passcodes.",
+        "If the correct passcode is known, follow the onscreen instructions.",
+        "Use a previous-passcode recovery option only if officially offered and eligible.",
+        "Verify backup availability and Apple Account access on another device.",
+        "If erasure is necessary, use Apple's official procedure and understand that unsaved data will be lost."
+      ],
+      "advanced": "Activation Lock requires legitimate ownership/account recovery. Avoid unverified unlock services or bypass tools and use official Apple support.",
+      "faq": [
+        [
+          "Can I skip the waiting period?",
+          "Follow the legitimate onscreen instructions; do not continue guessing."
+        ],
+        [
+          "Is all data retained if I forgot the passcode?",
+          "No guarantee. Erasure may be required, and unsaved data is lost."
+        ],
+        [
+          "What if I cannot access the Apple Account?",
+          "Confirm official account recovery and proof-of-ownership options before erasing."
+        ]
+      ]
+    }
+  },
+  "android-usb-otg-storage-not-mounted": {
+    "ja": {
+      "intro": "USBメモリがAndroidで見えない時は、端子形状だけでなくUSBホスト/OTG対応、アダプター、給電、ファイルシステムを分けます。フォーマットの案内が出ても、データが必要なら実行しないでください。",
+      "rows": [
+        [
+          "接続反応がない",
+          "端末のOTG対応とデータ対応アダプターを確認。"
+        ],
+        [
+          "接続が繰り返し切れる",
+          "周辺機器の消費電力と給電条件を確認。"
+        ],
+        [
+          "認識するが開けない",
+          "ファイルシステム、暗号化、ファイルアプリを確認。"
+        ],
+        [
+          "PCでも読めない",
+          "ストレージ側故障の可能性。書込みや初期化を避ける。"
+        ]
+      ],
+      "steps": [
+        "端末のUSBホスト対応とアダプターのデータ対応を仕様で確認する。",
+        "別の正常なUSBメモリやアダプターを一つずつ比較する。",
+        "電力不足が疑われる場合は対応する給電付きハブを検討する。",
+        "端末対応のファイル形式とファイルアプリの表示を確認する。",
+        "安全に取り外し、必要なデータがある媒体はフォーマットせずに別環境で読取確認する。"
+      ],
+      "advanced": "FAT32・exFAT・NTFSなどの対応は機種・OSにより異なります。充電できてもUSBデータ機能が正常とは限りません。重要データがある故障疑いの媒体への書込みは避けます。",
+      "faq": [
+        [
+          "充電できるならOTGも使える？",
+          "端子の形や給電機能だけではUSBホスト対応を判断できません。"
+        ],
+        [
+          "フォーマットすれば認識する？",
+          "対応形式になる場合はありますがデータが失われます。必要なデータがあるなら先に復旧・バックアップを確認します。"
+        ],
+        [
+          "給電付きハブは有効？",
+          "電力不足が原因の場合に改善する可能性があります。端末・ハブの対応条件を確認します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "When Android cannot see a USB drive, distinguish USB host/OTG support, the adapter, power and file system. Do not accept a format prompt if the data matters.",
+      "rows": [
+        [
+          "No connection response",
+          "Check host support and data-capable adapter."
+        ],
+        [
+          "Repeated disconnects",
+          "Check peripheral power demand and available power."
+        ],
+        [
+          "Recognized but unreadable",
+          "Check filesystem, encryption and file app support."
+        ],
+        [
+          "Unreadable on a computer too",
+          "Suspect the drive; avoid writes or formatting."
+        ]
+      ],
+      "steps": [
+        "Verify USB host support and adapter data capability in the specifications.",
+        "Compare one known-good drive or adapter at a time.",
+        "If power is insufficient, consider a compatible powered hub.",
+        "Check supported filesystem and whether the file app sees the device.",
+        "Safely eject; if data is needed, test reading elsewhere without formatting."
+      ],
+      "advanced": "FAT32, exFAT and NTFS support depends on model and OS. Charging does not prove the USB data path works. Avoid writing to media suspected of failing when it contains important data.",
+      "faq": [
+        [
+          "Does charging prove OTG works?",
+          "No. Connector shape and charging do not establish host/data support."
+        ],
+        [
+          "Should I format the drive to make it readable?",
+          "Formatting may change compatibility but destroys data. Confirm backup or recovery first."
+        ],
+        [
+          "Can a powered hub help?",
+          "It may help with insufficient power if compatible with the phone and peripheral."
+        ]
+      ]
+    }
+  },
+  "smartphone-usb-c-display-output-not-working": {
+    "ja": {
+      "intro": "USB-Cで映像が出ない場合は、端末の有線映像出力対応を最初に確認します。充電やUSBデータ転送が可能でも、DisplayPort Alt Modeなどの映像出力が使えるとは限りません。",
+      "rows": [
+        [
+          "対応仕様が不明",
+          "正確な型番の公式仕様で有線映像出力を確認。"
+        ],
+        [
+          "充電のみできる",
+          "映像対応ケーブル・変換器かを確認。"
+        ],
+        [
+          "モニターが信号なし",
+          "入力選択、ハブ給電、変換器の接続方向を確認。"
+        ],
+        [
+          "ミラーリングのみ動く",
+          "デスクトップモードの対応条件を別に確認。"
+        ]
+      ],
+      "steps": [
+        "正確な機種の有線映像出力規格を確認する。",
+        "対応する映像ケーブルまたは変換器と既知の正常なディスプレイを用意する。",
+        "モニターの入力選択と必要な給電を確認する。",
+        "ハブを外せる構成なら直接接続して比較する。",
+        "映像が出たらミラーリングとデスクトップモードを分けて確認する。"
+      ],
+      "advanced": "端末が有線映像出力に対応しない場合、ケーブル交換や初期化だけでは解消できません。対応する無線表示や別方式を検討し、仕様が不明ならメーカーへ確認します。",
+      "faq": [
+        [
+          "USB-C端子があればHDMI変換できる？",
+          "端子形状だけでは判断できません。端末と変換器の映像出力規格が必要です。"
+        ],
+        [
+          "充電はできるのに映像が出ない理由は？",
+          "ケーブル・端末・変換器が給電のみ、または映像非対応の場合があります。"
+        ],
+        [
+          "デスクトップモードは必ず使える？",
+          "映像出力とデスクトップモードの対応は別です。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "First verify that the precise phone model supports wired video output. Charging and USB data transfer do not establish DisplayPort Alt Mode or other video-output capability.",
+      "rows": [
+        [
+          "Video support unknown",
+          "Check official specifications for the exact variant."
+        ],
+        [
+          "Charging works only",
+          "Verify the cable/adapter supports the intended video protocol."
+        ],
+        [
+          "Monitor reports no signal",
+          "Check input selection, hub power and adapter direction."
+        ],
+        [
+          "Mirroring works but desktop mode does not",
+          "Check desktop-mode eligibility separately."
+        ]
+      ],
+      "steps": [
+        "Confirm the precise model's wired-video specification.",
+        "Use a compatible video cable or adapter and a known-good display.",
+        "Check the monitor input and required power.",
+        "Compare direct connection if the hub can be removed.",
+        "After video works, distinguish mirroring from desktop mode."
+      ],
+      "advanced": "If wired video is unsupported, a reset or different cable alone cannot add it. Consider a supported wireless display method or confirm the specification with the manufacturer.",
+      "faq": [
+        [
+          "Can any USB-C phone use an HDMI adapter?",
+          "No. The phone and adapter need compatible video-output capability."
+        ],
+        [
+          "Why does charging work but video fail?",
+          "Power and video capabilities differ across phones, cables and adapters."
+        ],
+        [
+          "Does video output guarantee desktop mode?",
+          "No. Desktop mode has its own device and software requirements."
+        ]
+      ]
+    }
+  },
+  "iphone-airdrop-stuck-waiting": {
+    "ja": {
+      "intro": "AirDropで相手が表示されない場合と、相手は表示されるが待機中になる場合を分けます。双方の受信設定、連絡先照合、Wi-Fi・Bluetooth・距離、インターネット共有の状態を確認します。",
+      "rows": [
+        [
+          "相手が表示されない",
+          "受信許可、連絡先条件、Wi-Fi/Bluetoothと距離を確認。"
+        ],
+        [
+          "表示されるが待機中",
+          "相手の受信操作、画面状態と接続条件を確認。"
+        ],
+        [
+          "特定の相手だけ失敗",
+          "連絡先とApple Accountの照合条件を確認。"
+        ],
+        [
+          "大きなファイルだけ失敗",
+          "小さなファイルと比較し、容量や転送条件を確認。"
+        ]
+      ],
+      "steps": [
+        "双方の端末を近づけ、Wi-FiとBluetoothを確認する。",
+        "受信側で現在のAirDrop受信許可と時間制限を確認する。",
+        "連絡先のみの場合は連絡先情報の一致を確認する。",
+        "インターネット共有など関連する設定を確認し、小さいファイルで再試験する。",
+        "転送後は意図した受信設定へ戻し、不特定相手からの受信を恒久的に広げない。"
+      ],
+      "advanced": "管理端末や利用制限がある場合はAirDrop自体が制限されることがあります。アカウント削除や初期化は先に行わず、公式対応条件を確認します。",
+      "faq": [
+        [
+          "相手が出ない時に最初に見るのは？",
+          "受信許可と連絡先条件、Wi-Fi/Bluetooth、距離です。"
+        ],
+        [
+          "待機中なら通信故障？",
+          "受信側の操作や接続条件でも起こります。小さいファイルで比較します。"
+        ],
+        [
+          "受信を全員に設定したままでよい？",
+          "必要な時だけ許可範囲を広げ、転送後は元の安全な設定に戻します。"
+        ]
+      ]
+    },
+    "en": {
+      "intro": "Separate a recipient who does not appear from one who appears but remains waiting. Check both devices' receiving mode, contact matching, Wi-Fi/Bluetooth, proximity and Personal Hotspot state.",
+      "rows": [
+        [
+          "Recipient not listed",
+          "Check receiving permission, contacts, Wi-Fi/Bluetooth and proximity."
+        ],
+        [
+          "Listed but waiting",
+          "Check recipient acceptance, screen state and connection conditions."
+        ],
+        [
+          "Only one contact fails",
+          "Check contact information matching the Apple Account."
+        ],
+        [
+          "Only large files fail",
+          "Compare a small file and storage/transfer conditions."
+        ]
+      ],
+      "steps": [
+        "Keep devices nearby and check Wi-Fi and Bluetooth on both.",
+        "Check the receiver's active AirDrop permission and time limit.",
+        "For Contacts Only, verify matching contact information.",
+        "Check relevant settings such as Personal Hotspot and retry with a small file.",
+        "Restore the intended receiving mode after transfer; do not leave unnecessarily broad access enabled."
+      ],
+      "advanced": "Management profiles or usage restrictions can limit AirDrop. Check official eligibility before deleting an account or resetting the phone.",
+      "faq": [
+        [
+          "What should I check if the recipient is missing?",
+          "Receiving permission, contact eligibility, Wi-Fi/Bluetooth and proximity."
+        ],
+        [
+          "Does waiting mean the network is broken?",
+          "Not necessarily. Recipient action and connection conditions may be involved. Compare a small file."
+        ],
+        [
+          "Should I leave receiving open to everyone?",
+          "Use broader access only as needed and restore the intended setting afterward."
+        ]
+      ]
+    }
+  }
+}
