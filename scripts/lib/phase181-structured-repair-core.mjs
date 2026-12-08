@@ -1,0 +1,65 @@
+export function repairPage(p,s,{origin="https://solqvia.com",wrong="/ja/technology/smartphone/galaxy-s21-5g-sc51b-japan-carrier-compatibility/",wrongSpec="https://www.docomo.ne.jp/support/product/sc51b/spec.html"}={}){
+ const lang=p.split("/")[0],url=origin+"/"+p.replace(/index\.html$/,""),jaPath="/"+p.replace(/^en\//,"ja/").replace(/index\.html$/,""),bad=origin+wrong;
+ const attr=(tag,k)=>tag.match(new RegExp("(?:^|\\s)"+k+"\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))","i"))?.slice(1).find(v=>v!==undefined)||"";
+ const decode=s=>String(s||"").replace(/&(?:amp|quot|apos|lt|gt|nbsp|#39|#160);/gi,m=>({"&amp;":"&","&quot;":"\"","&apos;":"'","&lt;":"<","&gt;":">","&nbsp;":" ","&#39;":"'","&#160;":" "}[m.toLowerCase()]||m));
+ const clean=s=>decode(String(s||"").replace(/<[^>]+>/g," ")).replace(/\s+/g," ").trim();
+ const titleClean=s=>clean(s).replace(/\s*\|\s*SolQvia\.com\s*$/i,"");
+ const head=s.match(/<head\b[^>]*>[\s\S]*?<\/head>/i)?.[0];if(!head)throw Error("Missing head "+p);
+ const tags=[...head.matchAll(/<(?:link|meta)\b(?:"[^"]*"|'[^']*'|[^'">])*?>/gi)].map(m=>m[0]);
+ const pick=(type,k,v,val)=>{const a=tags.filter(t=>t.toLowerCase().startsWith("<"+type)&&attr(t,k).toLowerCase()===v);if(a.length!==1)throw Error("Missing or ambiguous "+v+" "+p);return decode(attr(a[0],val));};
+ const canonical=pick("link","rel","canonical","href"),ogURL=pick("meta","property","og:url","content"),ogTitle=pick("meta","property","og:title","content"),ogDesc=pick("meta","property","og:description","content"),desc=pick("meta","name","description","content"),title=head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1],h1=s.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
+ if(canonical!==url||ogURL!==url||!title||!h1||titleClean(title)!==titleClean(h1)||titleClean(ogTitle)!==titleClean(h1)||clean(ogDesc)!==clean(desc))throw Error("Visible page metadata mismatch "+p);
+ const report={page:p,article_identity:0,breadcrumb:0,wrong_citation_removed:0,companion_link_fixed:0,wrong_model_source_removed:0,metadata_consistent:true};
+ let articles=0,breadcrumbs=0;
+ const nextHead=head.replace(/(<script\b[^>]*>)([\s\S]*?)<\/script>/gi,(all,tag,body)=>{
+  if(attr(tag,"type").toLowerCase()!=="application/ld+json")return all;
+  const j=JSON.parse(body),graph=j["@graph"]||[j];let changed=false;
+  for(const o of graph){
+   if(o["@type"]==="TechArticle"){
+    articles++;
+    if(titleClean(o.headline)!==titleClean(h1)||clean(o.description)!==clean(desc)||o.inLanguage!==lang)throw Error("Article content mismatch "+p);
+    if(o.mainEntityOfPage!==url){if(lang!=="ja"||o.mainEntityOfPage!==bad)throw Error("Unknown article URL "+p);o.mainEntityOfPage=url;report.article_identity++;changed=true;}
+    if(o.url&&o.url!==url)throw Error("Unexpected Article.url "+p);
+    if(Array.isArray(o.citation)&&o.citation.includes(wrongSpec)){
+     const old=o.citation.length;o.citation=o.citation.filter(x=>x!==wrongSpec);if(!o.citation.length)throw Error("Empty citation "+p);
+     report.wrong_citation_removed+=old-o.citation.length;changed=true;
+    }
+   }else if(o["@type"]==="BreadcrumbList"){
+    breadcrumbs++;const last=o.itemListElement?.at(-1);if(!last)throw Error("Missing breadcrumb "+p);
+    if(last.item!==url||titleClean(last.name)!==titleClean(h1)){
+     if(lang!=="ja"||last.item!==bad||!/Galaxy S21 5G SC-51B/.test(last.name))throw Error("Unexpected breadcrumb "+p);
+     last.item=url;last.name=clean(h1);report.breadcrumb++;changed=true;
+    }
+   }
+  }
+  return changed?tag+JSON.stringify(j).replace(/</g,"\\u003c")+"</script>":all;
+ });
+ if(articles!==1||breadcrumbs!==1)throw Error("Unexpected graph count "+p);
+ let content=s.replace(head,()=>nextHead);
+ if(lang==="en"){
+  const original=s.match(/<dt>Japanese original<\/dt>\s*<dd>\s*<a\b[^>]*href="([^"]+)"/i)?.[1];
+  if(original!==jaPath&&original!==origin+jaPath)throw Error("Japanese companion not confirmed "+p);
+  const section=content.match(/<section\b[^>]*id="sources"[^>]*>[\s\S]*?<\/section>/i)?.[0];
+  if(!section)throw Error("Missing sources section "+p);
+  const wrongLink=`<li><a href="${bad}" rel="nofollow noopener">solqvia.com</a></li>`;
+  const wrongModel=`<li><a href="${wrongSpec}" rel="nofollow noopener">www.docomo.ne.jp</a></li>`;
+  let next=section;
+  if(next.includes(wrongLink)){
+   if(next.split(wrongLink).length!==2)throw Error("Ambiguous companion reference "+p);
+   next=next.replace(wrongLink,`<li><a href="${origin+jaPath}" rel="nofollow noopener">Japanese companion</a></li>`);
+   report.companion_link_fixed++;
+  }
+  if(next.includes(wrongModel)){
+   if(next.split(wrongModel).length!==2)throw Error("Ambiguous model source "+p);
+   next=next.replace(wrongModel,"");report.wrong_model_source_removed++;
+  }
+  if(next.includes(bad)||next.includes(wrongSpec))throw Error("Unclassified wrong sources "+p);
+  content=content.replace(section,()=>next);
+ }
+ // Restrict edits to JSON-LD and the explicitly identified source-list entries.
+ const stripJSON=x=>x.replace(/(<script\b[^>]*>)([\s\S]*?)<\/script>/gi,(all,tag)=>attr(tag,"type").toLowerCase()==="application/ld+json"?tag+"</script>":all);
+ const undo=x=>{if(lang!=="en")return x;return x.replace(`<li><a href="${origin+jaPath}" rel="nofollow noopener">Japanese companion</a></li>`,report.companion_link_fixed?`<li><a href="${bad}" rel="nofollow noopener">solqvia.com</a></li>`:`<li><a href="${origin+jaPath}" rel="nofollow noopener">Japanese companion</a></li>`);};
+ let expected=stripJSON(s);if(lang==="en"&&report.wrong_model_source_removed)expected=expected.replace(`<li><a href="${wrongSpec}" rel="nofollow noopener">www.docomo.ne.jp</a></li>`,"");
+ if(stripJSON(undo(content))!==expected)throw Error("Unexpected page mutation "+p);
+ return {content,report};
+}
