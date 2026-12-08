@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "fc7973ec48a2f78b2c8510662b2fb66a1d46a331",
+  "scope": "All tracked HTML: precise inherited SC-51B identity/crumb/self-reference errors and known 130-page template cohort; other model-specific source references flagged for context review, not deleted automatically.",
+  "summary": {
+    "tracked_html": 1720,
+    "known_cohort": 130,
+    "known_checked": 130,
+    "hard_issues": 0,
+    "review_candidates": 0,
+    "legitimate_sc51b_model_pages": 2,
+    "pass": true
+  },
+  "issues": [],
+  "review": [],
+  "legitimate_model_pages": [
+    "en/technology/smartphone/galaxy-s21-5g-sc51b-japan-carrier-compatibility/index.html",
+    "ja/technology/smartphone/galaxy-s21-5g-sc51b-japan-carrier-compatibility/index.html"
+  ]
+}
