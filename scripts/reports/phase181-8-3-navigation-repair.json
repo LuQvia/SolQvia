@@ -1,0 +1,1671 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "92306d1a7859a98c6c886d11a0dee63b08d409c0",
+  "write": true,
+  "checked_pages": 127,
+  "changed_pages": 127,
+  "total_repairs": 127,
+  "repair_counts": {
+    "skip_link_target": 4,
+    "#summary -> #overview": 38,
+    "#checks -> #order": 25,
+    "#checks -> #switch": 14,
+    "#answer -> #quick": 45,
+    "duplicate_id": 1
+  },
+  "changes": [
+    {
+      "page": "en/about/editorial-method/index.html",
+      "repairs": [
+        {
+          "kind": "skip_link_target",
+          "from": "#main",
+          "to": "#main",
+          "element": "main",
+          "focusable": true
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/about/editorial-team/index.html",
+      "repairs": [
+        {
+          "kind": "skip_link_target",
+          "from": "#main",
+          "to": "#main",
+          "element": "main",
+          "focusable": true
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/2023-domestic-carrier-android-band-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: 2023 Domestic Carrier Android Band Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/2023-iphone-region-esim-band-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: 2023 iPhone Region eSIM Band Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/aeon-mobile-mnp-onestop-name-change-web-deadline/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/ahamo-network-pin-forgotten-mnp-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/anshin-family-smartphone-softbank-2024-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/aquos-r5g-shg01-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: AQUOS r5g SHG01 Japan Carrier Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/aquos-r5g-softbank-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: AQUOS r5g SoftBank Japan Carrier Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/aquos-sense4-plus-rakuten-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/au-apn-settings-android-2026/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Au APN Settings Android 2026"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/au-uq-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/carrier-apn-sim-troubleshooting/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Japan Carrier APN and SIM Troubleshooting"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/carrier-mvno/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Japan Carrier and MVNO Procedures"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/carrier-switch-network-troubleshooting-checklist/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Carrier Switch Network Troubleshooting Checklist"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/cloud-privacy/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Cloud Storage, VPN and Privacy Guides"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/cr-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/daredemo-smartphone-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/device-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Device Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/docomo-dtab-d51f-other-sim-band/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Docomo Dtab d51f Other Carrier SIM Band"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/docomo-mnp-reservation-number-not-issued/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/docomo-simfree-overseas-phone-apn-spmode-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Docomo SIMfree Overseas Phone APN Spmode Guide"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/domestic-carrier-smartphone-7year-audit/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Japan Carrier Smartphone 7-Year Audit"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/domestic-carrier-smartphone-7year-master/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Japan Carrier Smartphone 7-Year Device Master"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/dual-sim-messaging/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Dual SIM, Calls, SMS and RCS"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/esim-delete-reissue-transfer-safety-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: eSIM Delete Reissue Transfer Safety Guide"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/esim-manual-input-smdp-activation-code-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: eSIM Manual Input SM-DP+ Activation Code Guide"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/f-51c-docomo-2023-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/feature-phone-garakei-carrier-band-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Japan Feature Phone Carrier Band Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/galaxy-s21-ultra-5g-sc52b-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/galaxy-z-fold7-sm-f9660-hk-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Galaxy Z fold7 Sm f9660 Hong Kong Japan Carrier Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/galaxy-z-fold7-sm-f966q-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Galaxy Z fold7 Sm f966q Japan Carrier Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/iijmio-mnp-number-reissue-sim-reissue-blocked/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/iijmio-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/iphone-esim-quick-transfer-fails-japan-carriers/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: iPhone eSIM Quick Transfer Fails Japan Carriers"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/iphone-se-3rd-2022-japan-region-esim-band-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/kids-phone-crosscarrier-apn-volte-location-comparison/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Kids Phone Crosscarrier APN VoLTE Location Comparison"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/livedoor-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/lp-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/metakozo-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/mineo-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/mnp-reservation-number-issue-time-comparison/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/mnp-reservation-number-not-issued/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/mobile-wifi-router-carrier-band-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Mobile Wi-Fi Router Carrier Band Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/mvno-mnp-number-not-issued-causes/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/mvno-mnp-reservation-number-directory/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/network-privacy-tethering/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: VPN, Private Relay, DNS and Tethering Troubleshooting"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/network-sim-troubleshooting/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Network, SIM and eSIM Troubleshooting"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/nifmo-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/nihontsushin-sim-mnp-name-mismatch-two-days/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/opg02-au-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/oppo-a5-2020-rakuten-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/oppo-a73-rakuten-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/oppo-reno3-5g-softbank-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/overseas-smartphone-bands-match-volte-ims-calls-fail/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Overseas Smartphone Bands Match VoLTE IMS Calls Fail"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/overseas-smartphone-giteki-japan-use-check/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Overseas Smartphone Giteki Japan Use Check"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/pixel-10-pro-g4qur-docomo-5g-n79-limit/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Pixel 10 Pro g4qur Docomo 5G n79 Limit"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/rakuten-esim-reissue-otp-not-received-after-delete/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Rakuten eSIM Reissue Otp Not Received After Delete"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/rakuten-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/redmi-note-11-pro-5g-rakuten-2022-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/rerimoba-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/scg13-au-2022-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/scg14-au-2022-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/sim-esim-compatibility-diagnosis/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: SIM/eSIM Compatibility Diagnosis"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/sim-esim-error-lookup/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: SIM/eSIM Error Message and Symptom Lookup"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/sim-esim-recovery-navigator/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: SIM/eSIM Recovery Navigator"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/sim-lock-unlock-carrier-comparison-2026/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: SIM Lock Unlock Carrier Comparison 2026"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/sim-migration-auth/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: SIM/eSIM Migration, Reissue and Authentication"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/simfree-openmarket-device-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Japan SIM-Free and Open-Market Phone Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/smiles-connect-mnp-sms-code-unpaid-cancellation/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/softbank-a503sh-other-sim-apn-band/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: SoftBank A503SH Other Carrier SIM APN Band"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/softbank-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/xmobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/xperia-1-viii-simfree-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Xperia 1 Viii SIMfree Japan Carrier Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/xperia-5-ii-softbank-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#summary",
+          "to": "#overview",
+          "label": "Summary / device record",
+          "heading": "English technical guide: Xperia 5 Ii SoftBank Japan Carrier Compatibility"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/xperia-ace-ii-so41b-japan-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/ymobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/yu-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#order",
+          "label": "Diagnostic order",
+          "heading": "Recommended troubleshooting order"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/zte-axon-10-pro-5g-softbank-carrier-compatibility/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#checks",
+          "to": "#switch",
+          "label": "Diagnostic order",
+          "heading": "Safe order when moving this phone to another carrier"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/about/editorial-method/index.html",
+      "repairs": [
+        {
+          "kind": "skip_link_target",
+          "from": "#main",
+          "to": "#main",
+          "element": "main",
+          "focusable": true
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/about/editorial-team/index.html",
+      "repairs": [
+        {
+          "kind": "skip_link_target",
+          "from": "#main",
+          "to": "#main",
+          "element": "main",
+          "focusable": true
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/ana-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/ava-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/bb-excite-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/bell-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/bic-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/btc-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/buzz-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/cool-girl-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/cr-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/d-lab-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/daredemo-smartphone-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/dave-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/dstyle-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/dti-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/ffbc-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/flash-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/gentosha-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/green-plus-ai-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/hapimoba-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/hiho-lte-typed-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/his-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/horie-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/ikawa-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/jal-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/jcom-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/libmo-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/linksmate-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/livedoor-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/lp-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/maji-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/mercari-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/metakozo-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/musee-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/nihontsushin-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/nuro-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/pikara-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/qtmobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/redx-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/rocket-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/shingo-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/tackle-berry-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/takami-mobile-sim-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/xmobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/yamada-new-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "ja/technology/smartphone/yu-mobile-mnp-reservation-number-guide/index.html",
+      "repairs": [
+        {
+          "kind": "toc_target",
+          "from": "#answer",
+          "to": "#quick",
+          "label": "結論",
+          "heading": "結論・早見表"
+        }
+      ],
+      "changed": true
+    },
+    {
+      "page": "en/technology/smartphone/au-esim-after-activation-mms-au-mail-not-working/index.html",
+      "repairs": [
+        {
+          "kind": "duplicate_id",
+          "from": "sources",
+          "to": "sources-additional",
+          "heading": "Primary and official sources",
+          "kept_original_target": "Official sources"
+        }
+      ],
+      "changed": true
+    }
+  ],
+  "idempotence": true,
+  "scope": "Static local TOC targets, accessibility skip links and the one duplicate sources ID. Existing content, external references, URL, robots, canonical and hreflang are preserved. Browser behavior not tested by this script."
+}
